@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ocha-Yaki</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        font-family: "Segoe UI", Arial, sans-serif;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)),
+          url("img/hero.jpg");
+        background-size: cover;
+        background-position: center;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 24px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 480px;
+        text-align: center;
+        background: rgba(20, 20, 20, 0.78);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 28px;
+        padding: 34px 26px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+        backdrop-filter: blur(8px);
+        animation: aparecer 0.8s ease;
+      }
+
+      .logo img {
+        width: 400px;
+        max-width: 95%;
+        margin-bottom: 24px;
+      }
+
+      h1 {
+        font-size: 2rem;
+        letter-spacing: 1px;
+        margin-bottom: 8px;
+      }
+
+      .subtitle {
+        font-size: 0.95rem;
+        color: #e7d6b1;
+        margin-bottom: 32px;
+      }
+
+      .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      .menu-btn {
+        position: relative;
+        overflow: hidden;
+        display: block;
+        text-decoration: none;
+        color: #1b1208;
+        background: linear-gradient(135deg, #f7d27a, #d69b3a);
+        padding: 20px 18px;
+        border-radius: 18px;
+        font-size: 1.15rem;
+        font-weight: 700;
+        box-shadow:
+          0 8px 0 #8a5a18,
+          0 14px 24px rgba(0, 0, 0, 0.35);
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .menu-btn span {
+        display: block;
+        font-size: 0.85rem;
+        font-weight: 500;
+        margin-top: 5px;
+        color: #3b260d;
+      }
+
+      .menu-btn:hover {
+        transform: translateY(-3px);
+        box-shadow:
+          0 11px 0 #8a5a18,
+          0 18px 30px rgba(0, 0, 0, 0.45);
+      }
+
+      .menu-btn:active {
+        transform: translateY(4px);
+        box-shadow:
+          0 4px 0 #8a5a18,
+          0 10px 20px rgba(0, 0, 0, 0.35);
+      }
+
+      .menu-btn.secondary {
+        background: linear-gradient(135deg, #fff1c7, #e7b85f);
+      }
+
+      footer {
+        margin-top: 32px;
+        font-size: 0.8rem;
+        color: #d8d8d8;
+        line-height: 1.5;
+      }
+
+      .year {
+        color: #f7d27a;
+      }
+
+      @keyframes aparecer {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (max-width: 420px) {
+        .container {
+          padding: 28px 20px;
+          border-radius: 22px;
+        }
+
+        h1 {
+          font-size: 1.7rem;
+        }
+
+        .menu-btn {
+          font-size: 1rem;
+          padding: 18px 14px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <main class="container">
+      <header class="logo">
+        <img src="img/ocha-yaki-logo-web.jpg" alt="Ocha-Yaki Logo" />
+      </header>
+
+      <section>
+        <h1>Ocha-Yaki Carta Digital</h1>
+        <p class="subtitle">Elige tu comida favorita</p>
+
+        <div class="buttons">
+          <a
+            href="https://sites.google.com/view/rest-ocha-yaki/cartaqr"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="menu-btn"
+          >
+            🍽️ Carta digital
+            <span>Ver carta completa</span>
+          </a>
+
+          <a
+            href="https://sites.google.com/view/qr-men-medioda-ocha-yaki/inicio"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="menu-btn secondary"
+          >
+            ☀️ Menú mediodía
+            <span>Disponible en horario de comida</span>
+          </a>
+        </div>
+      </section>
+
+      <footer>
+        <a
+          href="https://maps.app.goo.gl/r7FrimHaP5CUp7F19"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="year">
+            Restaurante Ocha-Yaki <br />CC Parque Albufera - Carrer Rabisancho,
+            2B, 46910 Alfafar, Valencia<br />
+            <span class="year" id="year"></span>
+          </p>
+        </a>
+      </footer>
+    </main>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      const buttons = document.querySelectorAll(".menu-btn");
+
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          button.style.transform = "scale(0.97)";
+
+          setTimeout(() => {
+            button.style.transform = "";
+          }, 150);
+        });
+      });
+    </script>
+  </body>
+</html>
