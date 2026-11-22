@@ -11,14 +11,15 @@
     <link rel="stylesheet" href="css/anuncio-nochevieja.css" />
     <script src="js/theme.js"></script>
     <script src="js/inicio.js" defer></script>
-    <script type="module" src="js/instalaciones.js?v=2"></script>
+    <script src="js/banner-inicio.js?v=2" defer></script>
+    <script type="module" src="js/instalaciones.js?v=4"></script>
     <script src="js/anuncio-nochevieja.js" defer></script>
   </head>
   <body>
     <header class="masthead">
       <div class="header-inner">
         <a class="brand" href="index.html">
-          <img src="img/ocha-yaki-nochevieja.webp" alt="Ocha-Yaki" width="620" height="300" />
+          <img src="img/ocha-yaki-logo.svg" alt="Ocha-Yaki" width="367" height="270" />
         </a>
         <div class="header-right">
           <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
@@ -51,6 +52,9 @@
           <span class="entry-arrow" aria-hidden="true">↗</span>
         </a>
       </nav>
+      <section class="home-gallery" aria-label="Fotos de Ocha-Yaki" data-en-label="Ocha-Yaki photos">
+        <img class="home-gallery-image" src="img/instalaciones/P1016212.webp" alt="" decoding="async" />
+      </section>
     </main>
 
     <footer class="site-footer">
@@ -75,10 +79,10 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9a4.5 4.5 0 0 1 6.4 6.4L12 20Z"/></svg>
             <span data-en="Our approach">Dedicación</span>
           </button>
-          <a href="https://maps.app.goo.gl/r7FrimHaP5CUp7F19" target="_blank" rel="noopener noreferrer">
+          <button type="button" data-panel="localizacion" aria-haspopup="dialog">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
             <span data-en="Location">Localización</span>
-          </a>
+          </button>
         </nav>
       </details>
     </footer>
@@ -387,10 +391,251 @@
         </article>
       </div>
     </dialog>
-    <dialog class="info-panel" id="dedicacion" aria-labelledby="dedicacion-title">
-      <form method="dialog"><button type="submit" class="panel-close" aria-label="Cerrar" data-en-label="Close" autofocus>×</button></form>
-      <h2 id="dedicacion-title" data-en="Our approach">Dedicación</h2>
-      <p data-en="At Ocha-Yaki, we want every visit to be a chance to share a meal and try something new.">En Ocha-Yaki queremos que cada visita sea una ocasión para compartir mesa y probar algo nuevo.</p>
+    <dialog class="space-dialog" id="dedicacion" aria-labelledby="dedicacion-title">
+      <header class="space-header">
+        <h2 id="dedicacion-title" data-en="Our approach">Dedicación</h2>
+        <div class="space-header-actions">
+          <div class="languages" role="group" aria-label="Idioma / Language">
+            <button type="button" data-language="es" lang="es" aria-pressed="true">ES</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" data-language="en" lang="en" aria-pressed="false">EN</button>
+          </div>
+          <form method="dialog"><button class="space-close" aria-label="Cerrar" data-en-label="Close" autofocus>×</button></form>
+        </div>
+      </header>
+      <p id="food-help" class="space-help" data-en="Swipe up for more dishes. Drag sideways to explore, pinch or use + and − to zoom.">Desliza hacia arriba para ver más platos. Arrastra de lado para explorar y pellizca o usa + y − para cambiar el zoom.</p>
+      <div class="space-feed" data-zoomable>
+        <article class="space-post">
+          <div class="space-photo-wrap">
+            <div class="space-photo" data-motion="widen" style="--focus-x:50%; --focus-y:45%" tabindex="0" role="group" aria-labelledby="food-6039" aria-describedby="food-help">
+              <img src="img/dedicacion/P1016039.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+            <div class="space-gesture" aria-hidden="true">
+              <div class="space-gesture-label">
+                <svg viewBox="0 0 64 56" fill="none" aria-hidden="true">
+                  <path d="M19 9H5m0 0 5-5M5 9l5 5m35-5h14m0 0-5-5m5 5-5 5" />
+                  <path class="space-gesture-hand" d="M29 30V12a3 3 0 0 1 6 0v13a3 3 0 0 1 6 0v4a3 3 0 0 1 6 0v4a3 3 0 0 1 6 0v5c0 9-5 15-14 15h-4c-5 0-8-2-11-6l-8-11a3.5 3.5 0 0 1 5-5l8 7v-8Z" />
+                </svg>
+                <span data-en="Drag sideways to explore">Desliza de lado para explorar</span>
+              </div>
+            </div>
+            </div>
+            <div class="space-zoom" role="group" aria-label="Zoom">
+              <button type="button" data-zoom="out" aria-label="Alejar foto" data-en-label="Zoom out">−</button>
+              <button type="button" data-zoom="in" aria-label="Acercar foto" data-en-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div class="space-caption">
+            <h3 id="food-6039" data-en="A bite in mid-air">El bocado suspendido</h3>
+            <p data-en="A little rice, contrasting textures and the precise gesture of chopsticks. In sushi, vinegared rice holds the bite together and gives it character.">Un poco de arroz, un contraste de texturas y el gesto preciso de los palillos. En el sushi, el arroz avinagrado sostiene el bocado y le presta su carácter.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo-wrap">
+            <div class="space-photo" data-motion="seek" style="--focus-x:50%; --focus-y:53%" tabindex="0" role="group" aria-labelledby="food-5920" aria-describedby="food-help">
+              <img src="img/dedicacion/P1015920.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+            </div>
+            <div class="space-zoom" role="group" aria-label="Zoom">
+              <button type="button" data-zoom="out" aria-label="Alejar foto" data-en-label="Zoom out">−</button>
+              <button type="button" data-zoom="in" aria-label="Acercar foto" data-en-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div class="space-caption">
+            <h3 id="food-5920" data-en="A cloud of steam">Una nube de vapor</h3>
+            <p data-en="Steam keeps the dough tender and holds warmth in the first bite. Steamed buns have many lives in Chinese cooking, from breakfast to the shared table.">El vapor hace que la masa quede tierna y que el primer bocado guarde el calor. Los bollos al vapor tienen muchas vidas en la cocina china, desde el desayuno hasta la mesa compartida.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo-wrap">
+            <div class="space-photo" data-motion="widen" style="--focus-x:50%; --focus-y:61%" tabindex="0" role="group" aria-labelledby="food-5930" aria-describedby="food-help">
+              <img src="img/dedicacion/P1015930.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+            </div>
+            <div class="space-zoom" role="group" aria-label="Zoom">
+              <button type="button" data-zoom="out" aria-label="Alejar foto" data-en-label="Zoom out">−</button>
+              <button type="button" data-zoom="in" aria-label="Acercar foto" data-en-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div class="space-caption">
+            <h3 id="food-5930" data-en="A golden side">Una cara dorada</h3>
+            <p data-en="The pleasure of a gyoza lies where two textures meet. Steam keeps the wrapper tender and contact with the pan gives it a crisp base.">La gracia de una gyoza está en la frontera entre dos texturas. El vapor deja la masa tierna y el contacto con la sartén le da esa base que cruje.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo-wrap">
+            <div class="space-photo" data-motion="seek" style="--focus-x:50%; --focus-y:45%" tabindex="0" role="group" aria-labelledby="food-5960" aria-describedby="food-help">
+              <img src="img/dedicacion/P1015960.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+            </div>
+            <div class="space-zoom" role="group" aria-label="Zoom">
+              <button type="button" data-zoom="out" aria-label="Alejar foto" data-en-label="Zoom out">−</button>
+              <button type="button" data-zoom="in" aria-label="Acercar foto" data-en-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div class="space-caption">
+            <h3 id="food-5960" data-en="A thread that carries flavour">El hilo que recoge el sabor</h3>
+            <p data-en="Lift the noodles and the sauce comes with them. Their surface carries the flavour, so each bite brings a bit of everything.">Al levantar los fideos, la salsa viene con ellos. Su superficie recoge el sabor y hace que cada bocado tenga un poco de todo.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo-wrap">
+            <div class="space-photo" data-motion="widen" style="--focus-x:50%; --focus-y:53%" tabindex="0" role="group" aria-labelledby="food-5967" aria-describedby="food-help">
+              <img src="img/dedicacion/P1015967.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+            </div>
+            <div class="space-zoom" role="group" aria-label="Zoom">
+              <button type="button" data-zoom="out" aria-label="Alejar foto" data-en-label="Zoom out">−</button>
+              <button type="button" data-zoom="in" aria-label="Acercar foto" data-en-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div class="space-caption">
+            <h3 id="food-5967" data-en="Red over rice">Rojo sobre arroz</h3>
+            <p data-en="In nigiri, fish and rice carry the bite. Vinegared rice gives the soft texture of the fish a bright counterpoint.">En un nigiri, el pescado y el arroz llevan el peso del bocado. El arroz avinagrado pone un contrapunto fresco a la textura suave del pescado.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo-wrap">
+            <div class="space-photo" data-motion="seek" style="--focus-x:50%; --focus-y:61%" tabindex="0" role="group" aria-labelledby="food-5976" aria-describedby="food-help">
+              <img src="img/dedicacion/P1015976.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+            </div>
+            <div class="space-zoom" role="group" aria-label="Zoom">
+              <button type="button" data-zoom="out" aria-label="Alejar foto" data-en-label="Zoom out">−</button>
+              <button type="button" data-zoom="in" aria-label="Acercar foto" data-en-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div class="space-caption">
+            <h3 id="food-5976" data-en="At the heat of the skewer">Al calor de la brocheta</h3>
+            <p data-en="A skewer brings small pieces close to the heat so they brown quickly. Toasted edges and a glossy glaze meet in the same bite.">La brocheta acerca piezas pequeñas al fuego para que se doren deprisa. El tostado y el brillo del glaseado se encuentran en el mismo bocado.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo-wrap">
+            <div class="space-photo" data-motion="seek" style="--focus-x:52%; --focus-y:58%" tabindex="0" role="group" aria-labelledby="food-6003" aria-describedby="food-help">
+              <img src="img/dedicacion/P1016003.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+            </div>
+            <div class="space-zoom" role="group" aria-label="Zoom">
+              <button type="button" data-zoom="out" aria-label="Alejar foto" data-en-label="Zoom out">−</button>
+              <button type="button" data-zoom="in" aria-label="Acercar foto" data-en-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div class="space-caption">
+            <h3 id="food-6003" data-en="The sea in its shell">El mar en su concha</h3>
+            <p data-en="Scallops have a delicate sweetness. Brief cooking gives that flavour room to come through before the dressing has its say.">La vieira tiene un dulzor delicado. Una cocción breve deja espacio para que se reconozca ese sabor antes de que el aliño tome la palabra.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo-wrap">
+            <div class="space-photo" data-motion="seek" style="--focus-x:50%; --focus-y:53%" tabindex="0" role="group" aria-labelledby="food-6019" aria-describedby="food-help">
+              <img src="img/dedicacion/P1016019.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+            </div>
+            <div class="space-zoom" role="group" aria-label="Zoom">
+              <button type="button" data-zoom="out" aria-label="Alejar foto" data-en-label="Zoom out">−</button>
+              <button type="button" data-zoom="in" aria-label="Acercar foto" data-en-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div class="space-caption">
+            <h3 id="food-6019" data-en="A table to share">Una mesa para compartir</h3>
+            <p data-en="A sushi platter invites you to compare bites. Fillings and textures change, while vinegared rice connects one piece to the next.">Una bandeja de sushi invita a comparar bocados. Cambia el relleno, cambia la textura, y el arroz avinagrado mantiene el hilo entre una pieza y la siguiente.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo-wrap">
+            <div class="space-photo" data-motion="widen" style="--focus-x:50%; --focus-y:61%" tabindex="0" role="group" aria-labelledby="food-6097" aria-describedby="food-help">
+              <img src="img/dedicacion/P1016097.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+            </div>
+            <div class="space-zoom" role="group" aria-label="Zoom">
+              <button type="button" data-zoom="out" aria-label="Alejar foto" data-en-label="Zoom out">−</button>
+              <button type="button" data-zoom="in" aria-label="Acercar foto" data-en-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div class="space-caption">
+            <h3 id="food-6097" data-en="Crunch, then sauce">Crujiente, y luego la salsa</h3>
+            <p data-en="Dipping just the tip lets the coating keep its crunch. Serving sauce on the side means everyone can find their own balance.">Mojar solo una punta deja que el rebozado conserve su crujido. La costumbre de servir una salsa aparte permite que cada persona elija el equilibrio a su gusto.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo-wrap">
+            <div class="space-photo" data-motion="seek" style="--focus-x:50%; --focus-y:45%" tabindex="0" role="group" aria-labelledby="food-6154" aria-describedby="food-help">
+              <img src="img/dedicacion/P1016154.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+            </div>
+            <div class="space-zoom" role="group" aria-label="Zoom">
+              <button type="button" data-zoom="out" aria-label="Alejar foto" data-en-label="Zoom out">−</button>
+              <button type="button" data-zoom="in" aria-label="Acercar foto" data-en-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div class="space-caption">
+            <h3 id="food-6154" data-en="The bun that opens in steam">El pan que se abre al vapor</h3>
+            <p data-en="A folded bao gives a glimpse of what it holds. Soft steamed bread makes room for juicy fillings and a fresh contrast, all in a bite eaten by hand.">El bao plegado deja ver lo que guarda. La suavidad del pan admite rellenos jugosos y algún contrapunto fresco, todo en un bocado que se come con la mano.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo-wrap">
+            <div class="space-photo" data-motion="widen" style="--focus-x:50%; --focus-y:53%" tabindex="0" role="group" aria-labelledby="food-6163" aria-describedby="food-help">
+              <img src="img/dedicacion/P1016163.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+            </div>
+            <div class="space-zoom" role="group" aria-label="Zoom">
+              <button type="button" data-zoom="out" aria-label="Alejar foto" data-en-label="Zoom out">−</button>
+              <button type="button" data-zoom="in" aria-label="Acercar foto" data-en-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div class="space-caption">
+            <h3 id="food-6163" data-en="A bowl that warms you">El cuenco que abriga</h3>
+            <p data-en="In a noodle bowl, the broth sets the pace. First comes the aroma, then the sip, and finally the texture of the noodles lifted with chopsticks.">En un cuenco de fideos, el caldo marca el ritmo. Primero llega el aroma, luego el sorbo y, por último, la textura de los fideos que sacas con los palillos.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo-wrap">
+            <div class="space-photo" data-motion="seek" style="--focus-x:50%; --focus-y:61%" tabindex="0" role="group" aria-labelledby="food-6191" aria-describedby="food-help">
+              <img src="img/dedicacion/P1016191.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+            </div>
+            <div class="space-zoom" role="group" aria-label="Zoom">
+              <button type="button" data-zoom="out" aria-label="Alejar foto" data-en-label="Zoom out">−</button>
+              <button type="button" data-zoom="in" aria-label="Acercar foto" data-en-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div class="space-caption">
+            <h3 id="food-6191" data-en="The finishing touch">El último toque</h3>
+            <p data-en="A well-chosen sauce adds acidity, sweetness or heat just where the bite needs it. The amount changes the experience as much as the recipe does.">Una salsa bien elegida añade acidez, dulzor o picante justo donde el bocado lo necesita. La cantidad cambia tanto la experiencia como la receta.</p>
+          </div>
+        </article>
+      </div>
+    </dialog>
+
+    <dialog class="space-dialog location-dialog" id="localizacion" aria-labelledby="localizacion-title">
+      <header class="space-header">
+        <h2 id="localizacion-title" data-en="Location">Localización</h2>
+        <div class="space-header-actions">
+          <div class="languages" role="group" aria-label="Idioma / Language">
+            <button type="button" data-language="es" lang="es" aria-pressed="true">ES</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" data-language="en" lang="en" aria-pressed="false">EN</button>
+          </div>
+          <form method="dialog"><button class="space-close" aria-label="Cerrar" data-en-label="Close" autofocus>×</button></form>
+        </div>
+      </header>
+      <div class="location-content">
+        <address class="location-address">
+          <strong>CC Parque Albufera</strong><br />
+          Carrer Rabisancho, 2B · 46910 Alfafar, Valencia
+        </address>
+        <section class="location-reservations" aria-labelledby="location-reservations-title">
+          <h3 id="location-reservations-title" data-en="Reservations">Tel. reservas</h3>
+          <a href="tel:+34960448564">+34 960 44 85 64</a>
+        </section>
+        <table class="location-hours" aria-describedby="location-days">
+          <caption data-en="Opening hours">Horarios</caption>
+          <tbody>
+            <tr><th scope="row" data-en="Lunch">Comida</th><td>13:00–16:30</td></tr>
+            <tr><th scope="row" data-en="Dinner">Cena</th><td>20:00–24:00</td></tr>
+          </tbody>
+        </table>
+        <p class="location-days" id="location-days" data-en="Every day">Todos los días</p>
+        <figure class="location-qr">
+          <img src="img/qr-localizacion-ocha-yaki.png" alt="" width="296" height="296" loading="lazy" />
+          <figcaption data-en="Scan the QR code for directions">Escanea el QR para ver cómo llegar</figcaption>
+        </figure>
+        <a class="location-maps" href="https://maps.app.goo.gl/r7FrimHaP5CUp7F19" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <span data-en="Open Google Maps">Abrir Google Maps</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
     </dialog>
 
     <dialog id="nye-promo" class="nye-promo" aria-labelledby="nye-promo-title" aria-describedby="nye-promo-details">
