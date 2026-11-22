@@ -37,6 +37,13 @@ html:has(.space-dialog[open]) { overflow: hidden; }
   font: 400 25px/1.2 Georgia, serif;
 }
 
+.space-header-actions {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 8px;
+}
+
 .space-close {
   display: grid;
   place-items: center;
@@ -73,6 +80,7 @@ html:has(.space-dialog[open]) { overflow: hidden; }
 }
 
 .space-photo {
+  position: relative;
   height: clamp(220px, 66dvh, 620px);
   overflow: hidden;
   background: #232522;
@@ -87,6 +95,47 @@ html:has(.space-dialog[open]) { overflow: hidden; }
 }
 
 .space-photo.is-dragging { cursor: grabbing; }
+
+.space-gesture {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  background: #18131044;
+  color: #fff;
+  pointer-events: none;
+}
+
+.space-gesture[hidden] { display: none; }
+
+.space-gesture-label {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #181310c9;
+  font-size: 14px;
+  text-align: center;
+}
+
+.space-gesture svg {
+  width: 64px;
+  height: 56px;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.space-gesture-hand { animation: space-gesture-swipe 1.8s ease-in-out infinite alternate; }
+
+@keyframes space-gesture-swipe {
+  from { transform: translateX(-6px); }
+  to { transform: translateX(6px); }
+}
 
 .space-photo img {
   display: block;
@@ -131,6 +180,7 @@ html:has(.space-dialog[open]) { overflow: hidden; }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .space-gesture-hand { animation: none; }
   .space-photo.is-visible img,
   .space-photo[data-motion="widen"]:not(.is-manual) img {
     animation: none;

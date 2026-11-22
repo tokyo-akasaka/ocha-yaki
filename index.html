@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="css/anuncio-nochevieja.css" />
     <script src="js/theme.js"></script>
     <script src="js/inicio.js" defer></script>
-    <script type="module" src="js/instalaciones.js"></script>
+    <script type="module" src="js/instalaciones.js?v=2"></script>
     <script src="js/anuncio-nochevieja.js" defer></script>
   </head>
   <body>
@@ -86,13 +86,29 @@
     <dialog class="space-dialog" id="instalaciones" aria-labelledby="instalaciones-title">
       <header class="space-header">
         <h2 id="instalaciones-title" data-en="Our space">Instalaciones</h2>
-        <form method="dialog"><button class="space-close" aria-label="Cerrar" data-en-label="Close" autofocus>×</button></form>
+        <div class="space-header-actions">
+          <div class="languages" role="group" aria-label="Idioma / Language">
+            <button type="button" data-language="es" lang="es" aria-pressed="true">ES</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" data-language="en" lang="en" aria-pressed="false">EN</button>
+          </div>
+          <form method="dialog"><button class="space-close" aria-label="Cerrar" data-en-label="Close" autofocus>×</button></form>
+        </div>
       </header>
       <p id="space-help" class="space-help" data-en="Swipe up for more photos. Drag sideways or use the arrow keys to explore the image.">Desliza hacia arriba para ver más. Arrastra de lado o usa las flechas del teclado para explorar la foto.</p>
       <div class="space-feed">
         <article class="space-post">
           <div class="space-photo" data-motion="widen" style="--focus-x:50%; --focus-y:46%" tabindex="0" role="group" aria-labelledby="space-5879" aria-describedby="space-help">
             <img src="img/instalaciones/P1015879.webp" alt="" decoding="async" fetchpriority="high" draggable="false" />
+            <div class="space-gesture" aria-hidden="true">
+              <div class="space-gesture-label">
+                <svg viewBox="0 0 64 56" fill="none" aria-hidden="true">
+                  <path d="M19 9H5m0 0 5-5M5 9l5 5m35-5h14m0 0-5-5m5 5-5 5" />
+                  <path class="space-gesture-hand" d="M29 30V12a3 3 0 0 1 6 0v13a3 3 0 0 1 6 0v4a3 3 0 0 1 6 0v4a3 3 0 0 1 6 0v5c0 9-5 15-14 15h-4c-5 0-8-2-11-6l-8-11a3.5 3.5 0 0 1 5-5l8 7v-8Z" />
+                </svg>
+                <span data-en="Drag sideways to explore">Desliza de lado para explorar</span>
+              </div>
+            </div>
           </div>
           <div class="space-caption">
             <h3 id="space-5879" data-en="The name before the door">El nombre antes que la puerta</h3>

@@ -1,5 +1,6 @@
 const feed = document.querySelector('.space-feed');
 const photos = [...feed.querySelectorAll('.space-photo')];
+const gestureHint = feed.querySelector('.space-gesture');
 const visibleRatio = new Map();
 let activePhoto;
 
@@ -21,6 +22,7 @@ const observer = new IntersectionObserver(entries => {
   activePhoto?.classList.remove('is-visible');
   activePhoto = mostVisible;
   activePhoto?.classList.add('is-visible');
+  if (!gestureHint.hidden) activePhoto?.append(gestureHint);
 }, { root: feed, threshold: [0, 0.35, 0.5, 0.65, 0.8, 0.95, 1] });
 
 const panKeys = {
@@ -71,6 +73,7 @@ for (const photo of photos) {
 
   photo.addEventListener('pointerdown', event => {
     if (!event.isPrimary || event.button !== 0) return;
+    gestureHint.hidden = true;
     drag = { id: event.pointerId, startX: event.clientX, startY: event.clientY };
     photo.setPointerCapture(event.pointerId);
   });
@@ -105,6 +108,7 @@ for (const photo of photos) {
     const delta = panKeys[event.key];
     if (!delta || event.altKey || event.ctrlKey || event.metaKey) return;
     event.preventDefault();
+    gestureHint.hidden = true;
     startManual();
     pan(x + delta[0], y + delta[1]);
   });
