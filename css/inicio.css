@@ -1,0 +1,236 @@
+:root {
+  --footer-height: 48px;
+  --paper: #f6f1e9;
+  --card: #fffcf7;
+  --ink: #2d241f;
+  --muted: #65574d;
+  --line: #ded0c1;
+  --accent: #8d452d;
+}
+
+:root[data-theme="dark"] {
+  --paper: #201b18;
+  --card: #2c2420;
+  --ink: #fff4e7;
+  --muted: #d2bcaa;
+  --line: #554439;
+  --accent: #e9ad83;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding-bottom: calc(var(--footer-height) + env(safe-area-inset-bottom));
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.45 Arial, Helvetica, sans-serif;
+}
+
+button { font: inherit; }
+a { color: inherit; }
+:where(a, button, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.masthead { background: #232522; color: #fff7ec; }
+.header-inner {
+  width: min(1200px, calc(100% - 40px));
+  min-height: 84px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand { display: flex; }
+.brand img { width: 150px; height: 72px; object-fit: contain; mix-blend-mode: screen; }
+.header-right, .languages { display: flex; align-items: center; }
+.header-right { gap: clamp(10px, 4vw, 40px); }
+.theme-toggle, .languages button {
+  color: inherit;
+  cursor: pointer;
+  background: transparent;
+  font-size: 12px;
+  min-height: 44px;
+}
+.theme-toggle { border: 1px solid #818376; border-radius: 24px; padding: 8px 13px; white-space: nowrap; }
+.languages { gap: 2px; color: #cbc8bf; }
+.languages button { border: 0; padding: 0 8px; min-width: 32px; }
+.languages button[aria-pressed="true"] {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: #e9ad83;
+  text-underline-offset: 7px;
+}
+
+.home-main {
+  flex: 1;
+  width: min(460px, calc(100% - 32px));
+  margin-inline: auto;
+  padding-block: 24px 36px;
+}
+.home-welcome {
+  margin: 0 0 16px;
+  text-align: center;
+  font: 400 22px/1.25 Georgia, serif;
+}
+.experience-menu { display: grid; gap: 10px; }
+.experience-button {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  min-height: 76px;
+  padding: 12px 18px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--card);
+  color: var(--ink);
+  text-decoration: none;
+}
+.experience-button:hover { border-color: var(--accent); }
+.experience-button strong { display: block; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; }
+.experience-button small { display: block; margin-top: 4px; color: var(--muted); font-size: 12px; }
+.experience-icon, .entry-arrow { color: var(--accent); font-size: 23px; }
+.experience-icon, .footer-links svg, .footer-chevron {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.55;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.nye-entry {
+  --accent: #ffd478;
+  --muted: #f1dfb6;
+  border-color: #be9448;
+  color: #fff5dd;
+  background: linear-gradient(90deg, #1c100bf5, #261a0cdd), url("../img/fondo-fiesta.webp") center / cover;
+}
+
+.site-footer {
+  position: fixed;
+  z-index: 5;
+  inset: auto 0 0;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--card);
+  border-top: 1px solid var(--line);
+}
+.footer-menu {
+  width: 100%;
+}
+.footer-menu summary {
+  position: relative;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  min-height: var(--footer-height);
+  padding: 6px 0;
+  list-style: none;
+  text-align: center;
+  cursor: pointer;
+  color: var(--ink);
+  font-size: clamp(11px, 2vw, 16px);
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.footer-title {
+  display: flex;
+  justify-content: space-between;
+  width: 65%;
+  padding-inline: 2px;
+}
+.footer-menu:not([open]) .footer-title {
+  animation: footer-pulse 2s ease-in-out infinite;
+}
+@keyframes footer-pulse {
+  0%, 35%, 100% { text-shadow: 0 0 3px #db142d60; }
+  9% { text-shadow: 0 0 5px #ff5665, 0 0 13px #e31b35, 0 0 24px #d4002b; }
+  17% { text-shadow: 0 0 6px #e31b3580; }
+  25% { text-shadow: 0 0 4px #ff5665, 0 0 12px #e31b35, 0 0 20px #d4002b; }
+}
+.footer-menu summary:focus-visible { outline-offset: -3px; }
+.footer-menu summary::-webkit-details-marker { display: none; }
+.footer-chevron {
+  position: absolute;
+  right: max(7px, calc((17.5% - 32px) / 2));
+  width: 32px;
+  height: 32px;
+  color: var(--ink);
+  stroke-width: 3.3;
+  transition: transform .2s ease;
+}
+.footer-menu[open] .footer-chevron { transform: rotate(180deg); }
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 6px 4px 9px;
+  border-top: 1px solid var(--line);
+  max-height: 50vh;
+  overflow-y: auto;
+}
+.footer-links :is(a, button) {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 6px;
+  min-height: 66px;
+  padding: 5px 2px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--ink);
+  font-size: clamp(10px, 2.8vw, 12px);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.footer-links :is(a, button):hover { background: var(--paper); }
+.footer-links svg { color: var(--accent); }
+
+.info-panel {
+  width: min(550px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--ink);
+}
+.info-panel::backdrop { background: #0008; }
+.info-panel h2 { margin: 0 44px 14px 0; font: 400 26px Georgia, serif; }
+.info-panel figure { margin: 0; }
+.info-panel img { display: block; width: 100%; height: auto; border-radius: 5px; }
+.info-panel figcaption { margin-top: 6px; color: var(--muted); font-size: 12px; }
+.info-panel p { margin: 14px 0 0; }
+.panel-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .header-inner { width: calc(100% - 32px); min-height: 60px; }
+  .brand img { width: 110px; height: 54px; }
+  .home-main { padding-top: 18px; }
+  .home-welcome { font-size: 20px; }
+  .experience-button { min-height: 66px; padding-inline: 13px; gap: 10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-chevron { transition: none; }
+  .footer-menu:not([open]) .footer-title { animation: none; }
+}

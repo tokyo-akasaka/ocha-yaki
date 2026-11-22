@@ -2,216 +2,399 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ocha-Yaki</title>
-
-    <style>
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-
-      body {
-        min-height: 100vh;
-        font-family: "Segoe UI", Arial, sans-serif;
-        background:
-          linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)),
-          url("img/hero.jpg");
-        background-size: cover;
-        background-position: center;
-        color: white;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        padding: 24px;
-      }
-
-      .container {
-        width: 100%;
-        max-width: 480px;
-        text-align: center;
-        background: rgba(20, 20, 20, 0.78);
-        border: 1px solid rgba(255, 255, 255, 0.15);
-        border-radius: 28px;
-        padding: 34px 26px;
-        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
-        backdrop-filter: blur(8px);
-        animation: aparecer 0.8s ease;
-      }
-
-      .logo img {
-        width: 400px;
-        max-width: 95%;
-        margin-bottom: 24px;
-      }
-
-      h1 {
-        font-size: 2rem;
-        letter-spacing: 1px;
-        margin-bottom: 8px;
-      }
-
-      .subtitle {
-        font-size: 0.95rem;
-        color: #e7d6b1;
-        margin-bottom: 32px;
-      }
-
-      .buttons {
-        display: flex;
-        flex-direction: column;
-        gap: 18px;
-      }
-
-      .menu-btn {
-        position: relative;
-        overflow: hidden;
-        display: block;
-        text-decoration: none;
-        color: #1b1208;
-        background: linear-gradient(135deg, #f7d27a, #d69b3a);
-        padding: 20px 18px;
-        border-radius: 18px;
-        font-size: 1.15rem;
-        font-weight: 700;
-        box-shadow:
-          0 8px 0 #8a5a18,
-          0 14px 24px rgba(0, 0, 0, 0.35);
-        transition:
-          transform 0.2s ease,
-          box-shadow 0.2s ease;
-      }
-
-      .menu-btn span {
-        display: block;
-        font-size: 0.85rem;
-        font-weight: 500;
-        margin-top: 5px;
-        color: #3b260d;
-      }
-
-      .menu-btn:hover {
-        transform: translateY(-3px);
-        box-shadow:
-          0 11px 0 #8a5a18,
-          0 18px 30px rgba(0, 0, 0, 0.45);
-      }
-
-      .menu-btn:active {
-        transform: translateY(4px);
-        box-shadow:
-          0 4px 0 #8a5a18,
-          0 10px 20px rgba(0, 0, 0, 0.35);
-      }
-
-      .menu-btn.secondary {
-        background: linear-gradient(135deg, #fff1c7, #e7b85f);
-      }
-
-      footer {
-        margin-top: 32px;
-        font-size: 0.8rem;
-        color: #d8d8d8;
-        line-height: 1.5;
-      }
-
-      .year {
-        color: #f7d27a;
-      }
-
-      @keyframes aparecer {
-        from {
-          opacity: 0;
-          transform: translateY(20px);
-        }
-
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-
-      @media (max-width: 420px) {
-        .container {
-          padding: 28px 20px;
-          border-radius: 22px;
-        }
-
-        h1 {
-          font-size: 1.7rem;
-        }
-
-        .menu-btn {
-          font-size: 1rem;
-          padding: 18px 14px;
-        }
-      }
-    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Carta digital y menú de mediodía de Ocha-Yaki, en Alfafar, Valencia." />
+    <title>Ocha-Yaki · Alfafar</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="css/inicio.css" />
+    <link rel="stylesheet" href="css/instalaciones.css" />
+    <link rel="stylesheet" href="css/anuncio-nochevieja.css" />
+    <script src="js/theme.js"></script>
+    <script src="js/inicio.js" defer></script>
+    <script type="module" src="js/instalaciones.js"></script>
+    <script src="js/anuncio-nochevieja.js" defer></script>
   </head>
-
   <body>
-    <main class="container">
-      <header class="logo">
-        <img src="img/ocha-yaki-logo-web.jpg" alt="Ocha-Yaki Logo" />
-      </header>
-
-      <section>
-        <h1>Ocha-Yaki Carta Digital</h1>
-        <p class="subtitle">Elige tu comida favorita</p>
-
-        <div class="buttons">
-          <a
-            href="https://sites.google.com/view/rest-ocha-yaki/cartaqr"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="menu-btn"
-          >
-            🍽️ Carta digital
-            <span>Ver carta completa</span>
-          </a>
-
-          <a
-            href="https://sites.google.com/view/qr-men-medioda-ocha-yaki/inicio"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="menu-btn secondary"
-          >
-            ☀️ Menú mediodía
-            <span>Disponible en horario de comida</span>
-          </a>
-        </div>
-      </section>
-
-      <footer>
-        <a
-          href="https://maps.app.goo.gl/r7FrimHaP5CUp7F19"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <p class="year">
-            Restaurante Ocha-Yaki <br />CC Parque Albufera - Carrer Rabisancho,
-            2B, 46910 Alfafar, Valencia<br />
-            <span class="year" id="year"></span>
-          </p>
+    <header class="masthead">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <img src="img/ocha-yaki-nochevieja.webp" alt="Ocha-Yaki" width="620" height="300" />
         </a>
-      </footer>
+        <div class="header-right">
+          <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+          <div class="languages" role="group" aria-label="Idioma / Language">
+            <button type="button" data-language="es" lang="es" aria-pressed="true">ES</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" data-language="en" lang="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="home-main">
+      <h1 class="sr-only" data-en="Ocha-Yaki digital menu">Carta digital de Ocha-Yaki</h1>
+      <p class="home-welcome" data-en="What would you like today?">¿Qué te apetece hoy?</p>
+      <nav class="experience-menu" aria-label="Carta y menús" data-en-label="Menus">
+        <a href="index_ocha-yaki.html" class="experience-button nye-entry">
+          <span class="experience-icon" aria-hidden="true">✦</span>
+          <span><strong data-en="New Year’s Eve dinner">Cena de Nochevieja</strong><small data-en="€49 · All you can eat and unlimited drinks">49 € · Buffet libre y bebida ilimitada</small></span>
+          <span class="entry-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://sites.google.com/view/rest-ocha-yaki/cartaqr" target="_blank" rel="noopener noreferrer" class="experience-button">
+          <svg class="experience-icon" aria-hidden="true"><use href="#icon-menu" /></svg>
+          <span><strong data-en="Digital menu">Carta digital</strong><small data-en="View the full menu">Ver carta completa</small></span>
+          <span class="entry-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://sites.google.com/view/qr-men-medioda-ocha-yaki/inicio" target="_blank" rel="noopener noreferrer" class="experience-button">
+          <svg class="experience-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <span><strong data-en="Lunch menu">Menú mediodía</strong><small data-en="Available at lunchtime">Disponible en horario de comida</small></span>
+          <span class="entry-arrow" aria-hidden="true">↗</span>
+        </a>
+      </nav>
     </main>
 
-    <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
+    <footer class="site-footer">
+      <details class="footer-menu">
+        <summary>
+          <span class="sr-only" data-en="Explore me!">!EXPLÓRAME!</span>
+          <span class="footer-title" aria-hidden="true">
+            <span>!</span><span>E</span><span>X</span><span>P</span><span>L</span><span>Ó</span><span>R</span><span>A</span><span>M</span><span>E</span><span>!</span>
+          </span>
+          <svg class="footer-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 15 8-8 8 8"/></svg>
+        </summary>
+        <nav class="footer-links" aria-label="!EXPLÓRAME!" data-en-label="Explore me!">
+          <a href="https://sites.google.com/view/rest-ocha-yaki/cartaqr" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true"><use href="#icon-menu" /></svg>
+            <span data-en="Digital menu">Carta digital</span>
+          </a>
+          <button type="button" data-panel="instalaciones" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13m-10 0v-6h6v6M9 10h6"/></svg>
+            <span data-en="Our space">Instalaciones</span>
+          </button>
+          <button type="button" data-panel="dedicacion" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9a4.5 4.5 0 0 1 6.4 6.4L12 20Z"/></svg>
+            <span data-en="Our approach">Dedicación</span>
+          </button>
+          <a href="https://maps.app.goo.gl/r7FrimHaP5CUp7F19" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <span data-en="Location">Localización</span>
+          </a>
+        </nav>
+      </details>
+    </footer>
 
-      const buttons = document.querySelectorAll(".menu-btn");
+    <dialog class="space-dialog" id="instalaciones" aria-labelledby="instalaciones-title">
+      <header class="space-header">
+        <h2 id="instalaciones-title" data-en="Our space">Instalaciones</h2>
+        <form method="dialog"><button class="space-close" aria-label="Cerrar" data-en-label="Close" autofocus>×</button></form>
+      </header>
+      <p id="space-help" class="space-help" data-en="Swipe up for more photos. Drag sideways or use the arrow keys to explore the image.">Desliza hacia arriba para ver más. Arrastra de lado o usa las flechas del teclado para explorar la foto.</p>
+      <div class="space-feed">
+        <article class="space-post">
+          <div class="space-photo" data-motion="widen" style="--focus-x:50%; --focus-y:46%" tabindex="0" role="group" aria-labelledby="space-5879" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015879.webp" alt="" decoding="async" fetchpriority="high" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5879" data-en="The name before the door">El nombre antes que la puerta</h3>
+            <p data-en="A flash of yellow calls from the street. The rest begins when you step inside.">El amarillo llama desde la calle. Lo demás empieza al cruzar.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:63%; --focus-y:28%" tabindex="0" role="group" aria-labelledby="space-6205" aria-describedby="space-help">
+            <img src="img/instalaciones/P1016205.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-6205" data-en="Where daylight comes in">Donde entra el día</h3>
+            <p data-en="A little of the street lingers in the light. Inside, time already moves more slowly.">Todavía queda un poco de calle en la luz. Dentro, el tiempo ya va más despacio.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:51%; --focus-y:22%" tabindex="0" role="group" aria-labelledby="space-6212" aria-describedby="space-help">
+            <img src="img/instalaciones/P1016212.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-6212" data-en="The golden hour">La hora dorada</h3>
+            <p data-en="Some hours invite you to stay a little longer. Here, that hour seems to last all evening.">A ciertas horas, apetece quedarse un poco más. Aquí esa hora parece durar toda la noche.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="widen" style="--focus-x:44%; --focus-y:57%" tabindex="0" role="group" aria-labelledby="space-6199" aria-describedby="space-help">
+            <img src="img/instalaciones/P1016199.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-6199" data-en="A place for you">Un sitio para ti</h3>
+            <p data-en="Some tables seem to be waiting for you. This one holds the quiet before the first conversation.">Hay mesas que parecen esperarte. Esta guarda el silencio justo antes de la primera conversación.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:53%; --focus-y:44%" tabindex="0" role="group" aria-labelledby="space-5890" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015890.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5890" data-en="Before the toast">Antes del brindis</h3>
+            <p data-en="The first toast often starts before anyone sits down, with someone asking, “Shall we get a bottle?”">El primer brindis suele decidirse antes de sentarse. A veces basta con que alguien diga: «¿Pedimos una botella?».</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:48%; --focus-y:68%" tabindex="0" role="group" aria-labelledby="space-5877" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015877.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5877" data-en="The table is set">La mesa está puesta</h3>
+            <p data-en="Everything is in its place. All that’s missing is what brings a table to life: the people around it.">Todo tiene su sitio. Falta lo que hace que una mesa cobre vida: la gente que se sienta a ella.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:64%; --focus-y:39%" tabindex="0" role="group" aria-labelledby="space-5880" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015880.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5880" data-en="The last of the daylight">La última luz de fuera</h3>
+            <p data-en="Afternoon lingers in the glass while someone inside decides to stay a little longer.">La tarde se va quedando en el cristal mientras dentro alguien decide alargar la sobremesa.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="widen" style="--focus-x:56%; --focus-y:48%" tabindex="0" role="group" aria-labelledby="space-5881" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015881.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5881" data-en="The golden guardian">El guardián dorado</h3>
+            <p data-en="There’s a moment when your eyes wander of their own accord. Here they have a good reason.">Hay un instante en que la mirada se desvía sola. Aquí tiene una buena razón.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:43%; --focus-y:70%" tabindex="0" role="group" aria-labelledby="space-5882" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015882.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5882" data-en="A corner for quiet conversation">Un rincón para hablar bajo</h3>
+            <p data-en="The kind of corner where a confidence fits neatly between two glasses.">De esos sitios donde una confidencia cabe entera entre dos copas.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:54%; --focus-y:28%" tabindex="0" role="group" aria-labelledby="space-5883" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015883.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5883" data-en="A sky indoors">Un cielo bajo techo</h3>
+            <p data-en="Your eyes wander upwards. By the time they return to the table, the evening feels different.">La mirada sube un momento. Cuando vuelve a la mesa, la noche ya parece otra.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="widen" style="--focus-x:52%; --focus-y:45%" tabindex="0" role="group" aria-labelledby="space-5884" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015884.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5884" data-en="Before the first bite">Antes del primer bocado</h3>
+            <p data-en="That brief moment when you’re already at home and haven’t ordered a thing.">Ese breve momento en que ya estás a gusto y aún no has pedido nada.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:38%; --focus-y:62%" tabindex="0" role="group" aria-labelledby="space-5889" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015889.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5889" data-en="In a low voice">A media voz</h3>
+            <p data-en="Some corners make you lower your voice and let the conversation do the rest.">La sala tiene rincones que invitan a bajar el volumen y dejar que la conversación haga el resto.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:56%; --focus-y:46%" tabindex="0" role="group" aria-labelledby="space-5891" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015891.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5891" data-en="A pause by the wine shelves">Una pausa en la bodega</h3>
+            <p data-en="Choosing what to drink can be the first way to decide how you’d like the evening to go.">Elegir qué beber puede ser la primera manera de decidir cómo quieres pasar la noche.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="widen" style="--focus-x:46%; --focus-y:53%" tabindex="0" role="group" aria-labelledby="space-5892" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015892.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5892" data-en="What lingers in the glass">Lo que queda en el cristal</h3>
+            <p data-en="Between indoors and out, there’s a moment when the street still seems to sit at the table.">Entre dentro y fuera hay un instante en el que la calle todavía parece sentada a la mesa.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="widen" style="--focus-x:51%; --focus-y:48%" tabindex="0" role="group" aria-labelledby="space-5893" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015893.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5893" data-en="Light takes its time">La luz se toma su tiempo</h3>
+            <p data-en="The glass holds on to the light the way an after-dinner conversation holds someone who meant to leave.">El cristal retiene la luz como una sobremesa retiene a quien ya iba a marcharse.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="widen" style="--focus-x:54%; --focus-y:47%" tabindex="0" role="group" aria-labelledby="space-5894" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015894.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5894" data-en="The wine waits, too">El vino también espera</h3>
+            <p data-en="Some bottles go unnoticed until someone suggests finding something, anything, to celebrate.">Hay botellas que pasan desapercibidas hasta que alguien propone celebrar cualquier cosa.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:61%; --focus-y:55%" tabindex="0" role="group" aria-labelledby="space-5895" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015895.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5895" data-en="The difficult choice">La difícil elección</h3>
+            <p data-en="Sometimes the best part of choosing is that no one at the table is in a hurry to decide.">A veces la mejor parte de elegir es que nadie en la mesa tiene prisa por decidir.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:56%; --focus-y:25%" tabindex="0" role="group" aria-labelledby="space-5900" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015900.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5900" data-en="Night above the tables">La noche sobre las mesas</h3>
+            <p data-en="You look up and understand why asking for the bill can wait a little longer here.">Uno levanta la vista y entiende por qué aquí cuesta un poco más pedir la cuenta.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:43%; --focus-y:48%" tabindex="0" role="group" aria-labelledby="space-5901" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015901.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5901" data-en="When the dining room wakes">Cuando el salón despierta</h3>
+            <p data-en="In daylight the room has a different kind of calm. Light arrives before conversation.">De día, el lugar tiene otra calma. La luz llega antes que las conversaciones.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:53%; --focus-y:53%" tabindex="0" role="group" aria-labelledby="space-5903" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015903.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5903" data-en="On the way to your table">El camino a tu mesa</h3>
+            <p data-en="There’s a small pleasure in following someone to your table, wondering where you’ll end up.">Hay un pequeño placer en seguir a quien te lleva a tu sitio y preguntarte dónde acabarás sentado.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:59%; --focus-y:51%" tabindex="0" role="group" aria-labelledby="space-5904" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015904.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5904" data-en="Another conversation further in">Al fondo, otra conversación</h3>
+            <p data-en="From here you can imagine several evenings unfolding at once, one at every table.">Desde aquí se adivinan varias noches a la vez. Cada mesa lleva la suya.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:63%; --focus-y:38%" tabindex="0" role="group" aria-labelledby="space-5906" aria-describedby="space-help">
+            <img src="img/instalaciones/P1015906.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-5906" data-en="A corner you come upon">Un rincón que se descubre</h3>
+            <p data-en="It’s the kind of corner you catch out of the corner of your eye and remember later, when you think of dinner.">Es uno de esos lugares que ves de reojo y recuerdas después, al pensar en la cena.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:42%; --focus-y:68%" tabindex="0" role="group" aria-labelledby="space-6197" aria-describedby="space-help">
+            <img src="img/instalaciones/P1016197.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-6197" data-en="The seat you’d choose">La silla que escogerías</h3>
+            <p data-en="Someone always arrives and says, “I’ll sit here.” This corner makes you want to be that person.">Siempre hay alguien que llega y dice «yo me siento aquí». Este rincón invita a decirlo.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:52%; --focus-y:29%" tabindex="0" role="group" aria-labelledby="space-6198" aria-describedby="space-help">
+            <img src="img/instalaciones/P1016198.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-6198" data-en="The evening settles in">La noche baja un poco</h3>
+            <p data-en="Some light makes it easy to forget the time. In this room it falls right across the table.">Hay una luz que hace fácil olvidarse del reloj. En esta sala cae justo sobre la mesa.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:52%; --focus-y:24%" tabindex="0" role="group" aria-labelledby="space-6201" aria-describedby="space-help">
+            <img src="img/instalaciones/P1016201.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-6201" data-en="One last look up">Un último vistazo hacia arriba</h3>
+            <p data-en="Before you reach the far end, the plants make you look up and take a little longer getting there.">Antes de llegar al fondo, las plantas consiguen que levantes la vista y alargues un poco el paso.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:64%; --focus-y:59%" tabindex="0" role="group" aria-labelledby="space-6203" aria-describedby="space-help">
+            <img src="img/instalaciones/P1016203.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-6203" data-en="The quiet hum of the counter">El rumor del mostrador</h3>
+            <p data-en="The dining room has its chatter. By the counter you sense the rhythm that keeps it going.">El salón tiene su charla. Junto al mostrador se intuye el ritmo que la sostiene.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:66%; --focus-y:30%" tabindex="0" role="group" aria-labelledby="space-6204" aria-describedby="space-help">
+            <img src="img/instalaciones/P1016204.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-6204" data-en="Little moons">Pequeñas lunas</h3>
+            <p data-en="Caught with a sideways glance, the lights seem to float. It’s a fine place to lose your train of thought for a second.">De reojo, las luces parecen flotar. Es un buen sitio para perder el hilo un segundo.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="widen" style="--focus-x:51%; --focus-y:70%" tabindex="0" role="group" aria-labelledby="space-6206" aria-describedby="space-help">
+            <img src="img/instalaciones/P1016206.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-6206" data-en="The promise of a plate">La promesa de un plato</h3>
+            <p data-en="The ceramics arrive before the food. For a moment, they hold everything you might be in the mood for.">La cerámica llega antes que la comida. Por un instante, cabe en ella todo lo que apetece.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:43%; --focus-y:60%" tabindex="0" role="group" aria-labelledby="space-6207" aria-describedby="space-help">
+            <img src="img/instalaciones/P1016207.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-6207" data-en="One table among many">Una mesa entre muchas</h3>
+            <p data-en="Even in a full dining room, the evening can feel like it belongs to your own little group. That’s the pleasure of a good table.">En un salón lleno puedes sentir que la noche es solo de los tuyos. Esa es la gracia de una buena mesa.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:55%; --focus-y:34%" tabindex="0" role="group" aria-labelledby="space-6208" aria-describedby="space-help">
+            <img src="img/instalaciones/P1016208.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-6208" data-en="The room, seen again">La sala vista de nuevo</h3>
+            <p data-en="Move seats and the evening changes. From here, the same room holds corners you hadn’t noticed.">Cambiar de sitio cambia la noche. Desde aquí, el mismo salón guarda rincones que antes no habías visto.</p>
+          </div>
+        </article>
+        <article class="space-post">
+          <div class="space-photo" data-motion="seek" style="--focus-x:62%; --focus-y:28%" tabindex="0" role="group" aria-labelledby="space-6211" aria-describedby="space-help">
+            <img src="img/instalaciones/P1016211.webp" alt="" decoding="async" loading="lazy" draggable="false" />
+          </div>
+          <div class="space-caption">
+            <h3 id="space-6211" data-en="What catches your eye">Lo que se lleva la mirada</h3>
+            <p data-en="On your way out, you might remember the light first. Then who was sitting with you.">Al salir, quizá recuerdes primero la luz. Luego, con quién estabas sentado.</p>
+          </div>
+        </article>
+      </div>
+    </dialog>
+    <dialog class="info-panel" id="dedicacion" aria-labelledby="dedicacion-title">
+      <form method="dialog"><button type="submit" class="panel-close" aria-label="Cerrar" data-en-label="Close" autofocus>×</button></form>
+      <h2 id="dedicacion-title" data-en="Our approach">Dedicación</h2>
+      <p data-en="At Ocha-Yaki, we want every visit to be a chance to share a meal and try something new.">En Ocha-Yaki queremos que cada visita sea una ocasión para compartir mesa y probar algo nuevo.</p>
+    </dialog>
 
-      buttons.forEach((button) => {
-        button.addEventListener("click", () => {
-          button.style.transform = "scale(0.97)";
+    <dialog id="nye-promo" class="nye-promo" aria-labelledby="nye-promo-title" aria-describedby="nye-promo-details">
+      <button type="button" class="nye-close" autofocus><span aria-hidden="true">×</span><span class="sr-only" data-en="Close New Year’s Eve announcement">Cerrar anuncio de Nochevieja</span></button>
+      <a class="nye-poster" href="index_ocha-yaki.html" aria-labelledby="nye-promo-title nye-promo-details">
+        <h2 id="nye-promo-title"><span data-en="Dinner on">Cena de</span><em data-en="New Year’s Eve">Nochevieja</em></h2>
+        <div class="nye-offer" id="nye-promo-details">
+          <p class="nye-price"><span>49</span><span class="nye-cents">,00</span><span class="nye-euro">€</span></p>
+          <p class="nye-person" data-en="PER PERSON · VAT INCLUDED">POR PERSONA · IVA INCLUIDO</p>
+          <p class="nye-buffet" data-en="ALL YOU CAN EAT">BUFFET LIBRE</p>
+          <p class="nye-english">ALL YOU CAN EAT</p>
+          <p class="nye-drinks" data-en="UNLIMITED DRINKS">BEBIDA ILIMITADA</p>
+        </div>
+      </a>
+    </dialog>
 
-          setTimeout(() => {
-            button.style.transform = "";
-          }, 150);
-        });
-      });
-    </script>
+    <svg class="sr-only" aria-hidden="true">
+      <symbol id="icon-menu" viewBox="0 0 24 24">
+        <path d="M8 4h12v16H8a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3Zm-3 13a3 3 0 0 1 3-3h12M9 8h7m-7 3h5"/>
+      </symbol>
+    </svg>
   </body>
 </html>

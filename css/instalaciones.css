@@ -1,0 +1,140 @@
+html:has(.space-dialog[open]) { overflow: hidden; }
+
+.space-dialog {
+  inset: 0;
+  width: min(100%, 570px);
+  height: min(100dvh, 920px);
+  max-width: none;
+  max-height: none;
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+  color: var(--ink);
+  overflow: hidden;
+}
+
+.space-dialog[open] {
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr);
+}
+
+.space-dialog::backdrop { background: #100c0be0; }
+
+.space-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: calc(8px + env(safe-area-inset-top)) 16px 8px;
+  background: #232522;
+  color: #fff7ec;
+}
+
+.space-header h2 {
+  margin: 0;
+  font: 400 25px/1.2 Georgia, serif;
+}
+
+.space-close {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid #a89d90;
+  border-radius: 50%;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+  font-size: 27px;
+  line-height: 1;
+}
+
+.space-help {
+  margin: 0;
+  padding: 8px 16px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.space-feed {
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scroll-snap-type: y proximity;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.space-post {
+  scroll-snap-align: start;
+  background: var(--card);
+  border-bottom: 8px solid var(--paper);
+}
+
+.space-photo {
+  height: clamp(220px, 66dvh, 620px);
+  overflow: hidden;
+  background: #232522;
+  cursor: grab;
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+}
+
+.space-photo:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+
+.space-photo.is-dragging { cursor: grabbing; }
+
+.space-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  object-position: 50% 50%;
+}
+
+.space-photo[data-motion="widen"] img {
+  object-position: var(--focus-x) var(--focus-y);
+  transform: translate(calc((50% - var(--focus-x)) * .65), calc((50% - var(--focus-y)) * .65)) scale(1.68);
+}
+
+.space-photo.is-visible img {
+  animation: space-scan 6.8s cubic-bezier(.32, .05, .24, 1) both;
+}
+
+.space-photo[data-motion="widen"].is-visible img { animation-direction: reverse; }
+
+.space-photo.is-manual img {
+  animation: none;
+  object-position: var(--photo-position-x, 50%) var(--photo-position-y, 50%);
+  transform: translate(var(--photo-offset-x, 0%), var(--photo-offset-y, 0%)) scale(var(--photo-zoom, 1.3));
+}
+
+@keyframes space-scan {
+  from { object-position: 50% 50%; transform: scale(1.04); }
+  to {
+    object-position: var(--focus-x) var(--focus-y);
+    transform: translate(calc((50% - var(--focus-x)) * .65), calc((50% - var(--focus-y)) * .65)) scale(1.68);
+  }
+}
+
+.space-caption { padding: 16px 20px 22px; }
+.space-caption h3 { margin: 0 0 6px; font: 400 clamp(24px, 5vw, 29px)/1.15 Georgia, serif; }
+.space-caption p { margin: 0; color: var(--muted); font: 400 16px/1.45 Georgia, serif; }
+
+@media (max-width: 600px) {
+  .space-dialog { border: none; border-radius: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .space-photo.is-visible img,
+  .space-photo[data-motion="widen"]:not(.is-manual) img {
+    animation: none;
+    transform: none;
+    object-position: 50% 50%;
+  }
+}
