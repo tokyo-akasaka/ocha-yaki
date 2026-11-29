@@ -1,0 +1,879 @@
+{
+  "availability": {
+    "es": "De lunes a viernes, excepto festivos.",
+    "en": "Monday to Friday, excluding public holidays."
+  },
+  "choice": {
+    "es": "Elige 2 primeros y 1 segundo. Incluye 1 bebida y 1 helado o café.",
+    "en": "Choose 2 starters and 1 main. Includes 1 drink and 1 ice cream or coffee."
+  },
+  "prices": {
+    "standard": 16.9,
+    "sushi": 17.9
+  },
+  "categories": [
+    {
+      "id": "primeros",
+      "name": {
+        "es": "Primeros · Elige 2",
+        "en": "Starters · Choose 2"
+      },
+      "icon": "starter"
+    },
+    {
+      "id": "segundos",
+      "name": {
+        "es": "Segundos · Elige 1",
+        "en": "Mains · Choose 1"
+      },
+      "icon": "bowl"
+    },
+    {
+      "id": "sushi",
+      "name": {
+        "es": "Segundos · Sushi",
+        "en": "Sushi mains"
+      },
+      "icon": "sushi"
+    }
+  ],
+  "dishes": [
+    {
+      "reference": "E1",
+      "category": "primeros",
+      "name": {
+        "es": "Takoyaki",
+        "en": "Takoyaki"
+      },
+      "description": {
+        "es": "Fantásticas bolitas de pulpo y salsa takoyaki 2u",
+        "en": "Fantastic octopus balls takoyaki sauce 2 pcs."
+      },
+      "allergens": [
+        "gluten",
+        "sesame",
+        "egg",
+        "molluscs",
+        "soy"
+      ],
+      "image": "img/carta/lunch/e1.webp",
+      "sourcePage": 2,
+      "imageAspect": "382 / 227"
+    },
+    {
+      "reference": "E2",
+      "category": "primeros",
+      "name": {
+        "es": "Sushi quingo",
+        "en": "Sushi quingo"
+      },
+      "description": {
+        "es": "Bolas de arroz frito con queso 2 uds.",
+        "en": "Fried rice balls with cheese 2 pcs."
+      },
+      "allergens": [
+        "gluten",
+        "sesame",
+        "egg",
+        "milk",
+        "sulphites"
+      ],
+      "image": "img/carta/lunch/e2.webp",
+      "sourcePage": 2,
+      "imageAspect": "382 / 227"
+    },
+    {
+      "reference": "E3",
+      "category": "primeros",
+      "name": {
+        "es": "Gyoza vegetal",
+        "en": "Gyoza vegetal"
+      },
+      "description": {
+        "es": "Empanadillas japonesas rellenas de mix de verduras con mayonesa picante 4 uds.",
+        "en": "Japanese dumplings filled with mixed vegetables and spicy mayonnaise 4 pcs."
+      },
+      "allergens": [
+        "mustard",
+        "gluten",
+        "egg",
+        "soy"
+      ],
+      "image": "img/carta/lunch/e3.webp",
+      "sourcePage": 2,
+      "imageAspect": "381 / 225"
+    },
+    {
+      "reference": "E4",
+      "category": "primeros",
+      "name": {
+        "es": "Tiras de pollo",
+        "en": "Chicken strips"
+      },
+      "description": {
+        "es": "Pollo con salsa chili 5 uds.",
+        "en": "Chicken with chili sauce 5 pcs."
+      },
+      "allergens": [
+        "gluten",
+        "milk",
+        "egg",
+        "soy"
+      ],
+      "image": "img/carta/lunch/e4.webp",
+      "sourcePage": 2,
+      "imageAspect": "385 / 227"
+    },
+    {
+      "reference": "E5",
+      "category": "primeros",
+      "name": {
+        "es": "Harumaki",
+        "en": "Harumaki"
+      },
+      "description": {
+        "es": "Rollitos con verdura 5 uds.",
+        "en": "Rolls with vegetables 5 pcs."
+      },
+      "allergens": [
+        "gluten",
+        "sulphites",
+        "egg"
+      ],
+      "image": "img/carta/lunch/e5.webp",
+      "sourcePage": 2,
+      "imageAspect": "385 / 226"
+    },
+    {
+      "reference": "E6",
+      "category": "primeros",
+      "name": {
+        "es": "Cha giò hai san",
+        "en": "Cha giò hai san"
+      },
+      "description": {
+        "es": "Rollitos de marisco 4 uds. por 2 personas",
+        "en": "Seafood rolls 4 pcs. serves 2 people"
+      },
+      "allergens": [
+        "gluten",
+        "sulphites",
+        "egg",
+        "fish"
+      ],
+      "image": "img/carta/lunch/e6.webp",
+      "sourcePage": 2,
+      "twoPersons": true,
+      "imageAspect": "382 / 227"
+    },
+    {
+      "reference": "E7",
+      "category": "primeros",
+      "name": {
+        "es": "Ebi kimono",
+        "en": "Ebi kimono"
+      },
+      "description": {
+        "es": "Gambas en kimono 6 uds.",
+        "en": "Prawns in kimono 6 pcs."
+      },
+      "allergens": [
+        "gluten",
+        "sesame",
+        "egg",
+        "crustaceans"
+      ],
+      "image": "img/carta/lunch/e7.webp",
+      "sourcePage": 3,
+      "imageAspect": "386 / 227"
+    },
+    {
+      "reference": "E9",
+      "category": "primeros",
+      "name": {
+        "es": "Carpacho de salmón",
+        "en": "Salmon carpaccio"
+      },
+      "description": {
+        "es": "Salmón, mango y salsa ponzu. 4 unidades para 2 personas.",
+        "en": "Salmon, mango and ponzu sauce. 4 pieces for 2 people."
+      },
+      "allergens": [
+        "mustard",
+        "gluten",
+        "fish",
+        "soy"
+      ],
+      "image": "img/carta/lunch/e9.webp",
+      "sourcePage": 3,
+      "twoPersons": true,
+      "imageAspect": "382 / 228"
+    },
+    {
+      "reference": "E10",
+      "category": "primeros",
+      "name": {
+        "es": "Carpacho de pez mantequilla",
+        "en": "Butterfish carpaccio"
+      },
+      "description": {
+        "es": "Con salsa ponzu y tobiko 4 uds. por 2 personas",
+        "en": "With ponzu sauce and tobiko 4 pcs. serves 2 people"
+      },
+      "allergens": [
+        "gluten",
+        "fish",
+        "egg",
+        "soy",
+        "sulphites"
+      ],
+      "image": "img/carta/lunch/e10.webp",
+      "sourcePage": 3,
+      "twoPersons": true,
+      "imageAspect": "381 / 227"
+    },
+    {
+      "reference": "E11",
+      "category": "primeros",
+      "name": {
+        "es": "Edamame",
+        "en": "Edamame"
+      },
+      "description": {
+        "es": "Soja verde con sal",
+        "en": "Green soybeans with salt"
+      },
+      "allergens": [
+        "soy"
+      ],
+      "image": "img/carta/lunch/e11.webp",
+      "sourcePage": 3,
+      "imageAspect": "380 / 224"
+    },
+    {
+      "reference": "ES12",
+      "category": "primeros",
+      "name": {
+        "es": "Maguro abokado",
+        "en": "Maguro abokado"
+      },
+      "description": {
+        "es": "Ensalada mezclum con atún, aguacate, salsa de la casa y yuzu",
+        "en": "Mesclun salad with tuna, avocado and house sauce with yuzu"
+      },
+      "allergens": [
+        "gluten",
+        "sulphites",
+        "sesame",
+        "fish",
+        "soy"
+      ],
+      "image": "img/carta/lunch/es12.webp",
+      "sourcePage": 3,
+      "imageAspect": "385 / 257"
+    },
+    {
+      "reference": "ES13",
+      "category": "primeros",
+      "name": {
+        "es": "Ebi shake sarada",
+        "en": "Ebi shake sarada"
+      },
+      "description": {
+        "es": "Ensalada mezclum con salmón y gambas, salsa de la casa con yuzu",
+        "en": "Mesclun salad with salmon and shrimp, house sauce with yuzu"
+      },
+      "allergens": [
+        "soy",
+        "fish",
+        "gluten",
+        "sesame",
+        "sulphites",
+        "crustaceans",
+        "egg"
+      ],
+      "image": "img/carta/lunch/es13.webp",
+      "sourcePage": 4,
+      "imageAspect": "381 / 227"
+    },
+    {
+      "reference": "ES14",
+      "category": "primeros",
+      "name": {
+        "es": "Wakame sarada",
+        "en": "Wakame sarada"
+      },
+      "description": {
+        "es": "Ensalada de alga",
+        "en": "Seaweed salad"
+      },
+      "allergens": [
+        "soy",
+        "sesame"
+      ],
+      "image": "img/carta/lunch/es14.webp",
+      "sourcePage": 4,
+      "imageAspect": "386 / 226"
+    },
+    {
+      "reference": "ES16",
+      "category": "primeros",
+      "name": {
+        "es": "Mini tartar de salmón",
+        "en": "Mini salmon tartare"
+      },
+      "description": {
+        "es": "Salmón picado con salsa de trufa, sésamo. Acompañado pan de gamba indonesia. por 2 personas",
+        "en": "Chopped salmon with truffle and sesame sauce. Served with Indonesian prawn crackers. serves 2 people"
+      },
+      "allergens": [
+        "soy",
+        "fish",
+        "sesame",
+        "gluten",
+        "egg"
+      ],
+      "image": "img/carta/lunch/es16.webp",
+      "sourcePage": 4,
+      "twoPersons": true,
+      "imageAspect": "381 / 224",
+      "allergenConflict": true
+    },
+    {
+      "reference": "ES17",
+      "category": "primeros",
+      "name": {
+        "es": "Shake abokado",
+        "en": "Shake abokado"
+      },
+      "description": {
+        "es": "Ensalada mezclum; salmón, aguacate, salsa de la casa y yuzu",
+        "en": "Mesclun salad; salmon and avocado and house sauce with yuzu"
+      },
+      "allergens": [
+        "soy",
+        "fish",
+        "egg",
+        "gluten",
+        "sesame",
+        "sulphites"
+      ],
+      "image": "img/carta/lunch/es17.webp",
+      "sourcePage": 4,
+      "imageAspect": "385 / 226"
+    },
+    {
+      "reference": "ES18",
+      "category": "primeros",
+      "name": {
+        "es": "Wakame abokado",
+        "en": "Wakame abokado"
+      },
+      "description": {
+        "es": "Ensalada mezclum con wakame y aguacate",
+        "en": "Mesclun salad, with wakame and avocado"
+      },
+      "allergens": [
+        "soy",
+        "sulphites",
+        "egg",
+        "mustard",
+        "sesame"
+      ],
+      "image": "img/carta/lunch/es18.webp",
+      "sourcePage": 4,
+      "imageAspect": "382 / 227"
+    },
+    {
+      "reference": "ES20",
+      "category": "primeros",
+      "name": {
+        "es": "Gyoza tori",
+        "en": "Gyoza tori"
+      },
+      "description": {
+        "es": "Ravioli con pollo y verduras 6 uds.",
+        "en": "Ravioli with chicken and vegetables 6 pcs."
+      },
+      "allergens": [
+        "soy",
+        "gluten",
+        "sulphites",
+        "milk",
+        "egg"
+      ],
+      "image": "img/carta/lunch/es20.webp",
+      "sourcePage": 5,
+      "imageAspect": "384 / 226"
+    },
+    {
+      "reference": "E21",
+      "category": "primeros",
+      "name": {
+        "es": "Gyoza de la casa",
+        "en": "House gyoza"
+      },
+      "description": {
+        "es": "Empanadilla con carne picada y verdura, hecho a mano 4 uds. por 2 personas",
+        "en": "Dumplings with minced meat and vegetables, handmade 4 pcs. serves 2 people"
+      },
+      "allergens": [
+        "soy",
+        "egg",
+        "gluten",
+        "sulphites"
+      ],
+      "image": "img/carta/lunch/e21.webp",
+      "sourcePage": 5,
+      "twoPersons": true,
+      "imageAspect": "381 / 227"
+    },
+    {
+      "reference": "GY22",
+      "category": "primeros",
+      "name": {
+        "es": "Butaman",
+        "en": "Butaman"
+      },
+      "description": {
+        "es": "Ravioli con carne 4 uds.",
+        "en": "Ravioli with meat 4 pcs."
+      },
+      "allergens": [
+        "soy",
+        "sulphites",
+        "gluten",
+        "egg"
+      ],
+      "image": "img/carta/lunch/gy22.webp",
+      "sourcePage": 5,
+      "imageAspect": "384 / 226"
+    },
+    {
+      "reference": "GY23",
+      "category": "primeros",
+      "name": {
+        "es": "Dimsum",
+        "en": "Dimsum"
+      },
+      "description": {
+        "es": "2 hakao cantones y 2 shaomai con gamba y verdura",
+        "en": "2 Cantonese hakao and 2 shaomai with shrimpand vegetables"
+      },
+      "allergens": [
+        "soy",
+        "crustaceans",
+        "egg",
+        "gluten",
+        "sulphites"
+      ],
+      "image": "img/carta/lunch/gy23.webp",
+      "sourcePage": 5,
+      "imageAspect": "390 / 229"
+    },
+    {
+      "reference": "GY26",
+      "category": "primeros",
+      "name": {
+        "es": "Gwa bao (angus)",
+        "en": "Gwa bao (angus)"
+      },
+      "description": {
+        "es": "Gwa bao de ternera, rúcula, mayonesa picante",
+        "en": "Beef bao ban, arugula, spicy mayonnaise"
+      },
+      "allergens": [
+        "gluten",
+        "sulphites",
+        "milk",
+        "egg"
+      ],
+      "image": "img/carta/lunch/gy26.webp",
+      "sourcePage": 5,
+      "imageAspect": "384 / 227"
+    },
+    {
+      "reference": "GY25",
+      "category": "primeros",
+      "name": {
+        "es": "Gwa bao (pato)",
+        "en": "Gwa bao (pato)"
+      },
+      "description": {
+        "es": "Gwa bao de pato, rúcula",
+        "en": "Duck bao gwa, lettuce"
+      },
+      "allergens": [
+        "gluten",
+        "milk",
+        "sulphites"
+      ],
+      "image": "img/carta/lunch/gy25.webp",
+      "sourcePage": 5,
+      "imageAspect": "384 / 242"
+    },
+    {
+      "reference": "DR103",
+      "category": "segundos",
+      "name": {
+        "es": "Katsudon",
+        "en": "Katsudon"
+      },
+      "description": {
+        "es": "Pollo empanado con huevo y cebolla sobre cama de arroz",
+        "en": "Breaded chicken with egg and onion on a bed of rice"
+      },
+      "allergens": [
+        "soy",
+        "gluten",
+        "sesame",
+        "egg"
+      ],
+      "image": "img/carta/lunch/dr103.webp",
+      "sourcePage": 6,
+      "imageAspect": "384 / 226"
+    },
+    {
+      "reference": "DR102",
+      "category": "segundos",
+      "name": {
+        "es": "Teriyaki de pollo con arroz",
+        "en": "Chicken teriyaki with rice"
+      },
+      "description": {
+        "es": "Pollo, cebolla, salsa teriyaki con arroz",
+        "en": "Chicken, onion, teriyaki sauce with rice"
+      },
+      "allergens": [
+        "soy",
+        "sesame",
+        "gluten"
+      ],
+      "image": "img/carta/lunch/dr102.webp",
+      "sourcePage": 6,
+      "imageAspect": "382 / 226"
+    },
+    {
+      "reference": "CR114",
+      "category": "segundos",
+      "name": {
+        "es": "Pollo kung pao",
+        "en": "Kung pao chicken"
+      },
+      "description": {
+        "es": "Pollo kung pao",
+        "en": "Kung pao chicken"
+      },
+      "allergens": [
+        "soy",
+        "celery",
+        "peanuts",
+        "gluten"
+      ],
+      "image": "img/carta/lunch/cr114.webp",
+      "sourcePage": 6,
+      "imageAspect": "384 / 226"
+    },
+    {
+      "reference": "CR124",
+      "category": "segundos",
+      "name": {
+        "es": "Chikin teriyaki",
+        "en": "Chikin teriyaki"
+      },
+      "description": {
+        "es": "Muslo de pollo a la plancha en salsa teriyaki",
+        "en": "Chicken drumstick grilled in teriyaki sauce"
+      },
+      "allergens": [
+        "soy",
+        "gluten",
+        "sesame",
+        "sulphites"
+      ],
+      "image": "img/carta/lunch/cr124.webp",
+      "sourcePage": 6,
+      "imageAspect": "384 / 227"
+    },
+    {
+      "reference": "CR129",
+      "category": "segundos",
+      "name": {
+        "es": "Pollo estilo thai",
+        "en": "Thai-style chicken"
+      },
+      "description": {
+        "es": "Pollo con salsa de curry picante, arroz (opcional)",
+        "en": "Chicken with spicy curry sauce, rice (optional)"
+      },
+      "allergens": [
+        "sesame"
+      ],
+      "image": "img/carta/lunch/cr129.webp",
+      "sourcePage": 6,
+      "imageAspect": "371 / 226"
+    },
+    {
+      "reference": "CR139",
+      "category": "segundos",
+      "name": {
+        "es": "Gambas estilo thai",
+        "en": "Thai-style prawns"
+      },
+      "description": {
+        "es": "Gambas con salsa de curry picante. Arroz opcional.",
+        "en": "Prawns in a spicy curry sauce. Rice optional."
+      },
+      "allergens": [
+        "sesame"
+      ],
+      "image": "img/carta/lunch/cr139.webp",
+      "sourcePage": 6,
+      "imageAspect": "384 / 243",
+      "allergenConflict": true
+    },
+    {
+      "reference": "UD163",
+      "category": "segundos",
+      "name": {
+        "es": "Duck chow mein",
+        "en": "Duck chow mein"
+      },
+      "description": {
+        "es": "Pato con tallarines y verdura",
+        "en": "Duck with noodles and vegetables"
+      },
+      "allergens": [
+        "soy",
+        "gluten",
+        "sesame"
+      ],
+      "image": "img/carta/lunch/ud163.webp",
+      "sourcePage": 7,
+      "imageAspect": "384 / 226"
+    },
+    {
+      "reference": "DR106",
+      "category": "segundos",
+      "name": {
+        "es": "Kamo donburi",
+        "en": "Kamo donburi"
+      },
+      "description": {
+        "es": "Carne de la pechuga de pato sobre cama de arroz",
+        "en": "Meat of duck breast on a bed of rice"
+      },
+      "allergens": [
+        "soy",
+        "sesame",
+        "gluten",
+        "sulphites"
+      ],
+      "image": "img/carta/lunch/dr106.webp",
+      "sourcePage": 7,
+      "imageAspect": "384 / 226"
+    },
+    {
+      "reference": "DR104",
+      "category": "segundos",
+      "name": {
+        "es": "Gyudon",
+        "en": "Gyudon"
+      },
+      "description": {
+        "es": "Ternera sobre cama de arroz",
+        "en": "Veal on a bed of rice"
+      },
+      "allergens": [
+        "soy",
+        "sesame",
+        "gluten"
+      ],
+      "image": "img/carta/lunch/dr104.webp",
+      "sourcePage": 7,
+      "imageAspect": "386 / 226"
+    },
+    {
+      "reference": "DR105",
+      "category": "segundos",
+      "name": {
+        "es": "Tori tendon",
+        "en": "Tori tendon"
+      },
+      "description": {
+        "es": "Tempura de pollo sobre cama de arroz",
+        "en": "Chicken tempura on a bed of rice"
+      },
+      "allergens": [
+        "soy",
+        "gluten",
+        "sesame",
+        "sulphites",
+        "egg"
+      ],
+      "image": "img/carta/lunch/dr105.webp",
+      "sourcePage": 7,
+      "imageAspect": "385 / 227"
+    },
+    {
+      "reference": "M161",
+      "category": "segundos",
+      "name": {
+        "es": "Donburi salmón teriaky",
+        "en": "Salmon teriyaki donburi"
+      },
+      "description": {
+        "es": "Salmón con arroz.",
+        "en": "Salmon with rice."
+      },
+      "allergens": [
+        "sesame",
+        "soy",
+        "gluten",
+        "fish"
+      ],
+      "image": "img/carta/lunch/m161.webp",
+      "sourcePage": 7,
+      "imageAspect": "382 / 224"
+    },
+    {
+      "reference": "MR131",
+      "category": "segundos",
+      "name": {
+        "es": "Sepia - al josper",
+        "en": "Josper cuttlefish"
+      },
+      "description": {
+        "es": "Sepia a la brasa en salsa verde",
+        "en": "Grilled cuttlefish in green sauce"
+      },
+      "allergens": [
+        "soy",
+        "molluscs",
+        "gluten"
+      ],
+      "image": "img/carta/lunch/mr131.webp",
+      "sourcePage": 7,
+      "imageAspect": "380 / 241"
+    },
+    {
+      "reference": "CM170",
+      "category": "sushi",
+      "name": {
+        "es": "Mix sushi hoso 12u.",
+        "en": "Mix sushi hoso 12u."
+      },
+      "description": {
+        "es": "2x sushi salmón, 2x sushi atún, 2x sushi gambas, 6 x hosomaki de salmón",
+        "en": "2x salmon sushi, tuna sushi 2x, 2x sushi shrimp, 6 x hosomaki salmon"
+      },
+      "allergens": [
+        "fish",
+        "crustaceans"
+      ],
+      "image": "img/carta/lunch/cm170.webp",
+      "sourcePage": 8,
+      "imageAspect": "384 / 227"
+    },
+    {
+      "reference": "CM171",
+      "category": "sushi",
+      "name": {
+        "es": "Mix samo ebi 12u.",
+        "en": "Mix samo ebi 12u."
+      },
+      "description": {
+        "es": "4x sushi salmón, 4x sushi gambas, 4x california",
+        "en": "4x salmon sushi, 4x shrimp sushi, 4x california"
+      },
+      "allergens": [
+        "fish",
+        "sesame",
+        "gluten",
+        "crustaceans"
+      ],
+      "image": "img/carta/lunch/cm171.webp",
+      "sourcePage": 8,
+      "imageAspect": "385 / 226"
+    },
+    {
+      "reference": "CM172",
+      "category": "sushi",
+      "name": {
+        "es": "Mix samo hoso 14u.",
+        "en": "Mix samo hoso 14u."
+      },
+      "description": {
+        "es": "2x sushi salmón, 2x sushi gambas, 4x california, 6x kapa maki",
+        "en": "2x salmon sushi, 2x shrimp sushi, 4x california, 6x kapa maki"
+      },
+      "allergens": [
+        "fish",
+        "sesame",
+        "gluten",
+        "crustaceans"
+      ],
+      "image": "img/carta/lunch/cm172.webp",
+      "sourcePage": 8,
+      "imageAspect": "381 / 224"
+    },
+    {
+      "reference": "CM173",
+      "category": "sushi",
+      "name": {
+        "es": "Mix hosomaki 18u.",
+        "en": "Mix hosomaki 18u."
+      },
+      "description": {
+        "es": "6x atún maki, 6x aguacate maki, 6x salmón maki",
+        "en": "6x tuna maki, avocado maki 6x, 6x salmon maki"
+      },
+      "allergens": [
+        "fish"
+      ],
+      "image": "img/carta/lunch/cm173.webp",
+      "sourcePage": 8,
+      "imageAspect": "380 / 224"
+    },
+    {
+      "reference": "CM174",
+      "category": "sushi",
+      "name": {
+        "es": "Mix max 14 u.",
+        "en": "Mix max 14 u."
+      },
+      "description": {
+        "es": "2x ebi, 2x saba, 2x shakeburi, 4x shake , 2x manteguia, 2x maguro",
+        "en": "2x ebi, 2x saba, 2x shakeburi, 4x shake, 2x manteguia, 2x maguro"
+      },
+      "allergens": [
+        "sesame",
+        "soy",
+        "gluten",
+        "fish"
+      ],
+      "image": "img/carta/lunch/cm174.webp",
+      "sourcePage": 8,
+      "imageAspect": "382 / 227"
+    },
+    {
+      "reference": "CM175",
+      "category": "sushi",
+      "name": {
+        "es": "Mix sashimi 18u.",
+        "en": "Mix sashimi 18u."
+      },
+      "description": {
+        "es": "2x sushi salmón, 2 atún sushi, 2x sushi gambas, 6x salmón maki, 3x atún sashimi, 3x salmón sashim",
+        "en": "2x salmon sushi, 2 tuna sushi, shrimp sushi 2x, 6x salmon maki, tuna sashimi 3x, 3x salmon sashimi"
+      },
+      "allergens": [
+        "fish",
+        "crustaceans"
+      ],
+      "image": "img/carta/lunch/cm175.webp",
+      "sourcePage": 8,
+      "imageAspect": "381 / 241"
+    }
+  ]
+}

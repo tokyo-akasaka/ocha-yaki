@@ -1,0 +1,3257 @@
+[
+  {
+    "reference": "E1",
+    "category": "entrantes",
+    "name": {
+      "es": "Takoyaki",
+      "en": "Takoyaki"
+    },
+    "description": {
+      "es": "Fantásticas bolitas de pulpo y salsa takoyaki.",
+      "en": "Fantastic octopus balls takoyaki sauce."
+    },
+    "allergens": [
+      "gluten",
+      "sesame",
+      "egg",
+      "molluscs",
+      "soy"
+    ],
+    "image": "img/carta/carta/e1.webp",
+    "sourcePage": 2,
+    "price": 5.0,
+    "imageAspect": "382 / 227",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "E2",
+    "category": "entrantes",
+    "name": {
+      "es": "Sushi quingo",
+      "en": "Sushi quingo"
+    },
+    "description": {
+      "es": "Bolas de arroz frito con queso.",
+      "en": "Fried rice balls with cheese."
+    },
+    "allergens": [
+      "gluten",
+      "sesame",
+      "egg",
+      "milk",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/e2.webp",
+    "sourcePage": 2,
+    "price": 4.8,
+    "imageAspect": "382 / 227",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "E3",
+    "category": "entrantes",
+    "name": {
+      "es": "Gyoza vegetal",
+      "en": "Gyoza vegetal"
+    },
+    "description": {
+      "es": "Empanadillas japonesas rellenas de mix de verduras con mayonesa picante.",
+      "en": "Japanese dumplings filled with mixed vegetables and spicy mayonnaise."
+    },
+    "allergens": [
+      "mustard",
+      "gluten",
+      "egg",
+      "soy"
+    ],
+    "image": "img/carta/carta/e3.webp",
+    "sourcePage": 2,
+    "price": 5.0,
+    "imageAspect": "381 / 225",
+    "portion": {
+      "es": "4 uds.",
+      "en": "4 pcs."
+    }
+  },
+  {
+    "reference": "E4",
+    "category": "entrantes",
+    "name": {
+      "es": "Tiras de pollo",
+      "en": "Chicken strips"
+    },
+    "description": {
+      "es": "Pollo con salsa chili.",
+      "en": "Chicken with chili sauce."
+    },
+    "allergens": [
+      "gluten",
+      "milk",
+      "egg",
+      "soy"
+    ],
+    "image": "img/carta/carta/e4.webp",
+    "sourcePage": 2,
+    "price": 7.8,
+    "imageAspect": "385 / 227",
+    "portion": {
+      "es": "5 uds.",
+      "en": "5 pcs."
+    }
+  },
+  {
+    "reference": "E5",
+    "category": "entrantes",
+    "name": {
+      "es": "Harumaki",
+      "en": "Harumaki"
+    },
+    "description": {
+      "es": "Rollitos con verdura.",
+      "en": "Rolls with vegetables."
+    },
+    "allergens": [
+      "gluten",
+      "sulphites",
+      "egg"
+    ],
+    "image": "img/carta/carta/e5.webp",
+    "sourcePage": 2,
+    "price": 5.8,
+    "imageAspect": "385 / 226",
+    "portion": {
+      "es": "5 uds.",
+      "en": "5 pcs."
+    }
+  },
+  {
+    "reference": "E6",
+    "category": "entrantes",
+    "name": {
+      "es": "Cha giò hai san",
+      "en": "Cha giò hai san"
+    },
+    "description": {
+      "es": "Rollitos de marisco.",
+      "en": "Seafood rolls."
+    },
+    "allergens": [
+      "gluten",
+      "sulphites",
+      "egg",
+      "fish"
+    ],
+    "image": "img/carta/carta/e6.webp",
+    "sourcePage": 2,
+    "price": 5.8,
+    "buffetStars": 2,
+    "twoPersons": true,
+    "imageAspect": "382 / 227",
+    "portion": {
+      "es": "4 uds.",
+      "en": "4 pcs."
+    }
+  },
+  {
+    "reference": "E7",
+    "category": "entrantes",
+    "name": {
+      "es": "Ebi kimono",
+      "en": "Ebi kimono"
+    },
+    "description": {
+      "es": "Gambas en kimono.",
+      "en": "Prawns in kimono."
+    },
+    "allergens": [
+      "gluten",
+      "sesame",
+      "egg",
+      "crustaceans"
+    ],
+    "image": "img/carta/carta/e7.webp",
+    "sourcePage": 3,
+    "price": 7.5,
+    "imageAspect": "385 / 227",
+    "portion": {
+      "es": "6 uds.",
+      "en": "6 pcs."
+    }
+  },
+  {
+    "reference": "E8",
+    "category": "entrantes",
+    "name": {
+      "es": "Tataki de wagyu",
+      "en": "Wagyu tataki"
+    },
+    "description": {
+      "es": "Wagyu nacional flameado con salsa ponzu.",
+      "en": "Flambéed wagyu national steaks with ponzu sauce."
+    },
+    "allergens": [
+      "gluten",
+      "soy",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/e8.webp",
+    "sourcePage": 3,
+    "price": 10.8,
+    "buffetStars": 1,
+    "twoPersons": true,
+    "imageAspect": "395 / 227",
+    "portion": {
+      "es": "4 uds.",
+      "en": "4 pcs."
+    }
+  },
+  {
+    "reference": "E9",
+    "category": "entrantes",
+    "name": {
+      "es": "Carpacho de salmón",
+      "en": "Salmon carpaccio"
+    },
+    "description": {
+      "es": "Salmón, mango y salsa ponzu.",
+      "en": "Salmon, mango and ponzu sauce."
+    },
+    "allergens": [
+      "mustard",
+      "gluten",
+      "fish",
+      "soy"
+    ],
+    "image": "img/carta/carta/e9.webp",
+    "sourcePage": 3,
+    "price": 9.0,
+    "buffetStars": 2,
+    "twoPersons": true,
+    "imageAspect": "382 / 227",
+    "portion": {
+      "es": "4 uds.",
+      "en": "4 pcs."
+    }
+  },
+  {
+    "reference": "E10",
+    "category": "entrantes",
+    "name": {
+      "es": "Carpacho de pez mantequilla",
+      "en": "Butterfish carpaccio"
+    },
+    "description": {
+      "es": "Con salsa ponzu y tobiko.",
+      "en": "With ponzu sauce and tobiko."
+    },
+    "allergens": [
+      "gluten",
+      "fish",
+      "egg",
+      "soy",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/e10.webp",
+    "sourcePage": 3,
+    "price": 9.0,
+    "buffetStars": 2,
+    "twoPersons": true,
+    "imageAspect": "382 / 227",
+    "portion": {
+      "es": "4 uds.",
+      "en": "4 pcs."
+    }
+  },
+  {
+    "reference": "E11",
+    "category": "entrantes",
+    "name": {
+      "es": "Edamame",
+      "en": "Edamame"
+    },
+    "description": {
+      "es": "Soja verde con sal",
+      "en": "Green soybeans with salt"
+    },
+    "allergens": [
+      "soy"
+    ],
+    "image": "img/carta/carta/e11.webp",
+    "sourcePage": 3,
+    "price": 5.8,
+    "imageAspect": "384 / 226"
+  },
+  {
+    "reference": "ES12",
+    "category": "entrantes",
+    "name": {
+      "es": "Maguro abokado",
+      "en": "Maguro abokado"
+    },
+    "description": {
+      "es": "Ensalada mezclum con atún, aguacate, salsa de la casa y yuzu",
+      "en": "Mesclun salad with tuna, avocado and house sauce with yuzu"
+    },
+    "allergens": [
+      "gluten",
+      "sulphites",
+      "sesame",
+      "fish",
+      "soy"
+    ],
+    "image": "img/carta/carta/es12.webp",
+    "sourcePage": 3,
+    "price": 12.8,
+    "imageAspect": "385 / 258"
+  },
+  {
+    "reference": "ES13",
+    "category": "entrantes",
+    "name": {
+      "es": "Ebi shake sarada",
+      "en": "Ebi shake sarada"
+    },
+    "description": {
+      "es": "Ensalada mezclum con salmón y gambas, salsa de la casa con yuzu",
+      "en": "Mesclun salad with salmon and shrimp, house sauce with yuzu"
+    },
+    "allergens": [
+      "soy",
+      "fish",
+      "gluten",
+      "sesame",
+      "sulphites",
+      "crustaceans",
+      "egg"
+    ],
+    "image": "img/carta/carta/es13.webp",
+    "sourcePage": 4,
+    "price": 11.8,
+    "imageAspect": "382 / 227"
+  },
+  {
+    "reference": "ES14",
+    "category": "entrantes",
+    "name": {
+      "es": "Wakame sarada",
+      "en": "Wakame sarada"
+    },
+    "description": {
+      "es": "Ensalada de alga",
+      "en": "Seaweed salad"
+    },
+    "allergens": [
+      "soy",
+      "sesame"
+    ],
+    "image": "img/carta/carta/es14.webp",
+    "sourcePage": 4,
+    "price": 5.8,
+    "imageAspect": "386 / 226"
+  },
+  {
+    "reference": "ES16",
+    "category": "entrantes",
+    "name": {
+      "es": "Mini tartar de salmón",
+      "en": "Mini salmon tartare"
+    },
+    "description": {
+      "es": "Salmón picado con salsa de trufa, sésamo. Acompañado pan de gamba indonesia.",
+      "en": "Chopped salmon with truffle and sesame sauce. Served with Indonesian prawn crackers."
+    },
+    "allergens": [
+      "soy",
+      "fish",
+      "sesame",
+      "gluten",
+      "egg"
+    ],
+    "image": "img/carta/carta/es16.webp",
+    "sourcePage": 4,
+    "price": 11.8,
+    "buffetStars": 2,
+    "twoPersons": true,
+    "imageAspect": "381 / 224",
+    "allergenConflict": true
+  },
+  {
+    "reference": "ES17",
+    "category": "entrantes",
+    "name": {
+      "es": "Shake abokado",
+      "en": "Shake abokado"
+    },
+    "description": {
+      "es": "Ensalada mezclum; salmón, aguacate, salsa de la casa y yuzu",
+      "en": "Mesclun salad; salmon and avocado and house sauce with yuzu"
+    },
+    "allergens": [
+      "soy",
+      "fish",
+      "egg",
+      "gluten",
+      "sesame",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/es17.webp",
+    "sourcePage": 4,
+    "price": 11.8,
+    "imageAspect": "385 / 226"
+  },
+  {
+    "reference": "ES18",
+    "category": "entrantes",
+    "name": {
+      "es": "Wakame abokado",
+      "en": "Wakame abokado"
+    },
+    "description": {
+      "es": "Ensalada mezclum con wakame y aguacate",
+      "en": "Mesclun salad, with wakame and avocado"
+    },
+    "allergens": [
+      "soy",
+      "sulphites",
+      "egg",
+      "mustard",
+      "sesame"
+    ],
+    "image": "img/carta/carta/es18.webp",
+    "sourcePage": 4,
+    "price": 10.8,
+    "imageAspect": "382 / 227"
+  },
+  {
+    "reference": "ES19",
+    "category": "entrantes",
+    "name": {
+      "es": "Maguro keki",
+      "en": "Maguro keki"
+    },
+    "description": {
+      "es": "Atún, aguacate, cebollino y salsa de trufa con yuzu y wasabi",
+      "en": "Tuna, avocado, chives and truffle sauce with yuzu and wasabi"
+    },
+    "allergens": [
+      "soy",
+      "sesame",
+      "gluten",
+      "fish"
+    ],
+    "image": "img/carta/carta/es19.webp",
+    "sourcePage": 4,
+    "price": 15.8,
+    "buffetExtra": true,
+    "imageAspect": "384 / 243"
+  },
+  {
+    "reference": "ES20",
+    "category": "entrantes",
+    "name": {
+      "es": "Gyoza tori",
+      "en": "Gyoza tori"
+    },
+    "description": {
+      "es": "Ravioli con pollo y verduras.",
+      "en": "Ravioli with chicken and vegetables."
+    },
+    "allergens": [
+      "soy",
+      "gluten",
+      "sulphites",
+      "milk",
+      "egg"
+    ],
+    "image": "img/carta/carta/es20.webp",
+    "sourcePage": 5,
+    "price": 6.5,
+    "imageAspect": "385 / 226",
+    "portion": {
+      "es": "6 uds.",
+      "en": "6 pcs."
+    }
+  },
+  {
+    "reference": "E21",
+    "category": "entrantes",
+    "name": {
+      "es": "Gyoza de la casa",
+      "en": "House gyoza"
+    },
+    "description": {
+      "es": "Empanadilla con carne picada y verdura, hecho a mano.",
+      "en": "Dumplings with minced meat and vegetables, handmade."
+    },
+    "allergens": [
+      "soy",
+      "egg",
+      "gluten",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/e21.webp",
+    "sourcePage": 5,
+    "price": 6.8,
+    "buffetStars": 2,
+    "twoPersons": true,
+    "imageAspect": "382 / 227",
+    "portion": {
+      "es": "4 uds.",
+      "en": "4 pcs."
+    }
+  },
+  {
+    "reference": "GY22",
+    "category": "entrantes",
+    "name": {
+      "es": "Butaman",
+      "en": "Butaman"
+    },
+    "description": {
+      "es": "Ravioli con carne.",
+      "en": "Ravioli with meat."
+    },
+    "allergens": [
+      "soy",
+      "sulphites",
+      "gluten",
+      "egg"
+    ],
+    "image": "img/carta/carta/gy22.webp",
+    "sourcePage": 5,
+    "price": 6.2,
+    "imageAspect": "385 / 226",
+    "portion": {
+      "es": "4 uds.",
+      "en": "4 pcs."
+    }
+  },
+  {
+    "reference": "GY23",
+    "category": "entrantes",
+    "name": {
+      "es": "Dimsum",
+      "en": "Dimsum"
+    },
+    "description": {
+      "es": "Hakao cantonés y shaomai con gamba y verdura.",
+      "en": "Cantonese hakao and shaomai with shrimp and vegetables."
+    },
+    "allergens": [
+      "soy",
+      "crustaceans",
+      "egg",
+      "gluten",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/gy23.webp",
+    "sourcePage": 5,
+    "price": 8.8,
+    "imageAspect": "389 / 229",
+    "portion": {
+      "es": "4 uds. · 2 hakao y 2 shaomai",
+      "en": "4 pcs. · 2 hakao and 2 shaomai"
+    }
+  },
+  {
+    "reference": "GY26",
+    "category": "entrantes",
+    "name": {
+      "es": "Gwa bao (angus)",
+      "en": "Gwa bao (angus)"
+    },
+    "description": {
+      "es": "Gwa bao de ternera, rúcula, mayonesa picante",
+      "en": "Beef bao ban, arugula, spicy mayonnaise"
+    },
+    "allergens": [
+      "gluten",
+      "sulphites",
+      "milk",
+      "egg"
+    ],
+    "image": "img/carta/carta/gy26.webp",
+    "sourcePage": 5,
+    "price": 6.8,
+    "buffetStars": 1,
+    "imageAspect": "384 / 227"
+  },
+  {
+    "reference": "GY25",
+    "category": "entrantes",
+    "name": {
+      "es": "Gwa bao (pato)",
+      "en": "Gwa bao (pato)"
+    },
+    "description": {
+      "es": "Gwa bao de pato, rúcula",
+      "en": "Duck bao gwa, lettuce"
+    },
+    "allergens": [
+      "gluten",
+      "milk",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/gy25.webp",
+    "sourcePage": 5,
+    "price": 5.8,
+    "imageAspect": "385 / 242"
+  },
+  {
+    "reference": "E27",
+    "category": "entrantes",
+    "name": {
+      "es": "Pan chino",
+      "en": "Fried Chinese bread"
+    },
+    "description": {
+      "es": "Pan frito, hecho a mano.",
+      "en": "Fried bread, handmade."
+    },
+    "allergens": [
+      "gluten",
+      "egg"
+    ],
+    "image": "img/carta/carta/e27.webp",
+    "sourcePage": 6,
+    "price": 5.0,
+    "imageAspect": "397 / 227",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "E28",
+    "category": "entrantes",
+    "name": {
+      "es": "Wantun frito",
+      "en": "Fried wontons"
+    },
+    "description": {
+      "es": "Rellenos de queso philadelphia y surimi.",
+      "en": "Philadelphia cheese and surimi fillings."
+    },
+    "allergens": [
+      "soy",
+      "egg",
+      "gluten",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/e28.webp",
+    "sourcePage": 6,
+    "price": 6.5,
+    "imageAspect": "397 / 227",
+    "allergenConflict": true,
+    "portion": {
+      "es": "4 uds.",
+      "en": "4 pcs."
+    }
+  },
+  {
+    "reference": "S112",
+    "category": "sopas",
+    "name": {
+      "es": "Espinaca misoshiru",
+      "en": "Spinach miso soup"
+    },
+    "description": {
+      "es": "Sopa de miso con espinaca.",
+      "en": "Miso soup with spinach."
+    },
+    "allergens": [
+      "soy",
+      "sesame"
+    ],
+    "image": "img/carta/carta/s112.webp",
+    "sourcePage": 6,
+    "price": 5.8,
+    "imageAspect": "385 / 226"
+  },
+  {
+    "reference": "S110",
+    "category": "sopas",
+    "name": {
+      "es": "Tofu misoshiru",
+      "en": "Tofu miso soup"
+    },
+    "description": {
+      "es": "Sopa de miso con tofu",
+      "en": "Miso soup with tofu"
+    },
+    "allergens": [
+      "soy",
+      "sesame"
+    ],
+    "image": "img/carta/carta/s110.webp",
+    "sourcePage": 6,
+    "price": 5.5,
+    "imageAspect": "385 / 227"
+  },
+  {
+    "reference": "S111",
+    "category": "sopas",
+    "name": {
+      "es": "Nameko misoshiru",
+      "en": "Nameko mushroom miso soup"
+    },
+    "description": {
+      "es": "Sopa de miso con setas japonesas “nameko”",
+      "en": "Miso soup with japanese mushrooms “nameko”."
+    },
+    "allergens": [
+      "soy",
+      "sesame"
+    ],
+    "image": "img/carta/carta/s111.webp",
+    "sourcePage": 6,
+    "price": 6.0,
+    "imageAspect": "385 / 226"
+  },
+  {
+    "reference": "SM107",
+    "category": "poke",
+    "name": {
+      "es": "Poke de salmón",
+      "en": "Salmon poke"
+    },
+    "description": {
+      "es": "Salmón macerado con aguacate, arroz y sésamo",
+      "en": "Macerated salmon with avocado, rice and sesame"
+    },
+    "allergens": [
+      "gluten",
+      "sesame",
+      "fish"
+    ],
+    "image": "img/carta/carta/sm107.webp",
+    "sourcePage": 7,
+    "price": 12.8,
+    "imageAspect": "385 / 226"
+  },
+  {
+    "reference": "SM108",
+    "category": "poke",
+    "name": {
+      "es": "Poke de atún",
+      "en": "Tuna poke"
+    },
+    "description": {
+      "es": "Atún macerado, cilantro, salsa wasabi, arroz, nori y sésamo negro",
+      "en": "Macerated tuna, cilantro, wasabi sauce, rice, nori and black sesame"
+    },
+    "allergens": [
+      "soy",
+      "egg",
+      "gluten",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/sm108.webp",
+    "sourcePage": 7,
+    "price": 14.8,
+    "imageAspect": "385 / 227",
+    "allergenConflict": true
+  },
+  {
+    "reference": "UD140",
+    "category": "ramen",
+    "name": {
+      "es": "Miso udon",
+      "en": "Miso udon"
+    },
+    "description": {
+      "es": "Con shimeji y naruto y wakame",
+      "en": "With shimeji and naruto and wakame"
+    },
+    "allergens": [
+      "gluten",
+      "egg",
+      "soy"
+    ],
+    "image": "img/carta/carta/ud140.webp",
+    "sourcePage": 7,
+    "price": 10.9,
+    "imageAspect": "385 / 226"
+  },
+  {
+    "reference": "UD141",
+    "category": "ramen",
+    "name": {
+      "es": "Tonkatsu ramen",
+      "en": "Tonkatsu ramen"
+    },
+    "description": {
+      "es": "Ramen con pechuga de pollo rebozada y narutomaki",
+      "en": "Noodles with breaded chicken breast"
+    },
+    "allergens": [
+      "gluten",
+      "egg",
+      "soy"
+    ],
+    "image": "img/carta/carta/ud141.webp",
+    "sourcePage": 7,
+    "price": 10.2,
+    "imageAspect": "385 / 227"
+  },
+  {
+    "reference": "UD147",
+    "category": "ramen",
+    "name": {
+      "es": "Miso ramen-chasu",
+      "en": "Miso ramen-chasu"
+    },
+    "description": {
+      "es": "Ramen, carne de cerdo, miso, huevo, bambu",
+      "en": "Ramen, pork, miso, egg, bamboo"
+    },
+    "allergens": [
+      "soy",
+      "egg",
+      "gluten"
+    ],
+    "image": "img/carta/carta/ud147.webp",
+    "sourcePage": 7,
+    "price": 10.8,
+    "imageAspect": "356 / 226"
+  },
+  {
+    "reference": "UD143",
+    "category": "arroz",
+    "name": {
+      "es": "Udon",
+      "en": "Udon"
+    },
+    "description": {
+      "es": "Con carne y verduras",
+      "en": "With beef and vegetables"
+    },
+    "allergens": [
+      "gluten",
+      "sesame",
+      "soy",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/ud143.webp",
+    "sourcePage": 8,
+    "price": 10.9,
+    "imageAspect": "385 / 227"
+  },
+  {
+    "reference": "UD144",
+    "category": "arroz",
+    "name": {
+      "es": "Duck chow mein",
+      "en": "Duck chow mein"
+    },
+    "description": {
+      "es": "Tallarines con pato asado",
+      "en": "Noodles with roast duck"
+    },
+    "allergens": [
+      "gluten",
+      "sesame",
+      "soy"
+    ],
+    "image": "img/carta/carta/ud144.webp",
+    "sourcePage": 8,
+    "price": 15.2,
+    "imageAspect": "385 / 226"
+  },
+  {
+    "reference": "UD142",
+    "category": "arroz",
+    "name": {
+      "es": "Yakisoba",
+      "en": "Yakisoba"
+    },
+    "description": {
+      "es": "Tallarines con gambas y verdura mixta",
+      "en": "Noodles with prawns and mixed vegetables"
+    },
+    "allergens": [
+      "soy",
+      "sesame",
+      "gluten",
+      "crustaceans"
+    ],
+    "image": "img/carta/carta/ud142.webp",
+    "sourcePage": 8,
+    "price": 11.2,
+    "imageAspect": "385 / 226"
+  },
+  {
+    "reference": "UD146",
+    "category": "arroz",
+    "name": {
+      "es": "Fideos de arroz",
+      "en": "Rice noodles"
+    },
+    "description": {
+      "es": "Fideos de arroz con Brotes de soja y Cebollino y huevo",
+      "en": "Rice Noodles with Bean Sprouts and Chives and Egg"
+    },
+    "allergens": [
+      "gluten",
+      "sulphites",
+      "soy"
+    ],
+    "image": "img/carta/carta/ud146.webp",
+    "sourcePage": 8,
+    "price": 10.0,
+    "imageAspect": "385 / 226",
+    "allergenConflict": true
+  },
+  {
+    "reference": "UD145",
+    "category": "arroz",
+    "name": {
+      "es": "Pato con arroz",
+      "en": "Duck with rice"
+    },
+    "description": {
+      "es": "Arroz salteado con pato y cebollinos y shiitake, huevos",
+      "en": "Sautéed rice with duck and chives and shiitake, eggs"
+    },
+    "allergens": [
+      "gluten",
+      "egg",
+      "soy"
+    ],
+    "image": "img/carta/carta/ud145.webp",
+    "sourcePage": 8,
+    "price": 10.8,
+    "imageAspect": "384 / 226"
+  },
+  {
+    "reference": "UD148",
+    "category": "arroz",
+    "name": {
+      "es": "Arroz trufado",
+      "en": "Truffled rice"
+    },
+    "description": {
+      "es": "Arroz con salchicha japones, seta setake, cebollino y salsa de trufa",
+      "en": "Rice with japanese sausage, shiitake mushroom, chives and truffle sauce"
+    },
+    "allergens": [
+      "soy",
+      "egg",
+      "gluten"
+    ],
+    "image": "img/carta/carta/ud148.webp",
+    "sourcePage": 8,
+    "price": 14.8,
+    "imageAspect": "317 / 166"
+  },
+  {
+    "reference": "SH30",
+    "category": "sushi",
+    "name": {
+      "es": "Maguro",
+      "en": "Maguro"
+    },
+    "description": {
+      "es": "Atún.",
+      "en": "Tuna."
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/sh30.webp",
+    "sourcePage": 9,
+    "price": 6.0,
+    "imageAspect": "218 / 214",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH31",
+    "category": "sushi",
+    "name": {
+      "es": "Shake",
+      "en": "Shake"
+    },
+    "description": {
+      "es": "Salmón.",
+      "en": "Salmon."
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/sh31.webp",
+    "sourcePage": 9,
+    "price": 5.0,
+    "imageAspect": "218 / 214",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH32",
+    "category": "sushi",
+    "name": {
+      "es": "Ebi",
+      "en": "Ebi"
+    },
+    "description": {
+      "es": "Gamba cocida.",
+      "en": "Cooked shrimp."
+    },
+    "allergens": [
+      "crustaceans"
+    ],
+    "image": "img/carta/carta/sh32.webp",
+    "sourcePage": 9,
+    "price": 5.0,
+    "imageAspect": "218 / 214",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH33",
+    "category": "sushi",
+    "name": {
+      "es": "Neto",
+      "en": "Neto"
+    },
+    "description": {
+      "es": "Dorada salsa verde.",
+      "en": "Sea bream green sauce."
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/sh33.webp",
+    "sourcePage": 9,
+    "price": 5.0,
+    "imageAspect": "218 / 214",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH35",
+    "category": "sushi",
+    "name": {
+      "es": "Shakeaburi",
+      "en": "Shakeaburi"
+    },
+    "description": {
+      "es": "Salmón flameado.",
+      "en": "Flamed salmon."
+    },
+    "allergens": [
+      "fish",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/sh35.webp",
+    "sourcePage": 9,
+    "price": 5.0,
+    "imageAspect": "214 / 212",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH34",
+    "category": "sushi",
+    "name": {
+      "es": "Hokkigai",
+      "en": "Hokkigai"
+    },
+    "description": {
+      "es": "Fasolari.",
+      "en": "Fasolari."
+    },
+    "allergens": [
+      "molluscs"
+    ],
+    "image": "img/carta/carta/sh34.webp",
+    "sourcePage": 9,
+    "price": 4.8,
+    "buffetStars": 1,
+    "imageAspect": "218 / 214",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH37",
+    "category": "sushi",
+    "name": {
+      "es": "Masago",
+      "en": "Masago"
+    },
+    "description": {
+      "es": "Hueva de pez capelin.",
+      "en": "Capelin fish roe."
+    },
+    "allergens": [
+      "fish",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/sh37.webp",
+    "sourcePage": 9,
+    "price": 5.0,
+    "imageAspect": "218 / 244",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH36",
+    "category": "sushi",
+    "name": {
+      "es": "Bigene atún",
+      "en": "Tuna bigene"
+    },
+    "description": {
+      "es": "Atún con tartar de atún picante.",
+      "en": "Tuna with spicy tuna tartare."
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/sh36.webp",
+    "sourcePage": 9,
+    "price": 8.0,
+    "buffetStars": 1,
+    "twoPersons": true,
+    "imageAspect": "215 / 242",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH38",
+    "category": "sushi",
+    "name": {
+      "es": "Bigene salmón",
+      "en": "Salmon bigene"
+    },
+    "description": {
+      "es": "Salmón flameado con mayonesa picante y pistacho.",
+      "en": "Seared salmon, spicy mayonnaise and pistachio."
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/sh38.webp",
+    "sourcePage": 9,
+    "price": 6.0,
+    "imageAspect": "214 / 240",
+    "allergenConflict": true,
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH39",
+    "category": "sushi",
+    "name": {
+      "es": "Bigene ikura salmón",
+      "en": "Salmon and ikura bigene"
+    },
+    "description": {
+      "es": "Salmón con hueva de salmón.",
+      "en": "Salmon with salmon roe."
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/sh39.webp",
+    "sourcePage": 9,
+    "price": 8.0,
+    "buffetStars": 1,
+    "twoPersons": true,
+    "imageAspect": "218 / 247",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH40",
+    "category": "sushi",
+    "name": {
+      "es": "Tamagoyaki",
+      "en": "Tamagoyaki"
+    },
+    "description": {
+      "es": "Tortilla japonesa con mayonesa flameada.",
+      "en": "Japanese omelet with flamed mayonnaise."
+    },
+    "allergens": [
+      "egg",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/sh40.webp",
+    "sourcePage": 9,
+    "price": 5.0,
+    "imageAspect": "218 / 218",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH41",
+    "category": "sushi",
+    "name": {
+      "es": "Ika",
+      "en": "Ika"
+    },
+    "description": {
+      "es": "Calamares.",
+      "en": "Squid."
+    },
+    "allergens": [
+      "molluscs"
+    ],
+    "image": "img/carta/carta/sh41.webp",
+    "sourcePage": 9,
+    "price": 5.0,
+    "imageAspect": "218 / 237",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH42",
+    "category": "sushi",
+    "name": {
+      "es": "Aburi maguro",
+      "en": "Aburi maguro"
+    },
+    "description": {
+      "es": "Atún flameado con salsa de anguila.",
+      "en": "Seared tuna with eel sauce."
+    },
+    "allergens": [
+      "fish",
+      "sulphites",
+      "gluten"
+    ],
+    "image": "img/carta/carta/sh42.webp",
+    "sourcePage": 10,
+    "price": 6.0,
+    "imageAspect": "218 / 214",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH43",
+    "category": "sushi",
+    "name": {
+      "es": "Unagi",
+      "en": "Unagi"
+    },
+    "description": {
+      "es": "Anguila kabayaki.",
+      "en": "Kabayaki eel."
+    },
+    "allergens": [
+      "fish",
+      "sulphites",
+      "gluten",
+      "soy"
+    ],
+    "image": "img/carta/carta/sh43.webp",
+    "sourcePage": 10,
+    "price": 6.0,
+    "buffetStars": 1,
+    "imageAspect": "218 / 214",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH45",
+    "category": "sushi",
+    "name": {
+      "es": "Saba",
+      "en": "Saba"
+    },
+    "description": {
+      "es": "Caballa.",
+      "en": "Mackerel."
+    },
+    "allergens": [
+      "fish",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/sh45.webp",
+    "sourcePage": 10,
+    "price": 5.0,
+    "imageAspect": "218 / 214",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH044",
+    "category": "sushi",
+    "name": {
+      "es": "Tobikko",
+      "en": "Tobikko"
+    },
+    "description": {
+      "es": "Huevas de pez volador.",
+      "en": "Flying fish roe."
+    },
+    "allergens": [
+      "fish",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/sh044.webp",
+    "sourcePage": 10,
+    "price": 5.5,
+    "imageAspect": "218 / 214",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH46",
+    "category": "sushi",
+    "name": {
+      "es": "Tako",
+      "en": "Tako"
+    },
+    "description": {
+      "es": "Pulpo.",
+      "en": "Octopus."
+    },
+    "allergens": [
+      "molluscs"
+    ],
+    "image": "img/carta/carta/sh46.webp",
+    "sourcePage": 10,
+    "price": 6.0,
+    "imageAspect": "218 / 214",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH47",
+    "category": "sushi",
+    "name": {
+      "es": "Ikura",
+      "en": "Ikura"
+    },
+    "description": {
+      "es": "Hueva de salmón.",
+      "en": "Salmon roe."
+    },
+    "allergens": [
+      "fish",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/sh47.webp",
+    "sourcePage": 10,
+    "price": 8.0,
+    "buffetExtra": true,
+    "imageAspect": "218 / 214",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH49",
+    "category": "sushi",
+    "name": {
+      "es": "Aburi matequilla",
+      "en": "Aburi butterfish"
+    },
+    "description": {
+      "es": "Pez mantequilla flameado con tartar de pez mantequilla y salsa de trufa.",
+      "en": "Butterfish flambéed with butterfish tartare and truffle sauce."
+    },
+    "allergens": [
+      "fish",
+      "gluten"
+    ],
+    "image": "img/carta/carta/sh49.webp",
+    "sourcePage": 10,
+    "price": 6.0,
+    "imageAspect": "214 / 243",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH48",
+    "category": "sushi",
+    "name": {
+      "es": "Amaebi",
+      "en": "Amaebi"
+    },
+    "description": {
+      "es": "Gambón crudo.",
+      "en": "Raw king prawn."
+    },
+    "allergens": [
+      "crustaceans",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/sh48.webp",
+    "sourcePage": 10,
+    "price": 8.0,
+    "buffetExtra": true,
+    "imageAspect": "218 / 233",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH50",
+    "category": "sushi",
+    "name": {
+      "es": "Kanikama",
+      "en": "Kanikama"
+    },
+    "description": {
+      "es": "Surimi flameado y mayonesa.",
+      "en": "Flamed surimi and mayonnaise."
+    },
+    "allergens": [
+      "crustaceans",
+      "molluscs",
+      "fish",
+      "egg",
+      "gluten",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/sh50.webp",
+    "sourcePage": 10,
+    "price": 5.0,
+    "imageAspect": "218 / 242",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH56",
+    "category": "sushi",
+    "name": {
+      "es": "Inari",
+      "en": "Inari"
+    },
+    "description": {
+      "es": "Saco de de tofu relleno de arroz marinado.",
+      "en": "Typical sack of tofu filled with marinated rice."
+    },
+    "allergens": [
+      "soy",
+      "sulphites",
+      "gluten"
+    ],
+    "image": "img/carta/carta/sh56.webp",
+    "sourcePage": 10,
+    "price": 4.5,
+    "buffetExtra": true,
+    "imageAspect": "218 / 246",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SH57",
+    "category": "sushi",
+    "name": {
+      "es": "Nigiri mix",
+      "en": "Assorted nigiri"
+    },
+    "description": {
+      "es": "Wagyu con trufa, calamar, gamba, toro, kisu topping.",
+      "en": "Wagyu with truffle, squid, shrimp, toro, kisu topping."
+    },
+    "allergens": [
+      "fish",
+      "sulphites",
+      "soy",
+      "crustaceans",
+      "molluscs"
+    ],
+    "image": "img/carta/carta/sh57.webp",
+    "sourcePage": 10,
+    "price": 15.0,
+    "buffetStars": 1,
+    "imageAspect": "511 / 241",
+    "portion": {
+      "es": "5 uds.",
+      "en": "5 pcs."
+    }
+  },
+  {
+    "reference": "HM79",
+    "category": "hosomaki",
+    "name": {
+      "es": "Shake abokado",
+      "en": "Shake abokado"
+    },
+    "description": {
+      "es": "Mini rollo con aguacate y salmón.",
+      "en": "Mini roll with avocado and salmona."
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/hm79.webp",
+    "sourcePage": 11,
+    "price": 6.0,
+    "imageAspect": "214 / 223",
+    "portion": {
+      "es": "6 uds.",
+      "en": "6 pcs."
+    }
+  },
+  {
+    "reference": "HM80",
+    "category": "hosomaki",
+    "name": {
+      "es": "Abokado maki",
+      "en": "Abokado maki"
+    },
+    "description": {
+      "es": "Mini rollo con aguacate.",
+      "en": "Mini roll with avocado."
+    },
+    "allergens": null,
+    "image": "img/carta/carta/hm80.webp",
+    "sourcePage": 11,
+    "price": 5.0,
+    "imageAspect": "214 / 206",
+    "portion": {
+      "es": "6 uds.",
+      "en": "6 pcs."
+    }
+  },
+  {
+    "reference": "HM82",
+    "category": "hosomaki",
+    "name": {
+      "es": "Tekka maki",
+      "en": "Tekka maki"
+    },
+    "description": {
+      "es": "Mini rollo con atún.",
+      "en": "Mini roll with tuna."
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/hm82.webp",
+    "sourcePage": 11,
+    "price": 8.0,
+    "imageAspect": "214 / 213",
+    "portion": {
+      "es": "6 uds.",
+      "en": "6 pcs."
+    }
+  },
+  {
+    "reference": "HM81",
+    "category": "hosomaki",
+    "name": {
+      "es": "Kappa maki",
+      "en": "Kappa maki"
+    },
+    "description": {
+      "es": "Mini rollo con pepino.",
+      "en": "Mini roll with cucumber."
+    },
+    "allergens": null,
+    "image": "img/carta/carta/hm81.webp",
+    "sourcePage": 11,
+    "price": 5.0,
+    "imageAspect": "214 / 198",
+    "portion": {
+      "es": "6 uds.",
+      "en": "6 pcs."
+    }
+  },
+  {
+    "reference": "HM84",
+    "category": "hosomaki",
+    "name": {
+      "es": "Ebi shake",
+      "en": "Ebi shake"
+    },
+    "description": {
+      "es": "Mini rollo con gambas y salmón.",
+      "en": "Mini roll with salmon and prawns."
+    },
+    "allergens": [
+      "fish",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/hm84.webp",
+    "sourcePage": 11,
+    "price": 8.0,
+    "imageAspect": "214 / 213",
+    "allergenConflict": true,
+    "portion": {
+      "es": "6 uds.",
+      "en": "6 pcs."
+    }
+  },
+  {
+    "reference": "HM83",
+    "category": "hosomaki",
+    "name": {
+      "es": "Ichigo tempura maki",
+      "en": "Ichigo tempura maki"
+    },
+    "description": {
+      "es": "Mini rollo - tempura con salmón, philadelphia y fresas.",
+      "en": "Mini roll - tempura with salmon, philadelphia and strawberries."
+    },
+    "allergens": [
+      "fish",
+      "sulphites",
+      "egg",
+      "gluten",
+      "milk",
+      "soy"
+    ],
+    "image": "img/carta/carta/hm83.webp",
+    "sourcePage": 11,
+    "price": 10.0,
+    "imageAspect": "212 / 217",
+    "portion": {
+      "es": "6 uds.",
+      "en": "6 pcs."
+    }
+  },
+  {
+    "reference": "HM86",
+    "category": "hosomaki",
+    "name": {
+      "es": "Spicy tuna maki",
+      "en": "Spicy tuna maki"
+    },
+    "description": {
+      "es": "Mini rollo con atún picante.",
+      "en": "Mini roll with spacy tuna."
+    },
+    "allergens": [
+      "fish",
+      "sulphites",
+      "egg"
+    ],
+    "image": "img/carta/carta/hm86.webp",
+    "sourcePage": 11,
+    "price": 8.0,
+    "imageAspect": "218 / 236",
+    "portion": {
+      "es": "6 uds.",
+      "en": "6 pcs."
+    }
+  },
+  {
+    "reference": "HM85",
+    "category": "hosomaki",
+    "name": {
+      "es": "Osomaki",
+      "en": "Osomaki"
+    },
+    "description": {
+      "es": "Mini rollo tempura con salmón, cebolla.",
+      "en": "Mini roll with salmon and onion."
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/hm85.webp",
+    "sourcePage": 11,
+    "price": 10.0,
+    "imageAspect": "218 / 244",
+    "portion": {
+      "es": "6 uds.",
+      "en": "6 pcs."
+    }
+  },
+  {
+    "reference": "HM87",
+    "category": "hosomaki",
+    "name": {
+      "es": "Shake maki",
+      "en": "Shake maki"
+    },
+    "description": {
+      "es": "Mini rollo con salmón.",
+      "en": "Mini roll with salmon."
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/hm87.webp",
+    "sourcePage": 11,
+    "price": 6.0,
+    "imageAspect": "214 / 219",
+    "portion": {
+      "es": "6 uds.",
+      "en": "6 pcs."
+    }
+  },
+  {
+    "reference": "TK51",
+    "category": "temaki",
+    "name": {
+      "es": "Ebi ten aguacate temaki",
+      "en": "Ebi ten aguacate temaki"
+    },
+    "description": {
+      "es": "Temaki - tempura de gamba y aguacate.",
+      "en": "Temaki - tempura shrimp and avocado."
+    },
+    "allergens": [
+      "gluten",
+      "crustaceans",
+      "egg"
+    ],
+    "image": "img/carta/carta/tk51.webp",
+    "sourcePage": 12,
+    "price": 5.8,
+    "imageAspect": "384 / 226",
+    "portion": {
+      "es": "1 ud.",
+      "en": "1 pc."
+    }
+  },
+  {
+    "reference": "TK52",
+    "category": "temaki",
+    "name": {
+      "es": "Spicy shake temaki",
+      "en": "Spicy shake temaki"
+    },
+    "description": {
+      "es": "Temaki salmón picante (o atún).",
+      "en": "Spicy salmon temaki (or tuna)."
+    },
+    "allergens": [
+      "fish",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/tk52.webp",
+    "sourcePage": 12,
+    "price": 5.5,
+    "imageAspect": "385 / 227",
+    "portion": {
+      "es": "1 ud.",
+      "en": "1 pc."
+    }
+  },
+  {
+    "reference": "TK53",
+    "category": "temaki",
+    "name": {
+      "es": "Maguro california temaki",
+      "en": "Maguro california temaki"
+    },
+    "description": {
+      "es": "Atún, aguacate, pepino, masago, ensalada, salsa y sésamo.",
+      "en": "Tuna, avocado, cucumber, masago, salad, salsa and sesame."
+    },
+    "allergens": [
+      "fish",
+      "sesame",
+      "gluten",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/tk53.webp",
+    "sourcePage": 12,
+    "price": 7.8,
+    "imageAspect": "385 / 226",
+    "portion": {
+      "es": "1 ud.",
+      "en": "1 pc."
+    }
+  },
+  {
+    "reference": "TK54",
+    "category": "temaki",
+    "name": {
+      "es": "Shake avokado",
+      "en": "Shake avokado"
+    },
+    "description": {
+      "es": "Temaki con salmón y aguacate.",
+      "en": "Temaki with salmon and avocado."
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/tk54.webp",
+    "sourcePage": 12,
+    "price": 5.8,
+    "imageAspect": "384 / 227",
+    "portion": {
+      "es": "1 ud.",
+      "en": "1 pc."
+    }
+  },
+  {
+    "reference": "TK55",
+    "category": "temaki",
+    "name": {
+      "es": "Tata maki",
+      "en": "Tata maki"
+    },
+    "description": {
+      "es": "Temaki con salmón, masago de naranja, aguacate y brotes de soja verde.",
+      "en": "Temaki with salmon, orange masago, avocado and green bean sprouts."
+    },
+    "allergens": [
+      "fish",
+      "gluten",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/tk55.webp",
+    "sourcePage": 12,
+    "price": 5.8,
+    "imageAspect": "385 / 226",
+    "portion": {
+      "es": "1 ud.",
+      "en": "1 pc."
+    }
+  },
+  {
+    "reference": "RS60",
+    "category": "rollitos",
+    "name": {
+      "es": "Cheddar roll",
+      "en": "Cheddar roll"
+    },
+    "description": {
+      "es": "Rollo de surimi con aguacate, cheddar flameado, mayonesa, y teriaky.",
+      "en": "Surimi roll with avocado, flamed cheddar, mayonnaise, and teriaky."
+    },
+    "allergens": [
+      "gluten",
+      "milk",
+      "crustaceans",
+      "sesame",
+      "soy"
+    ],
+    "image": "img/carta/carta/rs60.webp",
+    "sourcePage": 13,
+    "price": 12.0,
+    "imageAspect": "385 / 226",
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    }
+  },
+  {
+    "reference": "RS61",
+    "category": "rollitos",
+    "name": {
+      "es": "Rollo vegetal",
+      "en": "Vegetable roll"
+    },
+    "description": {
+      "es": "Rollo de aguacate y mango.",
+      "en": "Avocado and mango roll."
+    },
+    "allergens": [
+      "sesame"
+    ],
+    "image": "img/carta/carta/rs61.webp",
+    "sourcePage": 13,
+    "price": 10.0,
+    "imageAspect": "385 / 226",
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    }
+  },
+  {
+    "reference": "RS62",
+    "category": "rollitos",
+    "name": {
+      "es": "New futomaki",
+      "en": "New futomaki"
+    },
+    "description": {
+      "es": "Rollo crujiente en tempura con gamba, aguacate, salmón y queso Philadelphia, con reducción de teriyaki.",
+      "en": "Crispy tempura roll with prawn, avocado, salmon and Philadelphia cream cheese, with teriyaki reduction."
+    },
+    "allergens": [
+      "gluten",
+      "milk",
+      "crustaceans",
+      "sesame",
+      "soy",
+      "egg"
+    ],
+    "image": "img/carta/carta/rs62.webp",
+    "sourcePage": 13,
+    "price": 7.8,
+    "imageAspect": "391 / 232",
+    "allergenConflict": true,
+    "portion": {
+      "es": "4 uds.",
+      "en": "4 pcs."
+    }
+  },
+  {
+    "reference": "RS63",
+    "category": "rollitos",
+    "name": {
+      "es": "Rollo tropical",
+      "en": "Tropical roll"
+    },
+    "description": {
+      "es": "Sashimi con salmón y mango, rellenos con aguacate, surimi picado, masago rojo, negro y salsa de mango.",
+      "en": "Sashimi with salmon and mango, stuffed with avocado, chopped surimi, red, black masago and mango sauce."
+    },
+    "allergens": [
+      "gluten",
+      "fish",
+      "crustaceans",
+      "sulphites",
+      "sesame",
+      "soy",
+      "egg"
+    ],
+    "image": "img/carta/carta/rs63.webp",
+    "sourcePage": 13,
+    "price": 14.0,
+    "imageAspect": "385 / 226",
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    }
+  },
+  {
+    "reference": "RS64",
+    "category": "rollitos",
+    "name": {
+      "es": "Rollo hawaiano",
+      "en": "Hawaiian roll"
+    },
+    "description": {
+      "es": "Rollo california relleno de surimi picado y aguacate cubierto con atún fresco.",
+      "en": "California roll stuffed with chopped surimi and avocado topped with fresh tuna."
+    },
+    "allergens": [
+      "fish",
+      "gluten",
+      "sesame",
+      "crustaceans"
+    ],
+    "image": "img/carta/carta/rs64.webp",
+    "sourcePage": 13,
+    "price": 15.0,
+    "imageAspect": "385 / 226",
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    }
+  },
+  {
+    "reference": "RS65",
+    "category": "rollitos",
+    "name": {
+      "es": "California",
+      "en": "California"
+    },
+    "description": {
+      "es": "Uramaki de surimi picado y aguacate.",
+      "en": "Chopped surimi uramaki and avocado."
+    },
+    "allergens": [
+      "crustaceans",
+      "gluten",
+      "sesame"
+    ],
+    "image": "img/carta/carta/rs65.webp",
+    "sourcePage": 13,
+    "price": 10.0,
+    "imageAspect": "385 / 226",
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    }
+  },
+  {
+    "reference": "RS66",
+    "category": "rollitos",
+    "name": {
+      "es": "Espacial banzai",
+      "en": "Special banzai"
+    },
+    "description": {
+      "es": "Tartar de pez matequilla con salsa de truba.",
+      "en": "Butter fish tartare with truffle."
+    },
+    "allergens": [
+      "fish",
+      "soy",
+      "sulphites",
+      "sesame"
+    ],
+    "image": "img/carta/carta/rs66.webp",
+    "sourcePage": 14,
+    "price": 12.0,
+    "imageAspect": "381 / 217",
+    "portion": {
+      "es": "6 uds.",
+      "en": "6 pcs."
+    }
+  },
+  {
+    "reference": "RS67",
+    "category": "rollitos",
+    "name": {
+      "es": "Supaidaroru",
+      "en": "Supaidaroru"
+    },
+    "description": {
+      "es": "Langostino frito surimi picado, masago y salsa teriyaki.",
+      "en": "Chopped surimi fried prawn, masago and teriyaki sauce."
+    },
+    "allergens": [
+      "fish",
+      "soy",
+      "crustaceans",
+      "sesame",
+      "gluten"
+    ],
+    "image": "img/carta/carta/rs67.webp",
+    "sourcePage": 14,
+    "price": 10.8,
+    "imageAspect": "384 / 226",
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    }
+  },
+  {
+    "reference": "RS68",
+    "category": "rollitos",
+    "name": {
+      "es": "Cho cho roru",
+      "en": "Cho cho roru"
+    },
+    "description": {
+      "es": "Surimi picado y aguacate, cubierto con aguacate y fresas con salsa teriyaki.",
+      "en": "Chopped surimi and avocado, topped with avocado and strawberries with teriyaki sauce."
+    },
+    "allergens": [
+      "gluten",
+      "crustaceans",
+      "sesame",
+      "soy"
+    ],
+    "image": "img/carta/carta/rs68.webp",
+    "sourcePage": 14,
+    "price": 11.8,
+    "imageAspect": "383 / 227",
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    }
+  },
+  {
+    "reference": "RS69",
+    "category": "rollitos",
+    "name": {
+      "es": "Sake waka",
+      "en": "Sake waka"
+    },
+    "description": {
+      "es": "Aguacate, salmón, philadelphia.",
+      "en": "Avocado, salmon, philadelphia."
+    },
+    "allergens": [
+      "fish",
+      "sulphites",
+      "sesame",
+      "soy"
+    ],
+    "image": "img/carta/carta/rs69.webp",
+    "sourcePage": 14,
+    "price": 10.8,
+    "imageAspect": "386 / 226",
+    "allergenConflict": true,
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    }
+  },
+  {
+    "reference": "RS70",
+    "category": "rollitos",
+    "name": {
+      "es": "Diablo salmón",
+      "en": "Salmon diablo"
+    },
+    "description": {
+      "es": "Salmón picante, cubierto con salmón.",
+      "en": "Spicy salmon topped with salmon."
+    },
+    "allergens": [
+      "fish",
+      "sulphites",
+      "sesame"
+    ],
+    "image": "img/carta/carta/rs70.webp",
+    "sourcePage": 14,
+    "price": 12.0,
+    "imageAspect": "382 / 227",
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    }
+  },
+  {
+    "reference": "RS71",
+    "category": "rollitos",
+    "name": {
+      "es": "Toro aburi roll",
+      "en": "Toro aburi roll"
+    },
+    "description": {
+      "es": "Ventresca de atún flameado, cangrejo, aguacate.",
+      "en": "Tuna belly flame, crab, avocado."
+    },
+    "allergens": [
+      "fish",
+      "soy",
+      "sesame",
+      "gluten"
+    ],
+    "image": "img/carta/carta/rs71.webp",
+    "sourcePage": 14,
+    "price": 14.8,
+    "buffetExtra": true,
+    "imageAspect": "386 / 227",
+    "allergenConflict": true,
+    "portion": {
+      "es": "4 uds.",
+      "en": "4 pcs."
+    }
+  },
+  {
+    "reference": "RS72",
+    "category": "rollitos",
+    "name": {
+      "es": "Sake waka",
+      "en": "Sake waka"
+    },
+    "description": {
+      "es": "Aguacate, tofu frito, tartar de salmón, cebolla crujiente.",
+      "en": "Avocado, fried tofu, salmon tartare, crispy onion."
+    },
+    "allergens": [
+      "fish",
+      "soy",
+      "sulphites",
+      "sesame"
+    ],
+    "image": "img/carta/carta/rs72.webp",
+    "sourcePage": 15,
+    "price": 9.8,
+    "imageAspect": "385 / 249",
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    }
+  },
+  {
+    "reference": "RS73",
+    "category": "rollitos",
+    "name": {
+      "es": "Banzai",
+      "en": "Banzai"
+    },
+    "description": {
+      "es": "Tempura de langostinos y carne de surimi picado envuelto en grano tempura, masago y salsa teriyaki.",
+      "en": "Prawn tempura and minced surimi meat wrapped in tempura grain, masago and teriyaki sauce."
+    },
+    "allergens": [
+      "egg",
+      "soy",
+      "crustaceans",
+      "sesame",
+      "gluten"
+    ],
+    "image": "img/carta/carta/rs73.webp",
+    "sourcePage": 15,
+    "price": 9.8,
+    "imageAspect": "385 / 226",
+    "allergenConflict": true,
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    }
+  },
+  {
+    "reference": "RS74",
+    "category": "rollitos",
+    "name": {
+      "es": "Arcoiris",
+      "en": "Rainbow roll"
+    },
+    "description": {
+      "es": "Rollo mixto de atún, salmón, pez mantequilla y gamba relleno de aguacate, cangrejo y mayonesa.",
+      "en": "Mixed roll of tuna, salmon, butterfish and prawn stuffed with avocado, crab and mayonnaise."
+    },
+    "allergens": [
+      "fish",
+      "sulphites",
+      "sesame"
+    ],
+    "image": "img/carta/carta/rs74.webp",
+    "sourcePage": 15,
+    "price": 14.0,
+    "imageAspect": "385 / 226",
+    "allergenConflict": true,
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    }
+  },
+  {
+    "reference": "RS75",
+    "category": "rollitos",
+    "name": {
+      "es": "Rollo sésamo",
+      "en": "Sesame roll"
+    },
+    "description": {
+      "es": "Rollo de philadelphia y salmón envuelto de sésamo negro.",
+      "en": "Philadelphia roll and black sesame wrapped salmon."
+    },
+    "allergens": [
+      "fish",
+      "sulphites",
+      "sesame",
+      "milk"
+    ],
+    "image": "img/carta/carta/rs75.webp",
+    "sourcePage": 15,
+    "price": 12.0,
+    "imageAspect": "387 / 227",
+    "portion": {
+      "es": "6 uds.",
+      "en": "6 pcs."
+    }
+  },
+  {
+    "reference": "RS76",
+    "category": "rollitos",
+    "name": {
+      "es": "Diablo atún",
+      "en": "Tuna diablo"
+    },
+    "description": {
+      "es": "Atún spicy envuelto en sésamo tostado al kimuchi y mayonesa.",
+      "en": "Spicy tuna wrapped in toasted sesame seeds with kimuchi and mayonnaise."
+    },
+    "allergens": [
+      "fish",
+      "sulphites",
+      "sesame"
+    ],
+    "image": "img/carta/carta/rs76.webp",
+    "sourcePage": 15,
+    "price": 12.0,
+    "imageAspect": "382 / 227",
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    }
+  },
+  {
+    "reference": "RS77",
+    "category": "rollitos",
+    "name": {
+      "es": "Maki volcano",
+      "en": "Maki volcano"
+    },
+    "description": {
+      "es": "Tempurizado con spicy mayo y masago.",
+      "en": "Tempura with spicy mayo and masago."
+    },
+    "allergens": [
+      "fish",
+      "milk",
+      "egg"
+    ],
+    "image": "img/carta/carta/rs77.webp",
+    "sourcePage": 15,
+    "price": 12.0,
+    "imageAspect": "381 / 224",
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    }
+  },
+  {
+    "reference": "CR118",
+    "category": "carnes",
+    "name": {
+      "es": "Teriyaki de pollo",
+      "en": "Chicken teriyaki"
+    },
+    "description": {
+      "es": "Pollo, cebolla, salsa teriyaki",
+      "en": "Chicken, onions, teriyaki sauce"
+    },
+    "allergens": [
+      "soy",
+      "sesame"
+    ],
+    "image": "img/carta/carta/cr118.webp",
+    "sourcePage": 16,
+    "price": 9.8,
+    "imageAspect": "380 / 247"
+  },
+  {
+    "reference": "CR126",
+    "category": "carnes",
+    "name": {
+      "es": "Yakitori al josper",
+      "en": "Josper yakitori"
+    },
+    "description": {
+      "es": "Brochetas de pollo en salsa teriyaki",
+      "en": "Chicken skewers in teriyaki sauce"
+    },
+    "allergens": [
+      "soy",
+      "sesame",
+      "gluten"
+    ],
+    "image": "img/carta/carta/cr126.webp",
+    "sourcePage": 16,
+    "price": 5.5,
+    "imageAspect": "384 / 226"
+  },
+  {
+    "reference": "CR119",
+    "category": "carnes",
+    "name": {
+      "es": "Pinchos secreto",
+      "en": "Pork secreto skewers"
+    },
+    "description": {
+      "es": "Secreto de cerdo.",
+      "en": "Pig secret."
+    },
+    "allergens": [
+      "gluten",
+      "sesame",
+      "soy"
+    ],
+    "image": "img/carta/carta/cr119.webp",
+    "sourcePage": 16,
+    "price": 8.8,
+    "imageAspect": "385 / 249",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "CR128",
+    "category": "carnes",
+    "name": {
+      "es": "Yakiniku al josper",
+      "en": "Josper yakiniku"
+    },
+    "description": {
+      "es": "Entrecot de ternera con salsa yakiniku.",
+      "en": "Beefsteak with sauce in teriyaki sauce."
+    },
+    "allergens": [
+      "gluten",
+      "sesame",
+      "soy"
+    ],
+    "image": "img/carta/carta/cr128.webp",
+    "sourcePage": 16,
+    "price": 14.8,
+    "buffetStars": 2,
+    "imageAspect": "380 / 224"
+  },
+  {
+    "reference": "CR130",
+    "category": "carnes",
+    "name": {
+      "es": "Ternera con salsa de ostras",
+      "en": "Beef with oyster sauce"
+    },
+    "description": {
+      "es": "Ternera con verdura de temporada",
+      "en": "Beef with seasonal vegetables"
+    },
+    "allergens": [
+      "soy",
+      "gluten",
+      "sesame",
+      "egg",
+      "molluscs"
+    ],
+    "image": "img/carta/carta/cr130.webp",
+    "sourcePage": 16,
+    "price": 12.0,
+    "imageAspect": "384 / 226"
+  },
+  {
+    "reference": "CR113",
+    "category": "carnes",
+    "name": {
+      "es": "Alitas de pollo al josper",
+      "en": "Josper chicken wings"
+    },
+    "description": {
+      "es": "Alitas de pollo a la brasa",
+      "en": "Grilled chicken wings"
+    },
+    "allergens": [
+      "soy",
+      "gluten",
+      "sesame"
+    ],
+    "image": "img/carta/carta/cr113.webp",
+    "sourcePage": 16,
+    "price": 9.5,
+    "imageAspect": "380 / 224"
+  },
+  {
+    "reference": "CR117",
+    "category": "carnes",
+    "name": {
+      "es": "Pato al curry",
+      "en": "Duck curry"
+    },
+    "description": {
+      "es": "Pato al curry",
+      "en": "Duck curry"
+    },
+    "allergens": [
+      "gluten",
+      "sesame"
+    ],
+    "image": "img/carta/carta/cr117.webp",
+    "sourcePage": 17,
+    "price": 14.8,
+    "imageAspect": "385 / 250"
+  },
+  {
+    "reference": "CR120",
+    "category": "carnes",
+    "name": {
+      "es": "Pato teriyaki al josper",
+      "en": "Josper teriyaki duck"
+    },
+    "description": {
+      "es": "Pato con salsa de sésamo",
+      "en": "Duck with sesame sauce"
+    },
+    "allergens": [
+      "soy",
+      "sesame",
+      "gluten"
+    ],
+    "image": "img/carta/carta/cr120.webp",
+    "sourcePage": 17,
+    "price": 14.8,
+    "imageAspect": "380 / 224"
+  },
+  {
+    "reference": "CR124",
+    "category": "carnes",
+    "name": {
+      "es": "Chikin teriyaki",
+      "en": "Chikin teriyaki"
+    },
+    "description": {
+      "es": "Muslo de pollo a la plancha en salsa teriyaki",
+      "en": "Chicken drumstick grilled in teriyaki sauce"
+    },
+    "allergens": [
+      "gluten",
+      "sesame",
+      "soy",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/cr124.webp",
+    "sourcePage": 17,
+    "price": 9.8,
+    "imageAspect": "385 / 247"
+  },
+  {
+    "reference": "CR125",
+    "category": "carnes",
+    "name": {
+      "es": "Chikin katsu",
+      "en": "Chikin katsu"
+    },
+    "description": {
+      "es": "Pechuga de pollo empanada",
+      "en": "Chicken breast patties"
+    },
+    "allergens": [
+      "gluten",
+      "sesame",
+      "soy",
+      "egg"
+    ],
+    "image": "img/carta/carta/cr125.webp",
+    "sourcePage": 17,
+    "price": 9.8,
+    "imageAspect": "378 / 226"
+  },
+  {
+    "reference": "CR123",
+    "category": "carnes",
+    "name": {
+      "es": "Tori karaage",
+      "en": "Tori karaage"
+    },
+    "description": {
+      "es": "Bollos de pollo con sabor a jengibre y ajo",
+      "en": "Chicken snacks with ginger and garlic flavor"
+    },
+    "allergens": [
+      "soy",
+      "gluten",
+      "sesame",
+      "egg",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/cr123.webp",
+    "sourcePage": 17,
+    "price": 10.8,
+    "imageAspect": "368 / 226"
+  },
+  {
+    "reference": "CR121",
+    "category": "carnes",
+    "name": {
+      "es": "Tonkatsu",
+      "en": "Tonkatsu"
+    },
+    "description": {
+      "es": "Solomillo de cerdo empanado",
+      "en": "Pork tenderloin in breadcrumbs"
+    },
+    "allergens": [
+      "gluten",
+      "sesame",
+      "egg",
+      "soy"
+    ],
+    "image": "img/carta/carta/cr121.webp",
+    "sourcePage": 17,
+    "price": 9.8,
+    "imageAspect": "368 / 226"
+  },
+  {
+    "reference": "CR129",
+    "category": "carnes",
+    "name": {
+      "es": "Pollo estilo thai",
+      "en": "Thai-style chicken"
+    },
+    "description": {
+      "es": "Pollo con salsa de curry picante, arroz (opcional)",
+      "en": "Chicken with spicy curry sauce, rice (optional)"
+    },
+    "allergens": null,
+    "image": "img/carta/carta/cr129.webp",
+    "sourcePage": 18,
+    "price": 14.0,
+    "imageAspect": "385 / 250"
+  },
+  {
+    "reference": "CR114",
+    "category": "carnes",
+    "name": {
+      "es": "Pollo kung pao",
+      "en": "Kung pao chicken"
+    },
+    "description": {
+      "es": "Pollo kung pao",
+      "en": "Kung pao chicken"
+    },
+    "allergens": [
+      "soy",
+      "peanuts",
+      "gluten",
+      "celery"
+    ],
+    "image": "img/carta/carta/cr114.webp",
+    "sourcePage": 18,
+    "price": 12.0,
+    "imageAspect": "385 / 226"
+  },
+  {
+    "reference": "MR131",
+    "category": "pescado",
+    "name": {
+      "es": "Sepia - al josper",
+      "en": "Josper cuttlefish"
+    },
+    "description": {
+      "es": "Sepia a la brasa en salsa verde",
+      "en": "Grilled cuttlefish in green sauce"
+    },
+    "allergens": [
+      "gluten",
+      "sesame"
+    ],
+    "image": "img/carta/carta/mr131.webp",
+    "sourcePage": 18,
+    "price": 14.8,
+    "buffetStars": 2,
+    "imageAspect": "381 / 248"
+  },
+  {
+    "reference": "MR132",
+    "category": "pescado",
+    "name": {
+      "es": "Shake-al josper",
+      "en": "Josper salmon"
+    },
+    "description": {
+      "es": "Salmón a la plancha en salsa teriyaki.",
+      "en": "Grilled salmon with teriyaki sauce."
+    },
+    "allergens": [
+      "soy",
+      "sesame",
+      "gluten"
+    ],
+    "image": "img/carta/carta/mr132.webp",
+    "sourcePage": 18,
+    "price": 12.8,
+    "buffetStars": 2,
+    "imageAspect": "368 / 224",
+    "allergenConflict": true
+  },
+  {
+    "reference": "MR133",
+    "category": "pescado",
+    "name": {
+      "es": "Unaghi kabayak al josper",
+      "en": "Josper kabayaki eel"
+    },
+    "description": {
+      "es": "Anguila kabayaki al estilo japonés.",
+      "en": "Anguilla kabayaki japanese style."
+    },
+    "allergens": [
+      "gluten",
+      "sesame",
+      "soy",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/mr133.webp",
+    "sourcePage": 18,
+    "price": 28.8,
+    "buffetExtra": true,
+    "imageAspect": "362 / 238",
+    "allergenConflict": true,
+    "portion": {
+      "es": "250 g",
+      "en": "250 g"
+    }
+  },
+  {
+    "reference": "MR135",
+    "category": "pescado",
+    "name": {
+      "es": "Maguro syogayaki",
+      "en": "Maguro syogayaki"
+    },
+    "description": {
+      "es": "Atún fresco a la plancha en salsa de jengibre soja",
+      "en": "Fresh tuna steaks in ginger and soy sauce"
+    },
+    "allergens": [
+      "fish",
+      "gluten",
+      "sesame",
+      "soy"
+    ],
+    "image": "img/carta/carta/mr135.webp",
+    "sourcePage": 19,
+    "price": 12.8,
+    "buffetStars": 2,
+    "imageAspect": "385 / 250"
+  },
+  {
+    "reference": "MR136",
+    "category": "pescado",
+    "name": {
+      "es": "Ebi tempura",
+      "en": "Ebi tempura"
+    },
+    "description": {
+      "es": "Tempura de gambas",
+      "en": "Shrimp tempura"
+    },
+    "allergens": [
+      "crustaceans",
+      "gluten",
+      "egg",
+      "soy"
+    ],
+    "image": "img/carta/carta/mr136.webp",
+    "sourcePage": 19,
+    "price": 10.8,
+    "imageAspect": "351 / 226"
+  },
+  {
+    "reference": "MR137",
+    "category": "pescado",
+    "name": {
+      "es": "Gamba rebozada",
+      "en": "Breaded prawns"
+    },
+    "description": {
+      "es": "Gambas rebozadas",
+      "en": "Breaded prawns"
+    },
+    "allergens": [
+      "crustaceans",
+      "egg",
+      "gluten"
+    ],
+    "image": "img/carta/carta/mr137.webp",
+    "sourcePage": 19,
+    "price": 10.8,
+    "imageAspect": "385 / 226"
+  },
+  {
+    "reference": "CR138",
+    "category": "pescado",
+    "name": {
+      "es": "Gambas picante",
+      "en": "Spicy prawns"
+    },
+    "description": {
+      "es": "Gambas con salsa picante y tomate frito, arroz (opcional)",
+      "en": "Prawns with spicy sauce and fried tomato, rice (optional)"
+    },
+    "allergens": [
+      "soy",
+      "sesame"
+    ],
+    "image": "img/carta/carta/cr138.webp",
+    "sourcePage": 19,
+    "price": 14.0,
+    "imageAspect": "381 / 224",
+    "allergenConflict": true,
+    "spicy": true
+  },
+  {
+    "reference": "CR139",
+    "category": "pescado",
+    "name": {
+      "es": "Gambas estilo thai",
+      "en": "Thai-style prawns"
+    },
+    "description": {
+      "es": "Gambas con salsa de curry picante. Arroz opcional.",
+      "en": "Prawns in a spicy curry sauce. Rice optional."
+    },
+    "allergens": [
+      "soy",
+      "sesame"
+    ],
+    "image": "img/carta/carta/cr139.webp",
+    "sourcePage": 19,
+    "price": 14.0,
+    "imageAspect": "381 / 224",
+    "allergenConflict": true
+  },
+  {
+    "reference": "MR116",
+    "category": "pescado",
+    "name": {
+      "es": "Zamburiña a la brasa",
+      "en": "Grilled scallop"
+    },
+    "description": {
+      "es": "Zamburiña a la brasa con mantequilla de ponzu y tobiko.",
+      "en": "Grilled scallops with ponzu butter and tobiko."
+    },
+    "allergens": [
+      "molluscs",
+      "egg"
+    ],
+    "image": "img/carta/carta/mr116.webp",
+    "sourcePage": 19,
+    "price": 8.0,
+    "buffetStars": 1,
+    "twoPersons": true,
+    "imageAspect": "381 / 224",
+    "allergenConflict": true,
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  },
+  {
+    "reference": "SM91",
+    "category": "sashimi",
+    "name": {
+      "es": "Toro sashimi",
+      "en": "Toro sashimi"
+    },
+    "description": {
+      "es": "Sashimi de ventresca de atún",
+      "en": "Sashimi of tuna belly"
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/sm91.webp",
+    "sourcePage": 20,
+    "price": 18.8,
+    "buffetExtra": true,
+    "imageAspect": "385 / 250"
+  },
+  {
+    "reference": "SM92",
+    "category": "sashimi",
+    "name": {
+      "es": "Shake sashimi",
+      "en": "Shake sashimi"
+    },
+    "description": {
+      "es": "Sashimi de salmón",
+      "en": "Salmon sashimi"
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/sm92.webp",
+    "sourcePage": 20,
+    "price": 10.8,
+    "buffetStars": 2,
+    "imageAspect": "385 / 226"
+  },
+  {
+    "reference": "SM94",
+    "category": "sashimi",
+    "name": {
+      "es": "Maguro sashimi",
+      "en": "Maguro sashimi"
+    },
+    "description": {
+      "es": "Sashimi de atún",
+      "en": "Sashimi tuna"
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/sm94.webp",
+    "sourcePage": 20,
+    "price": 16.8,
+    "buffetExtra": true,
+    "imageAspect": "385 / 226"
+  },
+  {
+    "reference": "SM95",
+    "category": "sashimi",
+    "name": {
+      "es": "Sashimi mix",
+      "en": "Assorted sashimi"
+    },
+    "description": {
+      "es": "Sashimi mixto atún, salmón y pescado blanco",
+      "en": "Mixed sashimi tuna, salmon and white fish"
+    },
+    "allergens": [
+      "fish"
+    ],
+    "image": "img/carta/carta/sm95.webp",
+    "sourcePage": 20,
+    "price": 14.8,
+    "buffetStars": 2,
+    "imageAspect": "385 / 226"
+  },
+  {
+    "reference": "PS180",
+    "category": "postres",
+    "name": {
+      "es": "Makis heladas",
+      "en": "Ice cream maki"
+    },
+    "description": {
+      "es": "Delicioso helado con forma de makis. Sabores variados",
+      "en": "Delicious ice cream in the shape of makis. Varied flavors"
+    },
+    "allergens": [
+      "gluten",
+      "sesame",
+      "sulphites",
+      "egg"
+    ],
+    "image": "img/carta/carta/ps180.webp",
+    "sourcePage": 21,
+    "price": 7.8,
+    "imageAspect": "381 / 227"
+  },
+  {
+    "reference": "PS181",
+    "category": "postres",
+    "name": {
+      "es": "Dorayaki",
+      "en": "Dorayaki"
+    },
+    "description": {
+      "es": "Bizcocho japonés relleno de azuki dulce (soja roja).",
+      "en": "Japanese cake filling sweet azuki (red soy)."
+    },
+    "allergens": [
+      "gluten",
+      "sesame",
+      "soy"
+    ],
+    "image": "img/carta/carta/ps181.webp",
+    "sourcePage": 21,
+    "price": 5.5,
+    "imageAspect": "385 / 226",
+    "portion": {
+      "es": "70 g",
+      "en": "70 g"
+    }
+  },
+  {
+    "reference": "PS182",
+    "category": "postres",
+    "name": {
+      "es": "Mousse de chocolate",
+      "en": "Chocolate mousse"
+    },
+    "description": {
+      "es": "Pastel de mousse de chocolate",
+      "en": "Chocolate mousse cake"
+    },
+    "allergens": [
+      "peanuts",
+      "egg",
+      "gluten",
+      "milk",
+      "soy"
+    ],
+    "image": "img/carta/carta/ps182.webp",
+    "sourcePage": 21,
+    "price": 7.8,
+    "imageAspect": "375 / 226"
+  },
+  {
+    "reference": "PS185",
+    "category": "postres",
+    "name": {
+      "es": "Trufas japonesas",
+      "en": "Japanese truffles"
+    },
+    "description": {
+      "es": "Trufas de té verde, y sake.",
+      "en": "Truffles green tea and sake."
+    },
+    "allergens": [
+      "gluten"
+    ],
+    "image": "img/carta/carta/ps185.webp",
+    "sourcePage": 21,
+    "price": 8.0,
+    "imageAspect": "382 / 227",
+    "portion": {
+      "es": "5 uds.",
+      "en": "5 pcs."
+    }
+  },
+  {
+    "reference": "PS186",
+    "category": "postres",
+    "name": {
+      "es": "Tiramisú nuevo estilo",
+      "en": "Green tea tiramisu"
+    },
+    "description": {
+      "es": "Tiramisú de té verde",
+      "en": "Green tea tiramisu"
+    },
+    "allergens": [
+      "gluten",
+      "milk",
+      "sulphites",
+      "egg"
+    ],
+    "image": "img/carta/carta/ps186.webp",
+    "sourcePage": 21,
+    "price": 6.8,
+    "imageAspect": "393 / 234"
+  },
+  {
+    "reference": "PS191",
+    "category": "postres",
+    "name": {
+      "es": "Piña",
+      "en": "Pineapple"
+    },
+    "description": {
+      "es": "Fruta natural",
+      "en": "Natural fruit"
+    },
+    "allergens": [
+      "gluten"
+    ],
+    "image": "img/carta/carta/ps191.webp",
+    "sourcePage": 21,
+    "price": 6.8,
+    "imageAspect": "385 / 226"
+  },
+  {
+    "reference": "PS187",
+    "category": "postres",
+    "name": {
+      "es": "Yuzu sorbet",
+      "en": "Yuzu sorbet"
+    },
+    "description": {
+      "es": "Yuzu es un cítrico que crece en japón",
+      "en": "Is a citrus yuzu grows in japan"
+    },
+    "allergens": [
+      "milk",
+      "sulphites",
+      "egg"
+    ],
+    "image": "img/carta/carta/ps187.webp",
+    "sourcePage": 22,
+    "price": 6.8,
+    "imageAspect": "377 / 226"
+  },
+  {
+    "reference": "PS188",
+    "category": "postres",
+    "name": {
+      "es": "Gari sorbet",
+      "en": "Ginger sorbet"
+    },
+    "description": {
+      "es": "Helado de jengibre",
+      "en": "Ginger ice cream"
+    },
+    "allergens": [
+      "milk"
+    ],
+    "image": "img/carta/carta/ps188.webp",
+    "sourcePage": 22,
+    "price": 5.8,
+    "imageAspect": "385 / 250"
+  },
+  {
+    "reference": "PS189",
+    "category": "postres",
+    "name": {
+      "es": "Goma ice",
+      "en": "Black sesame ice cream"
+    },
+    "description": {
+      "es": "Helado de sésamo negro japonés",
+      "en": "Japanese black sesame ice cream"
+    },
+    "allergens": [
+      "milk",
+      "sesame"
+    ],
+    "image": "img/carta/carta/ps189.webp",
+    "sourcePage": 22,
+    "price": 8.0,
+    "imageAspect": "386 / 227"
+  },
+  {
+    "reference": "PS190",
+    "category": "postres",
+    "name": {
+      "es": "Maccha ice",
+      "en": "Green tea ice cream"
+    },
+    "description": {
+      "es": "Helado de té verde",
+      "en": "Green tea ice cream"
+    },
+    "allergens": [
+      "peanuts",
+      "egg",
+      "gluten",
+      "milk",
+      "soy"
+    ],
+    "image": "img/carta/carta/ps190.webp",
+    "sourcePage": 22,
+    "price": 4.8,
+    "imageAspect": "380 / 224"
+  },
+  {
+    "reference": "PS192",
+    "category": "postres",
+    "name": {
+      "es": "Daifuku aka",
+      "en": "Daifuku aka"
+    },
+    "description": {
+      "es": "Mochi rojo relleno de judia roja.",
+      "en": "Red mochi stuffed with red beans."
+    },
+    "allergens": [
+      "soy"
+    ],
+    "image": "img/carta/carta/ps192.webp",
+    "sourcePage": 22,
+    "price": 5.8,
+    "imageAspect": "384 / 227",
+    "portion": {
+      "es": "90 g",
+      "en": "90 g"
+    }
+  },
+  {
+    "reference": "PS193",
+    "category": "postres",
+    "name": {
+      "es": "Huevo de chocolate blanco y mango",
+      "en": "White chocolate and mango egg"
+    },
+    "description": {
+      "es": "Mousse de chocolate blanco con coulis de mango.",
+      "en": "White chocolate mousse with mango coulis."
+    },
+    "allergens": [
+      "milk",
+      "soy",
+      "egg",
+      "gluten"
+    ],
+    "image": "img/carta/carta/ps193.webp",
+    "sourcePage": 22,
+    "price": 8.5,
+    "imageAspect": "384 / 226",
+    "portion": {
+      "es": "95 g",
+      "en": "95 g"
+    }
+  },
+  {
+    "reference": "PS194",
+    "category": "postres",
+    "name": {
+      "es": "Soufflé de chocolate",
+      "en": "Chocolate soufflé"
+    },
+    "description": {
+      "es": "Bizcocho de chocolate relleno de chocolate líquido.",
+      "en": "Chocolate sponge cake with a molten chocolate filling."
+    },
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "image": "img/carta/carta/ps194.webp",
+    "sourcePage": 23,
+    "price": 8.0,
+    "imageAspect": "364 / 225",
+    "portion": {
+      "es": "90 g",
+      "en": "90 g"
+    }
+  },
+  {
+    "reference": "PS195",
+    "category": "postres",
+    "name": {
+      "es": "Convento de Baileys o de té",
+      "en": "Baileys or tea convent pastry"
+    },
+    "description": {
+      "es": "Barquillos de chocolate almendra relleno de mousse Baileys o relleno de mousse de te verde y piñones",
+      "en": "Almond chocolate wafers filled with Baileys mousse or stuffed with green tea mousse and pine nuts"
+    },
+    "allergens": [
+      "milk",
+      "egg",
+      "gluten",
+      "sulphites",
+      "soy"
+    ],
+    "image": "img/carta/carta/ps195.webp",
+    "sourcePage": 23,
+    "price": 8.0,
+    "imageAspect": "354 / 223",
+    "allergenConflict": true
+  },
+  {
+    "reference": "PS184",
+    "category": "postres",
+    "name": {
+      "es": "Mochi de helado",
+      "en": "Mochi ice cream"
+    },
+    "description": {
+      "es": "Sabores: té verde, vainilla, chocolate, yuzu, mango y frambuesa.",
+      "en": "Flavours: green tea, vanilla, chocolate, yuzu, mango and raspberry."
+    },
+    "allergens": [
+      "sesame",
+      "peanuts",
+      "milk",
+      "gluten",
+      "sulphites",
+      "soy"
+    ],
+    "image": "img/carta/carta/ps184.webp",
+    "sourcePage": 23,
+    "price": 6.8,
+    "imageAspect": "848 / 594",
+    "portion": {
+      "es": "2 uds.",
+      "en": "2 pcs."
+    }
+  }
+]

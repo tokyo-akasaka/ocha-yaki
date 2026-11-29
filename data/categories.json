@@ -1,0 +1,106 @@
+[
+  {
+    "id": "entrantes",
+    "name": {
+      "es": "Entrantes",
+      "en": "Starters"
+    },
+    "icon": "starter"
+  },
+  {
+    "id": "sopas",
+    "name": {
+      "es": "Sopas",
+      "en": "Soups"
+    },
+    "icon": "sopa"
+  },
+  {
+    "id": "poke",
+    "name": {
+      "es": "Poke",
+      "en": "Poke"
+    },
+    "icon": "bowl"
+  },
+  {
+    "id": "ramen",
+    "name": {
+      "es": "Ramen",
+      "en": "Ramen"
+    },
+    "icon": "ramen"
+  },
+  {
+    "id": "arroz",
+    "name": {
+      "es": "Fideos y arroz",
+      "en": "Noodles & rice"
+    },
+    "icon": "bowl"
+  },
+  {
+    "id": "sushi",
+    "name": {
+      "es": "Sushi",
+      "en": "Sushi"
+    },
+    "icon": "sushi"
+  },
+  {
+    "id": "hosomaki",
+    "name": {
+      "es": "Hosomaki",
+      "en": "Hosomaki"
+    },
+    "icon": "sushi"
+  },
+  {
+    "id": "temaki",
+    "name": {
+      "es": "Temaki",
+      "en": "Temaki"
+    },
+    "icon": "temaki"
+  },
+  {
+    "id": "rollitos",
+    "name": {
+      "es": "Rollitos",
+      "en": "Rolls"
+    },
+    "icon": "sushi"
+  },
+  {
+    "id": "carnes",
+    "name": {
+      "es": "Carnes",
+      "en": "Meat"
+    },
+    "icon": "skewer"
+  },
+  {
+    "id": "pescado",
+    "name": {
+      "es": "Pescado y marisco",
+      "en": "Fish & seafood"
+    },
+    "icon": "fish"
+  },
+  {
+    "id": "sashimi",
+    "name": {
+      "es": "Sashimi",
+      "en": "Sashimi"
+    },
+    "icon": "fish"
+  },
+  {
+    "id": "postres",
+    "name": {
+      "es": "Postres",
+      "en": "Desserts"
+    },
+    "icon": "dessert"
+  }
+]
