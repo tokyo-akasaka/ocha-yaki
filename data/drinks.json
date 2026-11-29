@@ -1,0 +1,1074 @@
+{
+  "categories": [
+    {
+      "id": "aguas",
+      "name": {
+        "es": "Aguas y refrescos",
+        "en": "Water & soft drinks"
+      },
+      "icon": "drink"
+    },
+    {
+      "id": "cerveza",
+      "name": {
+        "es": "Cervezas",
+        "en": "Beer"
+      },
+      "icon": "beer"
+    },
+    {
+      "id": "sake",
+      "name": {
+        "es": "Sake",
+        "en": "Sake"
+      },
+      "icon": "bottle"
+    },
+    {
+      "id": "tintos",
+      "name": {
+        "es": "Vinos tintos",
+        "en": "Red wines"
+      },
+      "icon": "wine"
+    },
+    {
+      "id": "rosados",
+      "name": {
+        "es": "Vinos rosados",
+        "en": "Rosé wines"
+      },
+      "icon": "wine"
+    },
+    {
+      "id": "blancos",
+      "name": {
+        "es": "Vinos blancos",
+        "en": "White wines"
+      },
+      "icon": "wine"
+    },
+    {
+      "id": "espumosos",
+      "name": {
+        "es": "Cava y champán",
+        "en": "Cava & Champagne"
+      },
+      "icon": "bottle"
+    },
+    {
+      "id": "sangria",
+      "name": {
+        "es": "Sangría y tinto de verano",
+        "en": "Sangria & tinto de verano"
+      },
+      "icon": "cocktail"
+    },
+    {
+      "id": "cocteles",
+      "name": {
+        "es": "Cócteles",
+        "en": "Cocktails"
+      },
+      "icon": "cocktail"
+    },
+    {
+      "id": "copas",
+      "name": {
+        "es": "Copas y chupitos",
+        "en": "Spirits & shots"
+      },
+      "icon": "drink"
+    },
+    {
+      "id": "cafe",
+      "name": {
+        "es": "Cafés e infusiones",
+        "en": "Coffee & tea"
+      },
+      "icon": "cup"
+    }
+  ],
+  "dishes": [
+    {
+      "reference": "201",
+      "category": "aguas",
+      "name": {
+        "es": "Agua",
+        "en": "Water"
+      },
+      "price": 2.8,
+      "description": {
+        "es": "50 cl",
+        "en": "50 cl"
+      }
+    },
+    {
+      "reference": "202",
+      "category": "aguas",
+      "name": {
+        "es": "Agua con gas Solán de Cabras",
+        "en": "Solán de Cabras sparkling water"
+      },
+      "price": 3.2,
+      "description": {
+        "es": "33 cl",
+        "en": "33 cl"
+      }
+    },
+    {
+      "reference": "203",
+      "category": "aguas",
+      "name": {
+        "es": "Refresco",
+        "en": "Soft drink"
+      },
+      "price": 3.5,
+      "description": {
+        "es": "Botella de 35 cl",
+        "en": "35 cl bottle"
+      }
+    },
+    {
+      "reference": "200",
+      "category": "aguas",
+      "name": {
+        "es": "Nestea / Aquarius",
+        "en": "Nestea / Aquarius"
+      },
+      "price": 3.8,
+      "description": {
+        "es": "35 cl",
+        "en": "35 cl"
+      }
+    },
+    {
+      "reference": "205",
+      "category": "aguas",
+      "name": {
+        "es": "Zumo de botella",
+        "en": "Bottled juice"
+      },
+      "price": 2.8,
+      "description": {
+        "es": "20 cl",
+        "en": "20 cl"
+      }
+    },
+    {
+      "reference": "206",
+      "category": "aguas",
+      "name": {
+        "es": "Tónica japonesa (yuzu ocha)",
+        "en": "Japanese tonic (yuzu ocha)"
+      },
+      "price": 3.5
+    },
+    {
+      "reference": "N242",
+      "category": "aguas",
+      "name": {
+        "es": "Ramune",
+        "en": "Ramune"
+      },
+      "price": 4.5,
+      "description": {
+        "es": "Melón o fresa",
+        "en": "Melon or strawberry"
+      },
+      "image": "img/carta/bebidas/n242.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "213",
+      "category": "cerveza",
+      "name": {
+        "es": "Alhambra Reserva 1925",
+        "en": "Alhambra Reserva 1925"
+      },
+      "price": 3.1,
+      "description": {
+        "es": "Botella de 330 ml · 6,4 % vol. · Amber Lager",
+        "en": "330 ml bottle · 6.4% ABV · Amber Lager"
+      },
+      "image": "img/carta/bebidas/213.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "214",
+      "category": "cerveza",
+      "name": {
+        "es": "Alhambra Reserva Roja",
+        "en": "Alhambra Reserva Roja"
+      },
+      "price": 3.5,
+      "description": {
+        "es": "Botella de 330 ml · 7,2 % vol. · Bock",
+        "en": "330 ml bottle · 7.2% ABV · Bock"
+      },
+      "image": "img/carta/bebidas/214.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "215",
+      "category": "cerveza",
+      "name": {
+        "es": "Alhambra Baltic Porter",
+        "en": "Alhambra Baltic Porter"
+      },
+      "price": 4.6,
+      "description": {
+        "es": "Botella de 330 ml · 7,8 % vol. · Baltic Porter",
+        "en": "330 ml bottle · 7.8% ABV · Baltic Porter"
+      },
+      "image": "img/carta/bebidas/215.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "218",
+      "category": "cerveza",
+      "name": {
+        "es": "Stella Artois",
+        "en": "Stella Artois"
+      },
+      "price": 3.1,
+      "description": {
+        "es": "Botella de 330 ml · 5,2 % vol. · European Pale Lager",
+        "en": "330 ml bottle · 5.2% ABV · European Pale Lager"
+      },
+      "image": "img/carta/bebidas/218.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "219",
+      "category": "cerveza",
+      "name": {
+        "es": "Beck’s",
+        "en": "Beck’s"
+      },
+      "price": 3.5,
+      "description": {
+        "es": "Consulta la variedad y la graduación con el personal.",
+        "en": "Ask staff about the variety and alcohol content."
+      }
+    },
+    {
+      "reference": "220",
+      "category": "cerveza",
+      "name": {
+        "es": "Beck’s",
+        "en": "Beck’s"
+      },
+      "price": 3.5,
+      "description": {
+        "es": "Consulta la variedad y la graduación con el personal.",
+        "en": "Ask staff about the variety and alcohol content."
+      }
+    },
+    {
+      "reference": "216",
+      "category": "cerveza",
+      "name": {
+        "es": "Sapporo",
+        "en": "Sapporo"
+      },
+      "price": 3.5,
+      "description": {
+        "es": "Botella de 330 ml · 5 % vol. · Premium",
+        "en": "330 ml bottle · 5% ABV · Premium"
+      },
+      "image": "img/carta/bebidas/216.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "217",
+      "category": "cerveza",
+      "name": {
+        "es": "Mori 1984 Pilsner",
+        "en": "Mori 1984 Pilsner"
+      },
+      "price": 4.9,
+      "description": {
+        "es": "Botella de 330 ml · 5 % vol. · Pilsner",
+        "en": "330 ml bottle · 5% ABV · Pilsner"
+      },
+      "image": "img/carta/bebidas/217.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "210",
+      "category": "cerveza",
+      "name": {
+        "es": "San Miguel Especial",
+        "en": "San Miguel Especial"
+      },
+      "price": 2.5,
+      "description": {
+        "es": "Vaso de 330 ml · 5 % vol.",
+        "en": "330 ml glass · 5% ABV"
+      },
+      "image": "img/carta/bebidas/210.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "211",
+      "category": "cerveza",
+      "name": {
+        "es": "San Miguel Selecta",
+        "en": "San Miguel Selecta"
+      },
+      "price": 2.8,
+      "description": {
+        "es": "Vaso de 330 ml · 5,2 % vol.",
+        "en": "330 ml glass · 5.2% ABV"
+      },
+      "image": "img/carta/bebidas/211.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "SA301",
+      "category": "sake",
+      "name": {
+        "es": "Sake Mio",
+        "en": "Sake Mio"
+      },
+      "price": 16.8,
+      "description": {
+        "es": "300 ml · 5 % vol. Espumoso, suave y aromático.",
+        "en": "300 ml · 5% ABV. Sparkling, smooth and aromatic."
+      },
+      "image": "img/carta/bebidas/sa301.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "SA304",
+      "category": "sake",
+      "name": {
+        "es": "Hana Awaka",
+        "en": "Hana Awaka"
+      },
+      "price": 14.8,
+      "description": {
+        "es": "250 ml · 7 % vol. Espumoso, refrescante y dulce.",
+        "en": "250 ml · 7% ABV. Sparkling, refreshing and sweet."
+      },
+      "image": "img/carta/bebidas/sa304.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "SA303",
+      "category": "sake",
+      "name": {
+        "es": "Kubota Senju",
+        "en": "Kubota Senju"
+      },
+      "price": 18.5,
+      "description": {
+        "es": "300 ml · 15 % vol. Sake seco para sushi, tempura y carne.",
+        "en": "300 ml · 15% ABV. Dry sake for sushi, tempura and meat."
+      },
+      "image": "img/carta/bebidas/sa303.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "SA302",
+      "category": "sake",
+      "name": {
+        "es": "Shogun",
+        "en": "Shogun"
+      },
+      "price": 10.8,
+      "description": {
+        "es": "180 ml · 14 % vol. Suave y fácil de beber.",
+        "en": "180 ml · 14% ABV. Smooth and easy to drink."
+      },
+      "image": "img/carta/bebidas/sa302.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "SA305",
+      "category": "sake",
+      "name": {
+        "es": "Sho Chiku Bai",
+        "en": "Sho Chiku Bai"
+      },
+      "price": 9.8,
+      "description": {
+        "es": "180 ml · 15 % vol.",
+        "en": "180 ml · 15% ABV."
+      },
+      "image": "img/carta/bebidas/sa305.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "SA306",
+      "category": "sake",
+      "name": {
+        "es": "Mutsu Hassen",
+        "en": "Mutsu Hassen"
+      },
+      "price": 28.8,
+      "description": {
+        "es": "300 ml · 15 % vol. Seco, con umami.",
+        "en": "300 ml · 15% ABV. Dry, with umami."
+      },
+      "image": "img/carta/bebidas/sa306.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "SA307",
+      "category": "sake",
+      "name": {
+        "es": "Ozeki",
+        "en": "Ozeki"
+      },
+      "price": 10.8,
+      "description": {
+        "es": "Jarra de 300 ml · 15 % vol.",
+        "en": "300 ml jug · 15% ABV."
+      },
+      "image": "img/carta/bebidas/sa307.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "500B",
+      "category": "tintos",
+      "name": {
+        "es": "Boyante Crianza",
+        "en": "Boyante Crianza"
+      },
+      "referenceLabel": "500V / 500B",
+      "price": 12.8,
+      "description": {
+        "es": "D.O. Rioja · Tempranillo · 13,5 % vol.",
+        "en": "Rioja DO · Tempranillo · 13.5% ABV"
+      },
+      "glassPrice": 3.2,
+      "image": "img/carta/bebidas/500b.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "501B",
+      "category": "tintos",
+      "name": {
+        "es": "Boyante Roble",
+        "en": "Boyante Roble"
+      },
+      "referenceLabel": "501V / 501B",
+      "price": 14.8,
+      "description": {
+        "es": "13,5 % vol. · Para arroces, pasta, aves y quesos.",
+        "en": "13.5% ABV · Pairs with rice, pasta, poultry and cheese."
+      },
+      "glassPrice": 4.5,
+      "image": "img/carta/bebidas/501b.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "502",
+      "category": "tintos",
+      "name": {
+        "es": "Viña Pomal Terruño Centenario Reserva",
+        "en": "Viña Pomal Terruño Centenario Reserva"
+      },
+      "price": 39.5,
+      "description": {
+        "es": "D.O. Rioja · Tempranillo · 14 % vol.",
+        "en": "Rioja DO · Tempranillo · 14% ABV"
+      },
+      "image": "img/carta/bebidas/502.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "503",
+      "category": "tintos",
+      "name": {
+        "es": "Viña Pomal Horeca Crianza",
+        "en": "Viña Pomal Horeca Crianza"
+      },
+      "price": 19.8,
+      "description": {
+        "es": "D.O. Rioja · Tempranillo · 13,5 % vol.",
+        "en": "Rioja DO · Tempranillo · 13.5% ABV"
+      },
+      "image": "img/carta/bebidas/503.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "504",
+      "category": "tintos",
+      "name": {
+        "es": "Ontañón Antología Crianza",
+        "en": "Ontañón Antología Crianza"
+      },
+      "price": 26.8,
+      "description": {
+        "es": "D.O. Rioja · Tempranillo, Graciano y Garnacha · 13,5 % vol.",
+        "en": "Rioja DO · Tempranillo, Graciano and Garnacha · 13.5% ABV"
+      },
+      "image": "img/carta/bebidas/504.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "505",
+      "category": "tintos",
+      "name": {
+        "es": "875M Finca Carbonera",
+        "en": "875M Finca Carbonera"
+      },
+      "price": 18.8,
+      "description": {
+        "es": "D.O. Rioja · Tempranillo",
+        "en": "Rioja DO · Tempranillo"
+      },
+      "image": "img/carta/bebidas/505.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "506",
+      "category": "tintos",
+      "name": {
+        "es": "Coto de Imaz Reserva",
+        "en": "Coto de Imaz Reserva"
+      },
+      "price": 21,
+      "description": {
+        "es": "D.O. Rioja · Tempranillo",
+        "en": "Rioja DO · Tempranillo"
+      },
+      "image": "img/carta/bebidas/506.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "507",
+      "category": "tintos",
+      "name": {
+        "es": "El Empecinado Vega Real Crianza",
+        "en": "El Empecinado Vega Real Crianza"
+      },
+      "price": 29.8,
+      "description": {
+        "es": "D.O. Ribera del Duero · Tempranillo · 14,5 % vol.",
+        "en": "Ribera del Duero DO · Tempranillo · 14.5% ABV"
+      },
+      "image": "img/carta/bebidas/507.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "508",
+      "category": "tintos",
+      "name": {
+        "es": "Mi Lugar Queirón",
+        "en": "Mi Lugar Queirón"
+      },
+      "price": 45.8,
+      "description": {
+        "es": "Rioja Oriental · Tempranillo y Garnacha · 14 % vol.",
+        "en": "Rioja Oriental · Tempranillo and Garnacha · 14% ABV"
+      },
+      "image": "img/carta/bebidas/508.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "509",
+      "category": "tintos",
+      "name": {
+        "es": "Legaris Tinto Fino Roble",
+        "en": "Legaris Tinto Fino Roble"
+      },
+      "price": 19.8,
+      "description": {
+        "es": "D.O. Ribera del Duero",
+        "en": "Ribera del Duero DO"
+      },
+      "image": "img/carta/bebidas/509.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "510",
+      "category": "tintos",
+      "name": {
+        "es": "Legaris Páramos Cosecha",
+        "en": "Legaris Páramos Cosecha"
+      },
+      "price": 45,
+      "description": {
+        "es": "D.O. Ribera del Duero",
+        "en": "Ribera del Duero DO"
+      },
+      "image": "img/carta/bebidas/510.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "511B",
+      "category": "rosados",
+      "name": {
+        "es": "Boyante Rosado",
+        "en": "Boyante Rosado"
+      },
+      "referenceLabel": "511V / 511B",
+      "price": 11.8,
+      "description": {
+        "es": "D.O. Navarra · Garnacha y Tempranillo · 13 % vol.",
+        "en": "Navarra DO · Garnacha and Tempranillo · 13% ABV"
+      },
+      "glassPrice": 2.9,
+      "image": "img/carta/bebidas/511b.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "512",
+      "category": "rosados",
+      "name": {
+        "es": "El Miracle Nº05 Rosado Premium",
+        "en": "El Miracle Nº05 Rosado Premium"
+      },
+      "price": 17.9,
+      "description": {
+        "es": "D.O. Valencia · Bobal · 12 % vol.",
+        "en": "Valencia DO · Bobal · 12% ABV"
+      },
+      "image": "img/carta/bebidas/512.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "513B",
+      "category": "blancos",
+      "name": {
+        "es": "Boyante Verdejo",
+        "en": "Boyante Verdejo"
+      },
+      "referenceLabel": "513V / 513B",
+      "price": 11.8,
+      "description": {
+        "es": "D.O. Rueda · Verdejo · 13,5 % vol.",
+        "en": "Rueda DO · Verdejo · 13.5% ABV"
+      },
+      "glassPrice": 2.9,
+      "image": "img/carta/bebidas/513b.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "514",
+      "category": "blancos",
+      "name": {
+        "es": "Legaris Verdejo",
+        "en": "Legaris Verdejo"
+      },
+      "price": 16.8,
+      "description": {
+        "es": "D.O. Rueda · Verdejo · 13,5 % vol.",
+        "en": "Rueda DO · Verdejo · 13.5% ABV"
+      },
+      "image": "img/carta/bebidas/514.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "515",
+      "category": "blancos",
+      "name": {
+        "es": "875M Finca Carbonera Chardonnay",
+        "en": "875M Finca Carbonera Chardonnay"
+      },
+      "price": 16.8,
+      "description": {
+        "es": "D.O. Rioja · Chardonnay",
+        "en": "Rioja DO · Chardonnay"
+      },
+      "image": "img/carta/bebidas/515.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "516",
+      "category": "blancos",
+      "name": {
+        "es": "Vega Real Verdejo",
+        "en": "Vega Real Verdejo"
+      },
+      "price": 13.5,
+      "description": {
+        "es": "D.O. Rueda · Verdejo · 12,5 % vol.",
+        "en": "Rueda DO · Verdejo · 12.5% ABV"
+      },
+      "image": "img/carta/bebidas/516.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "517",
+      "category": "blancos",
+      "name": {
+        "es": "El Miracle Nº05 Blanco Premium",
+        "en": "El Miracle Nº05 Blanco Premium"
+      },
+      "description": {
+        "es": "D.O. Valencia · Macabeo, Moscatel, Malvasía y Merseguera · 12 % vol.",
+        "en": "Valencia DO · Macabeo, Moscatel, Malvasía and Merseguera · 12% ABV"
+      },
+      "image": "img/carta/bebidas/517.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "518",
+      "category": "blancos",
+      "name": {
+        "es": "Bobal Blanco Vicente Gandía Blanc de Noirs",
+        "en": "Bobal Blanco Vicente Gandía Blanc de Noirs"
+      },
+      "price": 21.8,
+      "description": {
+        "es": "D.O. Requena · Blanc de Noirs · 12 % vol.",
+        "en": "Requena DO · Blanc de Noirs · 12% ABV"
+      },
+      "image": "img/carta/bebidas/518.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "519",
+      "category": "blancos",
+      "name": {
+        "es": "Los Curas Rippa Dorii Verdejo",
+        "en": "Los Curas Rippa Dorii Verdejo"
+      },
+      "price": 27.5,
+      "description": {
+        "es": "D.O. Rueda · Verdejo · 13,5 % vol.",
+        "en": "Rueda DO · Verdejo · 13.5% ABV"
+      },
+      "image": "img/carta/bebidas/519.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "520",
+      "category": "blancos",
+      "name": {
+        "es": "Rippa Dorii Verdejo",
+        "en": "Rippa Dorii Verdejo"
+      },
+      "price": 15.8,
+      "description": {
+        "es": "D.O. Rueda · Verdejo · 13,5 % vol.",
+        "en": "Rueda DO · Verdejo · 13.5% ABV"
+      },
+      "image": "img/carta/bebidas/520.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "521",
+      "category": "espumosos",
+      "name": {
+        "es": "Hoya Vicente de Cadenas Cava Brut",
+        "en": "Hoya Vicente de Cadenas Cava Brut"
+      },
+      "price": 13.5,
+      "description": {
+        "es": "D.O. Valencia · Chardonnay y Macabeo · 11 % vol.",
+        "en": "Valencia DO · Chardonnay and Macabeo · 11% ABV"
+      },
+      "image": "img/carta/bebidas/521.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "522",
+      "category": "espumosos",
+      "name": {
+        "es": "Bollinger Special Cuvée Champagne",
+        "en": "Bollinger Special Cuvée Champagne"
+      },
+      "price": 108.9,
+      "description": {
+        "es": "Champagne, Francia · Brut · 12 % vol.",
+        "en": "Champagne, France · Brut · 12% ABV"
+      },
+      "image": "img/carta/bebidas/522.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "523",
+      "category": "espumosos",
+      "name": {
+        "es": "Prima Vides Codorníu",
+        "en": "Prima Vides Codorníu"
+      },
+      "price": 21.9,
+      "description": {
+        "es": "Cava · Macabeo, Parellada y Xarel·lo · 11,5 % vol.",
+        "en": "Cava · Macabeo, Parellada and Xarel·lo · 11.5% ABV"
+      },
+      "image": "img/carta/bebidas/523.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "207",
+      "category": "sangria",
+      "name": {
+        "es": "Tinto de verano o sangría",
+        "en": "Tinto de verano or sangria"
+      },
+      "price": 4.5,
+      "description": {
+        "es": "Boyante · Rioja · Copa",
+        "en": "Boyante · Rioja · Glass"
+      },
+      "image": "img/carta/bebidas/207.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "208",
+      "category": "sangria",
+      "name": {
+        "es": "Tinto de verano o sangría",
+        "en": "Tinto de verano or sangria"
+      },
+      "price": 12.5,
+      "description": {
+        "es": "Boyante · Rioja · Jarra",
+        "en": "Boyante · Rioja · Jug"
+      },
+      "image": "img/carta/bebidas/208.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "257",
+      "category": "cocteles",
+      "name": {
+        "es": "Mojito",
+        "en": "Mojito"
+      },
+      "price": 7,
+      "description": {
+        "es": "Bacardi, azúcar, lima y menta.",
+        "en": "Bacardi, sugar, lime and mint."
+      },
+      "image": "img/carta/bebidas/257.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "253",
+      "category": "cocteles",
+      "name": {
+        "es": "Jin Zu gin tonic",
+        "en": "Jin Zu gin tonic"
+      },
+      "price": 8,
+      "description": {
+        "es": "Con pomelo y manzana verde.",
+        "en": "With grapefruit and green apple."
+      },
+      "image": "img/carta/bebidas/253.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "254",
+      "category": "cocteles",
+      "name": {
+        "es": "Gordon’s Pink Tonic",
+        "en": "Gordon’s Pink Tonic"
+      },
+      "price": 7,
+      "description": {
+        "es": "Fresa, frambuesa y grosella roja.",
+        "en": "Strawberry, raspberry and redcurrant."
+      }
+    },
+    {
+      "reference": "255",
+      "category": "cocteles",
+      "name": {
+        "es": "Tanqueray London Dry gin tonic",
+        "en": "Tanqueray London Dry gin tonic"
+      },
+      "price": 7,
+      "description": {
+        "es": "Bayas de enebro, lima fresca y seca.",
+        "en": "Juniper berries, fresh and dried lime."
+      }
+    },
+    {
+      "reference": "256",
+      "category": "cocteles",
+      "name": {
+        "es": "Tanqueray Rangpur tonic",
+        "en": "Tanqueray Rangpur tonic"
+      },
+      "price": 8,
+      "description": {
+        "es": "Cítricos y naranja.",
+        "en": "Citrus and orange."
+      }
+    },
+    {
+      "reference": "258",
+      "category": "cocteles",
+      "name": {
+        "es": "San Francisco",
+        "en": "San Francisco"
+      },
+      "price": 7,
+      "description": {
+        "es": "Sin alcohol. Zumo de piña, naranja, limón y melocotón, granadina y azúcar.",
+        "en": "Alcohol-free. Pineapple, orange, lemon and peach juice, grenadine and sugar."
+      },
+      "image": "img/carta/bebidas/258.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "259",
+      "category": "cocteles",
+      "name": {
+        "es": "Rojo Fruit",
+        "en": "Rojo Fruit"
+      },
+      "price": 8,
+      "description": {
+        "es": "Sin alcohol. Puré de frutos rojos, clavo, canela y zumo de lima.",
+        "en": "Alcohol-free. Red berry purée, clove, cinnamon and lime juice."
+      },
+      "image": "img/carta/bebidas/259.webp",
+      "imageFit": "drink"
+    },
+    {
+      "reference": "209",
+      "category": "copas",
+      "name": {
+        "es": "Martini blanco o rosado",
+        "en": "White or rosé Martini"
+      },
+      "price": 5.5,
+      "shotPrice": 3
+    },
+    {
+      "reference": "243",
+      "category": "copas",
+      "name": {
+        "es": "Bacardi Carta Blanca",
+        "en": "Bacardi Carta Blanca"
+      },
+      "price": 5.5,
+      "shotPrice": 3
+    },
+    {
+      "reference": "244",
+      "category": "copas",
+      "name": {
+        "es": "Glenfiddich 15 años",
+        "en": "Glenfiddich 15 Year Old"
+      },
+      "price": 6.5,
+      "shotPrice": 3
+    },
+    {
+      "reference": "245",
+      "category": "copas",
+      "name": {
+        "es": "Baileys Original",
+        "en": "Baileys Original"
+      },
+      "price": 5.5,
+      "shotPrice": 3
+    },
+    {
+      "reference": "246",
+      "category": "copas",
+      "name": {
+        "es": "El Afilador licor de hierbas",
+        "en": "El Afilador herbal liqueur"
+      },
+      "price": 5.5,
+      "shotPrice": 3
+    },
+    {
+      "reference": "247",
+      "category": "copas",
+      "name": {
+        "es": "El Afilador tradicional",
+        "en": "El Afilador Traditional"
+      },
+      "price": 5.5,
+      "shotPrice": 3
+    },
+    {
+      "reference": "248",
+      "category": "copas",
+      "name": {
+        "es": "Mediterráneo limoncello",
+        "en": "Mediterráneo limoncello"
+      },
+      "price": 5.5,
+      "shotPrice": 3
+    },
+    {
+      "reference": "249",
+      "category": "copas",
+      "name": {
+        "es": "Ron Brugal Añejo",
+        "en": "Brugal Añejo rum"
+      },
+      "price": 5.5,
+      "shotPrice": 3
+    },
+    {
+      "reference": "250",
+      "category": "copas",
+      "name": {
+        "es": "Veterano",
+        "en": "Veterano"
+      },
+      "price": 5.5,
+      "shotPrice": 3
+    },
+    {
+      "reference": "251",
+      "category": "copas",
+      "name": {
+        "es": "Whisky Chivas Regal",
+        "en": "Chivas Regal whisky"
+      },
+      "price": 6.5,
+      "shotPrice": 3
+    },
+    {
+      "reference": "252",
+      "category": "copas",
+      "name": {
+        "es": "The Chita whisky japonés",
+        "en": "The Chita Japanese whisky"
+      },
+      "price": 9.9
+    },
+    {
+      "reference": "239",
+      "category": "cafe",
+      "name": {
+        "es": "Café",
+        "en": "Coffee"
+      },
+      "price": 1.8,
+      "description": {
+        "es": "Expreso, descafeinado, solo, cortado o con leche.",
+        "en": "Espresso, decaf, black coffee, cortado or coffee with milk."
+      }
+    },
+    {
+      "reference": "240",
+      "category": "cafe",
+      "name": {
+        "es": "Té e infusiones",
+        "en": "Tea & infusions"
+      },
+      "price": 2.5,
+      "description": {
+        "es": "Té japonés, té de jazmín o infusiones.",
+        "en": "Japanese tea, jasmine tea or herbal infusions."
+      }
+    },
+    {
+      "reference": "241",
+      "category": "cafe",
+      "name": {
+        "es": "Café con Baileys",
+        "en": "Coffee with Baileys"
+      },
+      "price": 3
+    }
+  ]
+}

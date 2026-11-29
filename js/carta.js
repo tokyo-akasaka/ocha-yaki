@@ -1,21 +1,23 @@
 import {sharedDishImages} from './dish-images.js';
 import {buildDishShareData,shareDish} from './share.js';
-import {createReader,describeDish} from './audio.js';
-import {translations,initialLanguage,applyLanguage,trackHeader} from './carta-idioma.js';
+import {createReader,describeDish} from './audio.js?v=2';
+import {translations,initialLanguage,applyLanguage,trackHeader} from './carta-idioma.js?v=2';
 const menuUrl=new URL(location.href);
 const requestedMode=menuUrl.searchParams.get('mode');
-const mode=['buffet','carta','lunch'].includes(requestedMode)?requestedMode:'buffet';
+const mode=['buffet','carta','lunch','drinks'].includes(requestedMode)?requestedMode:'buffet';
+const isDrinks=mode==='drinks';
 if(requestedMode!==mode){
  menuUrl.searchParams.set('mode',mode);
  history.replaceState(history.state,'',menuUrl);
 }
 document.body.dataset.mode=mode;
-document.querySelector(`[data-menu-mode="${mode}"]`).setAttribute('aria-current','page');
+document.querySelector(`[data-menu-mode="${mode}"]`)?.setAttribute('aria-current','page');
 let language=initialLanguage(), data,activeCategory;
 const host=document.querySelector('#menu'),rail=document.querySelector('#category-rail'),topNav=document.querySelector('#categories'),dialog=document.querySelector('#conditions-dialog');
 const t=()=>translations[language];
 function node(tag,className,text){const e=document.createElement(tag);if(className)e.className=className;if(text!==undefined)e.textContent=text;return e;}
 const money=value=>new Intl.NumberFormat(language==='es'?'es-ES':'en-IE',{style:'currency',currency:'EUR'}).format(value);
+const listenLabel=()=>isDrinks?t().listenDrink:t().listen;
 // Un lector compartido evita colas y lecturas superpuestas.
 let audioState={state:'idle',id:null}, audioNames=new Map();
 const audioDock=node('aside','audio-dock');audioDock.hidden=true;audioDock.setAttribute('aria-label','Audio');
@@ -26,7 +28,7 @@ function refreshAudio(){
  document.querySelectorAll('.listen-button').forEach(button=>{
   const active=busy&&button.dataset.reference===audioState.id;
   button.classList.toggle('is-speaking',active);
-  const label=active?t().stopReading:t().listen;
+  const label=active?t().stopReading:listenLabel();
   button.querySelector('.listen-label').textContent=label;
   button.setAttribute('aria-label',`${label}: ${audioNames.get(button.dataset.reference)||''}`);
 
@@ -70,20 +72,31 @@ function renderSummary(){
  }
 }
 function cardFor(dish,index){
- const card=node('article','dish-card');card.id=`dish-${dish.reference}`;card.dataset.category=dish.category;if(dish.imageFit)card.dataset.imageFit=dish.imageFit;if(dish.imageAlignDesktop)card.dataset.imageAlignDesktop=dish.imageAlignDesktop;card.setAttribute('aria-labelledby',`dish-title-${dish.reference}`);
+ const card=node('article',isDrinks?'dish-card drink-card':'dish-card');card.id=`dish-${dish.reference}`;card.dataset.category=dish.category;if(dish.imageFit)card.dataset.imageFit=dish.imageFit;if(dish.imageAlignDesktop)card.dataset.imageAlignDesktop=dish.imageAlignDesktop;card.setAttribute('aria-labelledby',`dish-title-${dish.reference}`);
  if(dish.image){const media=node('div','dish-media'),image=node('img');if(dish.imageAspect)media.style.setProperty('--photo-aspect',dish.imageAspect);image.src=dish.image;if(dish.imagePosition)image.style.objectPosition=dish.imagePosition;if(dish.imageFilter)image.style.filter=dish.imageFilter;if(dish.imageZoom||dish.imageOffsetX||dish.imageOffsetY)image.style.transform=`translate(${dish.imageOffsetX||0}px, ${dish.imageOffsetY||0}px) scale(${dish.imageZoom||1})`;image.alt=dish.name[language];image.width=900;image.height=675;image.loading=index===0?'eager':'lazy';image.decoding='async';media.append(image);card.append(media);}
- const body=node('div','dish-body'),meta=node('div','dish-meta');if(dish.showReference!==false)meta.append(node('span','reference',`${t().reference} ${dish.reference}`));
+ const body=node('div','dish-body'),meta=node('div','dish-meta');if(dish.showReference!==false)meta.append(node('span','reference',`${t().reference} ${dish.referenceLabel??dish.reference}`));
  if(dish.portion?.[language])meta.append(node('span','portion',dish.portion[language]));
  if(mode==='buffet'){
   if(dish.buffetStars){const stars=node('button','buffet-stars',dish.buffetStars===1?'✱':'✱✱');stars.type='button';stars.setAttribute('aria-label',`${dish.buffetStars===1?t().starOne:t().starTwo} ${t().notIncluded}`);stars.title=stars.getAttribute('aria-label');stars.addEventListener('click',openConditions);meta.append(stars);}
   if(dish.twoPersons){const badge=node('span','two-person-badge');badge.title=t().two;const image=node('img');image.src='assets/categories/people.svg';image.alt=t().two;image.width=26;image.height=26;badge.append(image);meta.append(badge);}
  }
  const heading=node('div','dish-heading'),name=node('h3','',dish.name[language]);name.id=`dish-title-${dish.reference}`;heading.append(name);
- if(mode==='carta')heading.append(node('span','price',money(dish.price)));
+ const hasServingPrices=isDrinks&&(dish.glassPrice!==undefined||dish.shotPrice!==undefined);
+ if(mode==='carta'||(isDrinks&&!hasServingPrices)){
+  heading.append(node('span','price',Number.isFinite(dish.price)?money(dish.price):t().askPrice));
+ }
  body.append(meta,heading);
  if(dish.description?.[language])body.append(node('p','description',dish.description[language]));
+ if(hasServingPrices){
+  const prices=dish.glassPrice!==undefined
+   ? [[t().glass,dish.glassPrice],[t().bottle,dish.price]]
+   : [[t().glass,dish.price],[t().shot,dish.shotPrice]];
+  const line=node('p','serving-prices');
+  prices.forEach(([label,value])=>line.append(node('span','',`${label} · ${money(value)}`)));
+  body.append(line);
+ }
  if(dish.reviewPending)body.append(node('p','review-note',t().reviewPending));
- {
+ if(!isDrinks){
   const allergies=node('div','allergens');allergies.id=`allergens-${dish.reference}`;allergies.hidden=true;allergies.setAttribute('role','region');allergies.setAttribute('aria-label',`${t().allergens}: ${dish.name[language]}`);
   if(dish.allergens===null||dish.allergens===undefined){allergies.append(node('p','allergen-pending',t().allergensPending));}
   else if(dish.allergens.length){allergies.setAttribute('aria-label',t().allergens);const list=node('ul','allergen-list');dish.allergens.forEach(id=>{
@@ -105,13 +118,13 @@ function cardFor(dish,index){
   });actions.append(status,button);(card.querySelector('.dish-media')||body).append(actions);
  }
  const listen=node('button','listen-button');listen.type='button';listen.dataset.reference=dish.reference;
- const icon=node('span','listen-icon');icon.setAttribute('aria-hidden','true');listen.append(icon,node('span','listen-label sr-only',t().listen));
- listen.setAttribute('aria-label',`${t().listen}: ${dish.name[language]}`);
+ const icon=node('span','listen-icon');icon.setAttribute('aria-hidden','true');listen.append(icon,node('span','listen-label sr-only',listenLabel()));
+ listen.setAttribute('aria-label',`${listenLabel()}: ${dish.name[language]}`);
  audioNames.set(dish.reference,dish.name[language]);
  if(!reader.supported){listen.disabled=true;listen.title=t().audioUnsupported;body.append(node('p','audio-unavailable',t().audioUnsupported));}
  listen.addEventListener('click',()=>reader.speak({id:dish.reference,text:describeDish(dish,{language,mode,allergens:data.allergens,text:t()}),language}));
  const tools=node('div','dish-tools');
- {
+ if(!isDrinks){
   const allergyButton=node('button','allergen-button');allergyButton.type='button';allergyButton.title=t().allergens;allergyButton.setAttribute('aria-label',`${t().allergens}: ${dish.name[language]}`);allergyButton.setAttribute('aria-expanded','false');allergyButton.setAttribute('aria-controls',`allergens-${dish.reference}`);
   const allergyIcon=node('span','allergen-icon');allergyIcon.setAttribute('aria-hidden','true');allergyButton.append(allergyIcon);
   allergyButton.addEventListener('click',()=>{const panel=body.querySelector('.allergens');panel.hidden=!panel.hidden;allergyButton.setAttribute('aria-expanded',String(!panel.hidden));});
@@ -131,14 +144,21 @@ function cardFor(dish,index){
 }
 function render(){
  const savedScroll=window.scrollY;reader.stop();audioNames.clear();applyLanguage(language);refreshAudio();
- const title=mode==='buffet'?'ALL YOU CAN EAT':t()[{carta:'cartaTitle',lunch:'lunchTitle'}[mode]];
+ const title=mode==='buffet'?'ALL YOU CAN EAT':t()[{carta:'cartaTitle',lunch:'lunchTitle',drinks:'drinksTitle'}[mode]];
  document.querySelector('#mode-title').textContent=title;document.title=`Ocha-Yaki · ${title}`;
  document.querySelector('#conditions-open').hidden=mode!=='buffet';
- renderSummary();renderConditions();
- const categories=mode==='lunch'?data.lunch.categories:data.categories.filter(c=>mode!=='buffet'||c.id!=='postres');
- const dishes=mode==='lunch'
-  ? sharedDishImages(data.lunch.dishes,data.menu)
-  : data.menu.filter(dish=>mode!=='buffet'||!dish.buffetExtra);
+ renderSummary();if(mode==='buffet')renderConditions();
+ let categories,dishes;
+ if(isDrinks){
+  ({categories,dishes}=data.drinks);
+  document.querySelector('.skip-link').textContent=t().skipDrinks;
+ }else if(mode==='lunch'){
+  categories=data.lunch.categories;
+  dishes=sharedDishImages(data.lunch.dishes,data.menu);
+ }else{
+  categories=data.categories.filter(category=>mode!=='buffet'||category.id!=='postres');
+  dishes=data.menu.filter(dish=>mode!=='buffet'||!dish.buffetExtra);
+ }
  topNav.replaceChildren();rail.replaceChildren();host.replaceChildren();
  categories.forEach(category=>{
   const items=dishes.filter(d=>d.category===category.id);if(!items.length)return;
@@ -150,7 +170,7 @@ function render(){
   const heading=node('div','section-heading'),h=node('h2','',category.name[language]);h.id=`title-${category.id}`;heading.append(h);
   const grid=node('div','menu-grid');items.forEach((dish,index)=>grid.append(cardFor(dish,index)));section.append(heading,grid);host.append(section);
  });
- if(mode==='carta')host.append(node('p','tax-note',t().tax));host.setAttribute('aria-busy','false');
+ if(mode==='carta'||isDrinks)host.append(node('p','tax-note',t().tax));host.setAttribute('aria-busy','false');
  window.scrollTo({top:savedScroll,behavior:'instant'});updateActive();
 }
 function updateActive(){
@@ -165,7 +185,7 @@ let queued=false;window.addEventListener('scroll',()=>{if(!queued){queued=true;r
 applyLanguage(language);trackHeader();
 document.querySelectorAll('[data-language]').forEach(button=>button.addEventListener('click',()=>{language=button.dataset.language;if(data)render();else applyLanguage(language);document.querySelector('#language-status').textContent=t().changed;}));
 try{
- const names=['menu','categories','allergens','lunch','buffet'];const values=await Promise.all(names.map(async name=>{const response=await fetch(`data/${name}.json`,{cache:'no-store'});if(!response.ok)throw new Error(name);return response.json();}));data=Object.fromEntries(names.map((name,index)=>[name,values[index]]));render();
+ const names=isDrinks?['drinks']:['menu','categories','allergens','lunch','buffet'];const values=await Promise.all(names.map(async name=>{const response=await fetch(`data/${name}.json`,{cache:'no-store'});if(!response.ok)throw new Error(name);return response.json();}));data=Object.fromEntries(names.map((name,index)=>[name,values[index]]));render();
  requestAnimationFrame(()=>requestAnimationFrame(()=>followAnchor()));
 }catch(error){host.replaceChildren(node('p','load-error',t().error));host.setAttribute('aria-busy','false');console.error('Menu load failed',error);}
 

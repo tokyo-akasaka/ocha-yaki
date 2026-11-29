@@ -9,12 +9,19 @@ export function describeDish(dish,{language='es',mode='carta',allergens={},text=
   const en=language==='en';
   const name=dish.speechName?.[language]||dish.name[language];
   const description=dish.speechDescription?.[language]||dish.description?.[language];
-  const lines=[`${en?'Reference':'Referencia'} ${dish.reference}.`,name,description];
+  const lines=[`${en?'Reference':'Referencia'} ${dish.referenceLabel??dish.reference}.`,name,description];
   const portion=dish.portion?.[language];
   if(portion)lines.push(portion.replace(/\buds\./g,'unidades').replace(/\bpcs\./g,'pieces'));
   if(mode==='carta'||mode==='drinks'){
-    if(Number.isFinite(dish.price))lines.push(`${en?'Price':'Precio'}: ${spokenPrice(dish.price,language)}.`);
-    if(mode==='drinks'&&Number.isFinite(dish.shotPrice))lines.push(`${en?'Shot':'Chupito'}: ${spokenPrice(dish.shotPrice,language)}.`);
+    if(mode==='drinks'&&Number.isFinite(dish.glassPrice)){
+      lines.push(`${text.glass}: ${spokenPrice(dish.glassPrice,language)}.`,`${text.bottle}: ${spokenPrice(dish.price,language)}.`);
+    }else if(mode==='drinks'&&Number.isFinite(dish.shotPrice)){
+      lines.push(`${text.glass}: ${spokenPrice(dish.price,language)}.`,`${text.shot}: ${spokenPrice(dish.shotPrice,language)}.`);
+    }else if(Number.isFinite(dish.price)){
+      lines.push(`${en?'Price':'Precio'}: ${spokenPrice(dish.price,language)}.`);
+    }else if(mode==='drinks'){
+      lines.push(text.askPrice);
+    }
   }
   if(mode==='buffet'){
     if(dish.buffetStars)lines.push(dish.buffetStars===1?text.starOne:text.starTwo,text.notIncluded);

@@ -459,6 +459,29 @@ body:has(.audio-dock:not([hidden])){padding-bottom:110px}
 html[lang="en"] .menu-mode-subtitle { display: none; }
 .menu-modes a:hover { text-decoration: underline; }
 
+[data-mode="drinks"] .menu-modes { display: none; }
+.drink-card[data-image-fit="drink"] .dish-media {
+  height: clamp(144px, 24vw, 195px);
+  aspect-ratio: auto;
+  background: #fff;
+}
+.drink-card[data-image-fit="drink"] .dish-media img {
+  padding: 5px;
+  object-fit: contain;
+  object-position: center;
+}
+.menu-page .drink-card .serving-prices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 6px 0 0;
+}
+.menu-page .drink-card .serving-prices span { white-space: nowrap; }
+.menu-page .drink-card:has(.serving-prices) .dish-body .dish-heading {
+  display: block;
+  min-height: 0;
+}
+
 .summary-actions .text-button {
   min-height: 44px;
   padding: 7px 16px;
