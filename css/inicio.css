@@ -120,9 +120,9 @@ a { color: inherit; }
 
 .home-gallery {
   position: relative;
-  flex: 1 0 142px;
-  min-height: 142px;
-  max-height: 440px;
+  flex: 1 0 170px;
+  min-height: 170px;
+  max-height: 540px;
   overflow: hidden;
   isolation: isolate;
   margin-top: 14px;

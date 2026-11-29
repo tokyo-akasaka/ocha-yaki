@@ -73,11 +73,12 @@
     "image": "img/carta/carta/e3.webp",
     "sourcePage": 2,
     "price": 5.0,
-    "imageAspect": "381 / 225",
+    "imageAspect": "1200 / 706",
     "portion": {
       "es": "4 uds.",
       "en": "4 pcs."
-    }
+    },
+    "isNew": true
   },
   {
     "reference": "E4",
@@ -205,11 +206,12 @@
     "price": 10.8,
     "buffetStars": 1,
     "twoPersons": true,
-    "imageAspect": "395 / 227",
+    "imageAspect": "1200 / 706",
     "portion": {
       "es": "4 uds.",
       "en": "4 pcs."
-    }
+    },
+    "isNew": true
   },
   {
     "reference": "E9",
@@ -233,11 +235,12 @@
     "price": 9.0,
     "buffetStars": 2,
     "twoPersons": true,
-    "imageAspect": "382 / 227",
+    "imageAspect": "1200 / 706",
     "portion": {
       "es": "4 uds.",
       "en": "4 pcs."
-    }
+    },
+    "isNew": true
   },
   {
     "reference": "E10",
@@ -262,11 +265,12 @@
     "price": 9.0,
     "buffetStars": 2,
     "twoPersons": true,
-    "imageAspect": "382 / 227",
+    "imageAspect": "1200 / 706",
     "portion": {
       "es": "4 uds.",
       "en": "4 pcs."
-    }
+    },
+    "isNew": true
   },
   {
     "reference": "E11",
@@ -333,7 +337,9 @@
     "image": "img/carta/carta/es13.webp",
     "sourcePage": 4,
     "price": 11.8,
-    "imageAspect": "382 / 227"
+    "imageAspect": "382 / 227",
+    "imageFit": "original-zoom-out",
+    "imageAlignDesktop": "right"
   },
   {
     "reference": "ES14",
@@ -378,8 +384,9 @@
     "price": 11.8,
     "buffetStars": 2,
     "twoPersons": true,
-    "imageAspect": "381 / 224",
-    "allergenConflict": true
+    "imageAspect": "708 / 425",
+    "allergenConflict": true,
+    "isNew": true
   },
   {
     "reference": "ES17",
@@ -500,11 +507,12 @@
     "price": 6.8,
     "buffetStars": 2,
     "twoPersons": true,
-    "imageAspect": "382 / 227",
+    "imageAspect": "1200 / 706",
     "portion": {
       "es": "4 uds.",
       "en": "4 pcs."
-    }
+    },
+    "isNew": true
   },
   {
     "reference": "GY22",
@@ -621,11 +629,14 @@
     "image": "img/carta/carta/e27.webp",
     "sourcePage": 6,
     "price": 5.0,
-    "imageAspect": "397 / 227",
+    "imageAspect": "1000 / 1000",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "isNew": true,
+    "imageFit": "original-zoom-out",
+    "imageAlignDesktop": "right"
   },
   {
     "reference": "E28",
@@ -647,12 +658,15 @@
     "image": "img/carta/carta/e28.webp",
     "sourcePage": 6,
     "price": 6.5,
-    "imageAspect": "397 / 227",
+    "imageAspect": "1000 / 1000",
     "allergenConflict": true,
     "portion": {
       "es": "4 uds.",
       "en": "4 pcs."
-    }
+    },
+    "isNew": true,
+    "imageFit": "original-zoom-out",
+    "imageAlignDesktop": "right"
   },
   {
     "reference": "S112",
@@ -1108,11 +1122,12 @@
     "image": "img/carta/carta/sh37.webp",
     "sourcePage": 9,
     "price": 5.0,
-    "imageAspect": "218 / 244",
+    "imageAspect": "656 / 421",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "original-zoom-out"
   },
   {
     "reference": "SH36",
@@ -1133,11 +1148,13 @@
     "price": 8.0,
     "buffetStars": 1,
     "twoPersons": true,
-    "imageAspect": "215 / 242",
+    "imageAspect": "316 / 250",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "isNew": true,
+    "imageFit": "original-zoom-out"
   },
   {
     "reference": "SH38",
@@ -1156,12 +1173,13 @@
     "image": "img/carta/carta/sh38.webp",
     "sourcePage": 9,
     "price": 6.0,
-    "imageAspect": "214 / 240",
+    "imageAspect": "1200 / 675",
     "allergenConflict": true,
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "original-zoom-out"
   },
   {
     "reference": "SH39",
@@ -1182,11 +1200,12 @@
     "price": 8.0,
     "buffetStars": 1,
     "twoPersons": true,
-    "imageAspect": "218 / 247",
+    "imageAspect": "560 / 473",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "whole-on-white"
   },
   {
     "reference": "SH40",
@@ -1401,11 +1420,12 @@
     "image": "img/carta/carta/sh49.webp",
     "sourcePage": 10,
     "price": 6.0,
-    "imageAspect": "214 / 243",
+    "imageAspect": "439 / 500",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "isNew": true
   },
   {
     "reference": "SH48",
@@ -1508,11 +1528,12 @@
     "sourcePage": 10,
     "price": 15.0,
     "buffetStars": 1,
-    "imageAspect": "511 / 241",
+    "imageAspect": "800 / 425",
     "portion": {
       "es": "5 uds.",
       "en": "5 pcs."
-    }
+    },
+    "isNew": true
   },
   {
     "reference": "HM79",
@@ -1592,7 +1613,7 @@
       "es": "Mini rollo con pepino.",
       "en": "Mini roll with cucumber."
     },
-    "allergens": null,
+    "allergens": [],
     "image": "img/carta/carta/hm81.webp",
     "sourcePage": 11,
     "price": 5.0,
@@ -2028,11 +2049,12 @@
     "image": "img/carta/carta/rs66.webp",
     "sourcePage": 14,
     "price": 12.0,
-    "imageAspect": "381 / 217",
+    "imageAspect": "900 / 540",
     "portion": {
       "es": "6 uds.",
       "en": "6 pcs."
-    }
+    },
+    "isNew": true
   },
   {
     "reference": "RS67",
@@ -2317,11 +2339,12 @@
     "image": "img/carta/carta/rs77.webp",
     "sourcePage": 15,
     "price": 12.0,
-    "imageAspect": "381 / 224",
+    "imageAspect": "653 / 483",
     "portion": {
       "es": "8 uds.",
       "en": "8 pcs."
-    }
+    },
+    "isNew": true
   },
   {
     "reference": "CR118",
@@ -2453,7 +2476,8 @@
     "image": "img/carta/carta/cr113.webp",
     "sourcePage": 16,
     "price": 9.5,
-    "imageAspect": "380 / 224"
+    "imageAspect": "484 / 291",
+    "isNew": true
   },
   {
     "reference": "CR117",
@@ -2596,7 +2620,9 @@
       "es": "Pollo con salsa de curry picante, arroz (opcional)",
       "en": "Chicken with spicy curry sauce, rice (optional)"
     },
-    "allergens": null,
+    "allergens": [
+      "sesame"
+    ],
     "image": "img/carta/carta/cr129.webp",
     "sourcePage": 18,
     "price": 14.0,
@@ -2643,7 +2669,8 @@
     "sourcePage": 18,
     "price": 14.8,
     "buffetStars": 2,
-    "imageAspect": "381 / 248"
+    "imageAspect": "528 / 350",
+    "isNew": true
   },
   {
     "reference": "MR132",
@@ -2780,9 +2807,10 @@
     "image": "img/carta/carta/cr138.webp",
     "sourcePage": 19,
     "price": 14.0,
-    "imageAspect": "381 / 224",
+    "imageAspect": "1001 / 600",
     "allergenConflict": true,
-    "spicy": true
+    "spicy": true,
+    "isNew": true
   },
   {
     "reference": "CR139",
@@ -2802,8 +2830,9 @@
     "image": "img/carta/carta/cr139.webp",
     "sourcePage": 19,
     "price": 14.0,
-    "imageAspect": "381 / 224",
-    "allergenConflict": true
+    "imageAspect": "769 / 462",
+    "allergenConflict": true,
+    "isNew": true
   },
   {
     "reference": "MR116",
@@ -2825,12 +2854,13 @@
     "price": 8.0,
     "buffetStars": 1,
     "twoPersons": true,
-    "imageAspect": "381 / 224",
+    "imageAspect": "590 / 354",
     "allergenConflict": true,
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "isNew": true
   },
   {
     "reference": "SM91",

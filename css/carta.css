@@ -290,8 +290,8 @@ body:has(.audio-dock:not([hidden])){padding-bottom:110px}
 .dish-visual .dish-media{border-radius:16px 0 16px 0}
 
 /* Novedad como elemento independiente del recorte de la foto. */
-.dish-visual{position:relative;--new-badge-top:6px;--new-badge-left:-2px}
-.new-badge{position:absolute;top:var(--new-badge-top);left:var(--new-badge-left);width:33px;height:auto;z-index:1;pointer-events:none;object-fit:contain}
+.dish-visual{position:relative}
+.new-badge{position:absolute;top:10px;left:10px;width:55px;height:25px;z-index:1;pointer-events:none;object-fit:contain;object-position:left center}
 
 /* Esquina superior izquierda de la foto igual al marco de la tarjeta. */
 .dish-visual .dish-media{border-top-left-radius:var(--radius)}
@@ -458,3 +458,31 @@ body:has(.audio-dock:not([hidden])){padding-bottom:110px}
 .menu-mode-subtitle { font-size: .78em; font-weight: 400; text-transform: none; }
 html[lang="en"] .menu-mode-subtitle { display: none; }
 .menu-modes a:hover { text-decoration: underline; }
+
+.summary-actions .text-button {
+  min-height: 44px;
+  padding: 7px 16px;
+  border: 1px solid var(--red);
+  border-radius: 8px;
+  font-weight: 700;
+}
+.summary-actions .text-button:hover { background: var(--paper); }
+
+.lunch-availability {
+  margin: 0 0 4px;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.4;
+}
+.lunch-service-hours {
+  margin: 0 0 14px;
+  color: var(--red);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.dish-card[data-image-fit="original-zoom-out"] .dish-media { background: var(--card); }
+@media (min-width: 760px) {
+  .dish-card[data-image-align-desktop="right"] .dish-media img { padding-inline-start: 10%; }
+}

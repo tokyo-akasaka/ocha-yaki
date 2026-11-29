@@ -3,9 +3,13 @@
     "es": "De lunes a viernes, excepto festivos.",
     "en": "Monday to Friday, excluding public holidays."
   },
+  "serviceHours": {
+    "es": "Solo disponible en horario de comida.",
+    "en": "Available at lunchtime only."
+  },
   "choice": {
-    "es": "Elige 2 primeros y 1 segundo. Incluye 1 bebida y 1 helado o café.",
-    "en": "Choose 2 starters and 1 main. Includes 1 drink and 1 ice cream or coffee."
+    "es": "Elige 2 primeros y 1 segundo. Incluye 1 bebida y gyoza de manzana con helado o café.",
+    "en": "Choose 2 starters and 1 main. Includes 1 drink and apple gyoza with ice cream or coffee."
   },
   "prices": {
     "standard": 16.9,
@@ -35,6 +39,14 @@
         "en": "Sushi mains"
       },
       "icon": "sushi"
+    },
+    {
+      "id": "postres",
+      "name": {
+        "es": "Postre",
+        "en": "Dessert"
+      },
+      "icon": "dessert"
     }
   ],
   "dishes": [
@@ -101,7 +113,8 @@
       ],
       "image": "img/carta/lunch/e3.webp",
       "sourcePage": 2,
-      "imageAspect": "381 / 225"
+      "imageAspect": "1200 / 706",
+      "isNew": true
     },
     {
       "reference": "E4",
@@ -207,7 +220,8 @@
       "image": "img/carta/lunch/e9.webp",
       "sourcePage": 3,
       "twoPersons": true,
-      "imageAspect": "382 / 228"
+      "imageAspect": "1200 / 706",
+      "isNew": true
     },
     {
       "reference": "E10",
@@ -230,7 +244,8 @@
       "image": "img/carta/lunch/e10.webp",
       "sourcePage": 3,
       "twoPersons": true,
-      "imageAspect": "381 / 227"
+      "imageAspect": "1200 / 706",
+      "isNew": true
     },
     {
       "reference": "E11",
@@ -248,7 +263,8 @@
       ],
       "image": "img/carta/lunch/e11.webp",
       "sourcePage": 3,
-      "imageAspect": "380 / 224"
+      "imageAspect": "1200 / 800",
+      "isNew": true
     },
     {
       "reference": "ES12",
@@ -294,7 +310,9 @@
       ],
       "image": "img/carta/lunch/es13.webp",
       "sourcePage": 4,
-      "imageAspect": "381 / 227"
+      "imageAspect": "381 / 227",
+      "imageFit": "original-zoom-out",
+      "imageAlignDesktop": "right"
     },
     {
       "reference": "ES14",
@@ -336,8 +354,9 @@
       "image": "img/carta/lunch/es16.webp",
       "sourcePage": 4,
       "twoPersons": true,
-      "imageAspect": "381 / 224",
-      "allergenConflict": true
+      "imageAspect": "708 / 425",
+      "allergenConflict": true,
+      "isNew": true
     },
     {
       "reference": "ES17",
@@ -426,7 +445,8 @@
       "image": "img/carta/lunch/e21.webp",
       "sourcePage": 5,
       "twoPersons": true,
-      "imageAspect": "381 / 227"
+      "imageAspect": "1200 / 706",
+      "isNew": true
     },
     {
       "reference": "GY22",
@@ -874,6 +894,21 @@
       "image": "img/carta/lunch/cm175.webp",
       "sourcePage": 8,
       "imageAspect": "381 / 241"
+    },
+    {
+      "reference": "helado-con-gyoza",
+      "showReference": false,
+      "category": "postres",
+      "name": {
+        "es": "Gyoza de manzana con helado",
+        "en": "Apple gyoza with ice cream"
+      },
+      "description": {
+        "es": "Gyoza rellena de manzana, acompañada de helado.",
+        "en": "Apple-filled gyoza served with ice cream."
+      },
+      "allergens": null,
+      "image": "img/carta/lunch/gyoza-manzana.webp"
     }
   ]
 }

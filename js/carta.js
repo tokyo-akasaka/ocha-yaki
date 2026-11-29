@@ -2,8 +2,13 @@ import {sharedDishImages} from './dish-images.js';
 import {buildDishShareData,shareDish} from './share.js';
 import {createReader,describeDish} from './audio.js';
 import {translations,initialLanguage,applyLanguage,trackHeader} from './carta-idioma.js';
-const requestedMode=new URLSearchParams(location.search).get('mode');
-const mode=['buffet','carta','lunch'].includes(requestedMode)?requestedMode:'carta';
+const menuUrl=new URL(location.href);
+const requestedMode=menuUrl.searchParams.get('mode');
+const mode=['buffet','carta','lunch'].includes(requestedMode)?requestedMode:'buffet';
+if(requestedMode!==mode){
+ menuUrl.searchParams.set('mode',mode);
+ history.replaceState(history.state,'',menuUrl);
+}
 document.body.dataset.mode=mode;
 document.querySelector(`[data-menu-mode="${mode}"]`).setAttribute('aria-current','page');
 let language=initialLanguage(), data,activeCategory;
@@ -56,12 +61,16 @@ function renderSummary(){
  const summary=document.querySelector('#mode-summary');summary.replaceChildren();summary.hidden=!(mode==='buffet'||mode==='lunch');
  if(mode==='buffet'){summary.append(rateCards(),node('p','summary-copy',t().buffetShort));const detail=node('button','text-button',t().conditions);detail.type='button';detail.addEventListener('click',openConditions);const actions=node('div','summary-actions');actions.append(detail);summary.append(actions);}
  if(mode==='lunch'){
-  summary.append(node('p','eyebrow',data.lunch.availability[language]),node('p','lunch-choice',data.lunch.choice[language]));
+  summary.append(
+   node('p','lunch-availability',data.lunch.availability[language]),
+   node('p','lunch-service-hours',data.lunch.serviceHours[language]),
+   node('p','lunch-choice',data.lunch.choice[language])
+  );
   const group=node('div','rate-cards lunch-rates');for(const [key,label] of [['standard','lunchStandard'],['sushi','lunchSushi']]){const rate=node('div','rate-card');rate.append(node('strong','rate-price',money(data.lunch.prices[key])),node('span','',t()[label]));group.append(rate);}summary.append(group);
  }
 }
 function cardFor(dish,index){
- const card=node('article','dish-card');card.id=`dish-${dish.reference}`;card.dataset.category=dish.category;if(dish.imageFit)card.dataset.imageFit=dish.imageFit;card.setAttribute('aria-labelledby',`dish-title-${dish.reference}`);
+ const card=node('article','dish-card');card.id=`dish-${dish.reference}`;card.dataset.category=dish.category;if(dish.imageFit)card.dataset.imageFit=dish.imageFit;if(dish.imageAlignDesktop)card.dataset.imageAlignDesktop=dish.imageAlignDesktop;card.setAttribute('aria-labelledby',`dish-title-${dish.reference}`);
  if(dish.image){const media=node('div','dish-media'),image=node('img');if(dish.imageAspect)media.style.setProperty('--photo-aspect',dish.imageAspect);image.src=dish.image;if(dish.imagePosition)image.style.objectPosition=dish.imagePosition;if(dish.imageFilter)image.style.filter=dish.imageFilter;if(dish.imageZoom||dish.imageOffsetX||dish.imageOffsetY)image.style.transform=`translate(${dish.imageOffsetX||0}px, ${dish.imageOffsetY||0}px) scale(${dish.imageZoom||1})`;image.alt=dish.name[language];image.width=900;image.height=675;image.loading=index===0?'eager':'lazy';image.decoding='async';media.append(image);card.append(media);}
  const body=node('div','dish-body'),meta=node('div','dish-meta');if(dish.showReference!==false)meta.append(node('span','reference',`${t().reference} ${dish.reference}`));
  if(dish.portion?.[language])meta.append(node('span','portion',dish.portion[language]));
@@ -80,9 +89,8 @@ function cardFor(dish,index){
   else if(dish.allergens.length){allergies.setAttribute('aria-label',t().allergens);const list=node('ul','allergen-list');dish.allergens.forEach(id=>{
    const allergen=data.allergens[id],label=allergen[language],item=node('li');item.title=label;
    const icon=node('img');icon.src=allergen.icon;icon.alt='';icon.width=36;icon.height=36;
-   item.append(icon,node('span','allergen-name',label));list.append(item);
+   item.append(icon,node('span','sr-only',label));list.append(item);
   });allergies.append(list);}
-  if(dish.allergens?.length)allergies.append(node('p','allergen-pending',dish.allergenConflict?t().allergenConflict:t().allergenSource));
   if(!allergies.childNodes.length)allergies.append(node('p','allergen-none',t().noAllergens));
   body.append(allergies);
  }
@@ -115,7 +123,7 @@ function cardFor(dish,index){
  const media=card.querySelector('.dish-media');
  if(media){
   const visual=node('div','dish-visual');visual.append(media,tools);
-  if(dish.isNew){const badge=node('img','new-badge');badge.src='assets/brand/new.webp';badge.alt=t().newDish;badge.width=54;badge.height=36;visual.append(badge);}
+  if(dish.isNew){const badge=node('img','new-badge');badge.src='assets/brand/new.webp';badge.alt=t().newDish;badge.width=55;badge.height=25;visual.append(badge);}
   card.prepend(visual);
  }
  else{card.classList.add('text-only-card');body.prepend(tools);}
