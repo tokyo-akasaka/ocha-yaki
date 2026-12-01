@@ -22,9 +22,8 @@
 
 body {
   margin: 0;
-  height: 100vh;
-  height: 100dvh;
-  overflow: hidden;
+  min-height: 100vh;
+  min-height: 100svh;
   display: flex;
   flex-direction: column;
   background: var(--paper);
@@ -68,12 +67,11 @@ a { color: inherit; }
 }
 
 .home-main {
-  flex: 1 1 0;
+  flex: 1 0 auto;
   min-height: 0;
   width: min(460px, calc(100% - 32px));
   margin-inline: auto;
-  padding-block: 24px 14px;
-  overflow-y: auto;
+  padding-block: 24px max(14px, env(safe-area-inset-bottom, 0px));
   display: flex;
   flex-direction: column;
 }
@@ -172,9 +170,6 @@ a { color: inherit; }
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 5px;
-}
-@media (display-mode: standalone), (display-mode: fullscreen) {
-  .site-footer { padding-bottom: env(safe-area-inset-bottom, 0px); }
 }
 .footer-menu {
   width: 100%;

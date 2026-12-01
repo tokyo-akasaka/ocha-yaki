@@ -194,14 +194,14 @@
         "egg",
         "fish"
       ],
-      "image": "img/carta/lunch/e6.webp?v=2",
+      "image": "img/carta/lunch/e6.webp?v=3",
       "sourcePage": 2,
-      "imageAspect": "802 / 361",
+      "imageAspect": "802 / 451",
       "portion": {
         "es": "4 uds.",
         "en": "4 pcs."
       },
-      "imageFit": "reference-framing"
+      "imagePosition": "center 37%"
     },
     {
       "reference": "E7",

@@ -230,7 +230,7 @@ body:has(.audio-dock:not([hidden])){padding-bottom:110px}
 
 /* Barra de categorías móvil sin separación bajo la cabecera. */
 @media(max-width:599px){
- .category-rail{top:var(--header-height);max-height:calc(100dvh - var(--header-height));border-top-left-radius:0;border-top-right-radius:0}
+ .category-rail{top:var(--header-height);max-height:calc(100dvh - var(--header-height));max-height:calc(100svh - var(--header-height) - env(safe-area-inset-bottom, 0px));border-top-left-radius:0;border-top-right-radius:0}
 }
 
 @media(max-width:599px){

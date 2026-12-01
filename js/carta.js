@@ -186,6 +186,12 @@ function render(){
   const items=dishes.filter(d=>d.category===category.id);if(!items.length)return;
   for(const [parent,cls] of [[topNav,'category-link'],[rail,'rail-tab']]){
    const link=node('a',cls);link.href=`#group-${category.id}`;link.dataset.group=category.id;link.setAttribute('aria-label',category.name[language]);link.title=category.name[language];
+   link.addEventListener('click',event=>{
+    if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+    event.preventDefault();
+    if(location.hash!==link.hash)history.pushState(history.state,'',link.hash);
+    followAnchor('smooth');
+   });
    if(cls==='rail-tab'){const icon=node('img');icon.src=`assets/categories/${category.icon}.svg`;icon.alt='';icon.width=25;icon.height=25;link.append(icon,node('span','rail-label',category.name[language]));}else link.textContent=category.name[language];parent.append(link);
   }
   const section=node('section','food-group');section.id=`group-${category.id}`;section.dataset.group=category.id;section.setAttribute('aria-labelledby',`title-${category.id}`);
@@ -217,7 +223,12 @@ function followAnchor(behavior='instant'){
  let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}
  if(!id.startsWith('dish-')&&!id.startsWith('group-'))return;
  const target=document.getElementById(id);if(!target)return;
- target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':behavior,block:'start'});
+ const header=document.querySelector('.masthead');
+ const categories=document.querySelector('#categories');
+ const offset=header.offsetHeight+categories.offsetHeight+16;
+ const top=window.scrollY+target.getBoundingClientRect().top-offset;
+ // Desplaza solo la carta, incluso cuando vive dentro de otro documento.
+ window.scrollTo({top,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':behavior});
  if(id.startsWith('dish-')){
   document.querySelectorAll('.shared-dish').forEach(card=>card.classList.remove('shared-dish'));
   target.classList.add('shared-dish');clearTimeout(highlightTimer);highlightTimer=setTimeout(()=>target.classList.remove('shared-dish'),3500);
