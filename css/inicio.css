@@ -168,8 +168,10 @@ a { color: inherit; }
 
 .site-footer {
   flex: none;
+  margin-top: 14px;
   background: var(--card);
-  border-top: 1px solid var(--line);
+  border: 1px solid var(--line);
+  border-radius: 5px;
 }
 @media (display-mode: standalone), (display-mode: fullscreen) {
   .site-footer { padding-bottom: env(safe-area-inset-bottom, 0px); }

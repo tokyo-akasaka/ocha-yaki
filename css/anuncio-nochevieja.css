@@ -9,7 +9,7 @@ html.modal-open { overflow: hidden; }
   clip-path: inset(50%);
   white-space: nowrap;
 }
-.nye-promo{margin:auto;color-scheme:dark;width:min(550px,calc(100% - 24px));max-height:calc(100dvh - 24px);border:1px solid #bc8f43;border-radius:14px;padding:0;background:#160d07 url('../img/fondo-fiesta.webp') center/100% 100%;color:#fff8e8;box-shadow:0 16px 80px #000a;overflow:auto}
+.nye-promo{margin:12px auto auto;top:0;bottom:auto;color-scheme:dark;width:min(550px,calc(100% - 24px));max-height:calc(100dvh - 24px);border:1px solid #bc8f43;border-radius:14px;padding:0;background:#160d07 url('../img/fondo-fiesta.webp') center/100% 100%;color:#fff8e8;box-shadow:0 16px 80px #000a;overflow:auto}
 .nye-promo::backdrop{background:#000b;backdrop-filter:blur(4px)}
 .nye-close{position:absolute;right:10px;top:10px;display:grid;place-items:center;width:40px;height:40px;border:1px solid #e5bc7099;border-radius:50%;background:#180e08e6;color:#fff4dd;font-size:28px;line-height:1;cursor:pointer;z-index:2}
 .nye-close:hover{background:#5d4018}

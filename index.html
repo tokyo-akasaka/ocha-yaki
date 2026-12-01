@@ -18,9 +18,9 @@
     <meta property="og:image:alt" content="Carta digital de Ocha-Yaki en Alfafar, con su logo y una pieza de sushi sostenida con palillos." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="css/inicio.css" />
+    <link rel="stylesheet" href="css/inicio.css?v=2" />
     <link rel="stylesheet" href="css/instalaciones.css" />
-    <link rel="stylesheet" href="css/anuncio-nochevieja.css" />
+    <link rel="stylesheet" href="css/anuncio-nochevieja.css?v=2" />
     <script src="js/theme.js"></script>
     <script src="js/inicio.js" defer></script>
     <script src="js/banner-inicio.js?v=2" defer></script>
@@ -67,37 +67,36 @@
       <section class="home-gallery" aria-label="Fotos de Ocha-Yaki" data-en-label="Ocha-Yaki photos">
         <img class="home-gallery-image" src="img/instalaciones/P1016212.webp" alt="" decoding="async" />
       </section>
+      <footer class="site-footer">
+        <details class="footer-menu">
+          <summary>
+            <span class="sr-only" data-en="Explore me!">!EXPLÓRAME!</span>
+            <span class="footer-title" aria-hidden="true">
+              <span>!</span><span>E</span><span>X</span><span>P</span><span>L</span><span>Ó</span><span>R</span><span>A</span><span>M</span><span>E</span><span>!</span>
+            </span>
+            <svg class="footer-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 15 8-8 8 8"/></svg>
+          </summary>
+          <nav class="footer-links" aria-label="!EXPLÓRAME!" data-en-label="Explore me!">
+            <a href="menu.html?mode=buffet">
+              <svg aria-hidden="true"><use href="#icon-menu" /></svg>
+              <span data-en="Digital menu">Carta digital</span>
+            </a>
+            <button type="button" data-panel="instalaciones" aria-haspopup="dialog">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13m-10 0v-6h6v6M9 10h6"/></svg>
+              <span data-en="Our space">Instalaciones</span>
+            </button>
+            <button type="button" data-panel="dedicacion" aria-haspopup="dialog">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9a4.5 4.5 0 0 1 6.4 6.4L12 20Z"/></svg>
+              <span data-en="Our approach">Dedicación</span>
+            </button>
+            <button type="button" data-panel="localizacion" aria-haspopup="dialog">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span data-en="Location">Localización</span>
+            </button>
+          </nav>
+        </details>
+      </footer>
     </main>
-
-    <footer class="site-footer">
-      <details class="footer-menu">
-        <summary>
-          <span class="sr-only" data-en="Explore me!">!EXPLÓRAME!</span>
-          <span class="footer-title" aria-hidden="true">
-            <span>!</span><span>E</span><span>X</span><span>P</span><span>L</span><span>Ó</span><span>R</span><span>A</span><span>M</span><span>E</span><span>!</span>
-          </span>
-          <svg class="footer-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 15 8-8 8 8"/></svg>
-        </summary>
-        <nav class="footer-links" aria-label="!EXPLÓRAME!" data-en-label="Explore me!">
-          <a href="menu.html?mode=buffet">
-            <svg aria-hidden="true"><use href="#icon-menu" /></svg>
-            <span data-en="Digital menu">Carta digital</span>
-          </a>
-          <button type="button" data-panel="instalaciones" aria-haspopup="dialog">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13m-10 0v-6h6v6M9 10h6"/></svg>
-            <span data-en="Our space">Instalaciones</span>
-          </button>
-          <button type="button" data-panel="dedicacion" aria-haspopup="dialog">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 4.7 13a4.5 4.5 0 0 1 6.4-6.4l.9.9.9-.9a4.5 4.5 0 0 1 6.4 6.4L12 20Z"/></svg>
-            <span data-en="Our approach">Dedicación</span>
-          </button>
-          <button type="button" data-panel="localizacion" aria-haspopup="dialog">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
-            <span data-en="Location">Localización</span>
-          </button>
-        </nav>
-      </details>
-    </footer>
 
     <dialog class="space-dialog" id="instalaciones" aria-labelledby="instalaciones-title">
       <header class="space-header">
