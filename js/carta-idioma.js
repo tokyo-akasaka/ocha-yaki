@@ -1,5 +1,6 @@
 export const translations = {
   es: {
+    chooseFlavour: "Elige el sabor del mochi",
     modeCarta: "A LA CARTA",
     modeLunch: "Menú mediodía",
     allergenSource: "Iconos de la carta impresa. Si tienes una alergia o intolerancia, confirma el plato con el personal.",
@@ -79,6 +80,7 @@ export const translations = {
     backToDishes: "Volver a los platos",
   },
   en: {
+    chooseFlavour: "Choose your mochi flavour",
     modeCarta: "À la carte",
     modeLunch: "Lunch menu",
     allergenSource: "Symbols from the printed menu. If you have an allergy or intolerance, check the dish with staff.",

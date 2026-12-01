@@ -96,6 +96,14 @@
     "icon": "fish"
   },
   {
+    "id": "carpachos",
+    "name": {
+      "es": "Carpachos",
+      "en": "Carpaccios"
+    },
+    "icon": "fish"
+  },
+  {
     "id": "postres",
     "name": {
       "es": "Postres",

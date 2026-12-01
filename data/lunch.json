@@ -58,8 +58,8 @@
         "en": "Takoyaki"
       },
       "description": {
-        "es": "Fantásticas bolitas de pulpo y salsa takoyaki 2u",
-        "en": "Fantastic octopus balls takoyaki sauce 2 pcs."
+        "es": "Fantásticas bolitas de pulpo y salsa takoyaki.",
+        "en": "Fantastic octopus balls takoyaki sauce."
       },
       "allergens": [
         "gluten",
@@ -70,7 +70,11 @@
       ],
       "image": "img/carta/lunch/e1.webp",
       "sourcePage": 2,
-      "imageAspect": "382 / 227"
+      "imageAspect": "382 / 227",
+      "portion": {
+        "es": "2 uds.",
+        "en": "2 pcs."
+      }
     },
     {
       "reference": "E2",
@@ -80,8 +84,8 @@
         "en": "Sushi quingo"
       },
       "description": {
-        "es": "Bolas de arroz frito con queso 2 uds.",
-        "en": "Fried rice balls with cheese 2 pcs."
+        "es": "Bolas de arroz frito con queso.",
+        "en": "Fried rice balls with cheese."
       },
       "allergens": [
         "gluten",
@@ -92,7 +96,11 @@
       ],
       "image": "img/carta/lunch/e2.webp",
       "sourcePage": 2,
-      "imageAspect": "382 / 227"
+      "imageAspect": "580 / 580",
+      "portion": {
+        "es": "2 uds.",
+        "en": "2 pcs."
+      }
     },
     {
       "reference": "E3",
@@ -102,8 +110,8 @@
         "en": "Gyoza vegetal"
       },
       "description": {
-        "es": "Empanadillas japonesas rellenas de mix de verduras con mayonesa picante 4 uds.",
-        "en": "Japanese dumplings filled with mixed vegetables and spicy mayonnaise 4 pcs."
+        "es": "Empanadillas japonesas rellenas de mix de verduras con mayonesa picante.",
+        "en": "Japanese dumplings filled with mixed vegetables and spicy mayonnaise."
       },
       "allergens": [
         "mustard",
@@ -114,7 +122,11 @@
       "image": "img/carta/lunch/e3.webp",
       "sourcePage": 2,
       "imageAspect": "1200 / 706",
-      "isNew": true
+      "isNew": true,
+      "portion": {
+        "es": "4 uds.",
+        "en": "4 pcs."
+      }
     },
     {
       "reference": "E4",
@@ -124,8 +136,8 @@
         "en": "Chicken strips"
       },
       "description": {
-        "es": "Pollo con salsa chili 5 uds.",
-        "en": "Chicken with chili sauce 5 pcs."
+        "es": "Pollo con salsa chili.",
+        "en": "Chicken with chili sauce."
       },
       "allergens": [
         "gluten",
@@ -135,7 +147,11 @@
       ],
       "image": "img/carta/lunch/e4.webp",
       "sourcePage": 2,
-      "imageAspect": "385 / 227"
+      "imageAspect": "385 / 227",
+      "portion": {
+        "es": "4 uds.",
+        "en": "4 pcs."
+      }
     },
     {
       "reference": "E5",
@@ -145,8 +161,8 @@
         "en": "Harumaki"
       },
       "description": {
-        "es": "Rollitos con verdura 5 uds.",
-        "en": "Rolls with vegetables 5 pcs."
+        "es": "Rollitos con verdura.",
+        "en": "Rolls with vegetables."
       },
       "allergens": [
         "gluten",
@@ -155,7 +171,11 @@
       ],
       "image": "img/carta/lunch/e5.webp",
       "sourcePage": 2,
-      "imageAspect": "385 / 226"
+      "imageAspect": "385 / 226",
+      "portion": {
+        "es": "4 uds.",
+        "en": "4 pcs."
+      }
     },
     {
       "reference": "E6",
@@ -165,8 +185,8 @@
         "en": "Cha giò hai san"
       },
       "description": {
-        "es": "Rollitos de marisco 4 uds. por 2 personas",
-        "en": "Seafood rolls 4 pcs. serves 2 people"
+        "es": "Rollitos de marisco.",
+        "en": "Seafood rolls."
       },
       "allergens": [
         "gluten",
@@ -174,10 +194,14 @@
         "egg",
         "fish"
       ],
-      "image": "img/carta/lunch/e6.webp",
+      "image": "img/carta/lunch/e6.webp?v=2",
       "sourcePage": 2,
-      "twoPersons": true,
-      "imageAspect": "382 / 227"
+      "imageAspect": "802 / 361",
+      "portion": {
+        "es": "4 uds.",
+        "en": "4 pcs."
+      },
+      "imageFit": "reference-framing"
     },
     {
       "reference": "E7",
@@ -187,8 +211,8 @@
         "en": "Ebi kimono"
       },
       "description": {
-        "es": "Gambas en kimono 6 uds.",
-        "en": "Prawns in kimono 6 pcs."
+        "es": "Gambas en kimono.",
+        "en": "Prawns in kimono."
       },
       "allergens": [
         "gluten",
@@ -198,54 +222,63 @@
       ],
       "image": "img/carta/lunch/e7.webp",
       "sourcePage": 3,
-      "imageAspect": "386 / 227"
+      "imageAspect": "386 / 227",
+      "portion": {
+        "es": "4 uds.",
+        "en": "4 pcs."
+      }
     },
     {
       "reference": "E9",
       "category": "primeros",
       "name": {
-        "es": "Carpacho de salmón",
-        "en": "Salmon carpaccio"
+        "es": "Brochetas de okonomiyaki",
+        "en": "Okonomiyaki skewers"
       },
       "description": {
-        "es": "Salmón, mango y salsa ponzu. 4 unidades para 2 personas.",
-        "en": "Salmon, mango and ponzu sauce. 4 pieces for 2 people."
+        "es": "Pulpo, col japonesa, huevo, cebolleta, salsa okonomiyaki, mayonesa japonesa, katsuobushi y aonori.",
+        "en": "Octopus, Japanese cabbage, egg, spring onion, okonomiyaki sauce, Japanese mayonnaise, katsuobushi and aonori."
       },
       "allergens": [
-        "mustard",
         "gluten",
-        "fish",
-        "soy"
+        "egg",
+        "sulphites",
+        "soy",
+        "molluscs"
       ],
       "image": "img/carta/lunch/e9.webp",
       "sourcePage": 3,
-      "twoPersons": true,
-      "imageAspect": "1200 / 706",
-      "isNew": true
+      "imageAspect": "382 / 228",
+      "portion": {
+        "es": "2 uds.",
+        "en": "2 pcs."
+      }
     },
     {
       "reference": "E10",
       "category": "primeros",
       "name": {
-        "es": "Carpacho de pez mantequilla",
-        "en": "Butterfish carpaccio"
+        "es": "Imo mochi",
+        "en": "Imo mochi"
       },
       "description": {
-        "es": "Con salsa ponzu y tobiko 4 uds. por 2 personas",
-        "en": "With ponzu sauce and tobiko 4 pcs. serves 2 people"
+        "es": "Bolas de patata al estilo japonés rellenas de queso.",
+        "en": "Japanese-style potato balls filled with cheese."
       },
       "allergens": [
-        "gluten",
-        "fish",
-        "egg",
         "soy",
-        "sulphites"
+        "fish",
+        "sesame",
+        "gluten",
+        "egg"
       ],
       "image": "img/carta/lunch/e10.webp",
       "sourcePage": 3,
-      "twoPersons": true,
-      "imageAspect": "1200 / 706",
-      "isNew": true
+      "imageAspect": "447 / 447",
+      "portion": {
+        "es": "4 uds.",
+        "en": "4 pcs."
+      }
     },
     {
       "reference": "E11",
@@ -263,7 +296,7 @@
       ],
       "image": "img/carta/lunch/e11.webp",
       "sourcePage": 3,
-      "imageAspect": "1200 / 800",
+      "imageAspect": "384 / 226",
       "isNew": true
     },
     {
@@ -310,9 +343,8 @@
       ],
       "image": "img/carta/lunch/es13.webp",
       "sourcePage": 4,
-      "imageAspect": "381 / 227",
-      "imageFit": "original-zoom-out",
-      "imageAlignDesktop": "right"
+      "imageAspect": "365 / 227",
+      "imageFit": "reference-framing"
     },
     {
       "reference": "ES14",
@@ -341,8 +373,8 @@
         "en": "Mini salmon tartare"
       },
       "description": {
-        "es": "Salmón picado con salsa de trufa, sésamo. Acompañado pan de gamba indonesia. por 2 personas",
-        "en": "Chopped salmon with truffle and sesame sauce. Served with Indonesian prawn crackers. serves 2 people"
+        "es": "Salmón picado con salsa de trufa, sésamo. Acompañado pan de gamba indonesia.",
+        "en": "Chopped salmon with truffle and sesame sauce. Served with Indonesian prawn crackers."
       },
       "allergens": [
         "soy",
@@ -401,7 +433,8 @@
       ],
       "image": "img/carta/lunch/es18.webp",
       "sourcePage": 4,
-      "imageAspect": "382 / 227"
+      "imageAspect": "375 / 227",
+      "imageFit": "reference-framing"
     },
     {
       "reference": "ES20",
@@ -411,8 +444,8 @@
         "en": "Gyoza tori"
       },
       "description": {
-        "es": "Ravioli con pollo y verduras 6 uds.",
-        "en": "Ravioli with chicken and vegetables 6 pcs."
+        "es": "Ravioli con pollo y verduras.",
+        "en": "Ravioli with chicken and vegetables."
       },
       "allergens": [
         "soy",
@@ -423,7 +456,11 @@
       ],
       "image": "img/carta/lunch/es20.webp",
       "sourcePage": 5,
-      "imageAspect": "384 / 226"
+      "imageAspect": "380 / 227",
+      "portion": {
+        "es": "4 uds.",
+        "en": "4 pcs."
+      }
     },
     {
       "reference": "E21",
@@ -433,8 +470,8 @@
         "en": "House gyoza"
       },
       "description": {
-        "es": "Empanadilla con carne picada y verdura, hecho a mano 4 uds. por 2 personas",
-        "en": "Dumplings with minced meat and vegetables, handmade 4 pcs. serves 2 people"
+        "es": "Empanadilla con carne picada y verdura, hecho a mano.",
+        "en": "Dumplings with minced meat and vegetables, handmade."
       },
       "allergens": [
         "soy",
@@ -444,9 +481,12 @@
       ],
       "image": "img/carta/lunch/e21.webp",
       "sourcePage": 5,
-      "twoPersons": true,
       "imageAspect": "1200 / 706",
-      "isNew": true
+      "isNew": true,
+      "portion": {
+        "es": "4 uds.",
+        "en": "4 pcs."
+      }
     },
     {
       "reference": "GY22",
@@ -456,8 +496,8 @@
         "en": "Butaman"
       },
       "description": {
-        "es": "Ravioli con carne 4 uds.",
-        "en": "Ravioli with meat 4 pcs."
+        "es": "Ravioli con carne.",
+        "en": "Ravioli with meat."
       },
       "allergens": [
         "soy",
@@ -467,7 +507,11 @@
       ],
       "image": "img/carta/lunch/gy22.webp",
       "sourcePage": 5,
-      "imageAspect": "384 / 226"
+      "imageAspect": "384 / 226",
+      "portion": {
+        "es": "2 uds.",
+        "en": "2 pcs."
+      }
     },
     {
       "reference": "GY23",
@@ -571,7 +615,7 @@
       ],
       "image": "img/carta/lunch/dr102.webp",
       "sourcePage": 6,
-      "imageAspect": "382 / 226"
+      "imageAspect": "385 / 227"
     },
     {
       "reference": "CR114",
@@ -631,7 +675,7 @@
       ],
       "image": "img/carta/lunch/cr129.webp",
       "sourcePage": 6,
-      "imageAspect": "371 / 226"
+      "imageAspect": "385 / 226"
     },
     {
       "reference": "CR139",
@@ -670,7 +714,7 @@
       ],
       "image": "img/carta/lunch/ud163.webp",
       "sourcePage": 7,
-      "imageAspect": "384 / 226"
+      "imageAspect": "385 / 226"
     },
     {
       "reference": "DR106",
@@ -780,8 +824,8 @@
       "reference": "CM170",
       "category": "sushi",
       "name": {
-        "es": "Mix sushi hoso 12u.",
-        "en": "Mix sushi hoso 12u."
+        "es": "Mix sushi hoso",
+        "en": "Mix sushi hoso"
       },
       "description": {
         "es": "2x sushi salmón, 2x sushi atún, 2x sushi gambas, 6 x hosomaki de salmón",
@@ -793,14 +837,18 @@
       ],
       "image": "img/carta/lunch/cm170.webp",
       "sourcePage": 8,
-      "imageAspect": "384 / 227"
+      "imageAspect": "384 / 227",
+      "portion": {
+        "es": "12 uds.",
+        "en": "12 pcs."
+      }
     },
     {
       "reference": "CM171",
       "category": "sushi",
       "name": {
-        "es": "Mix samo ebi 12u.",
-        "en": "Mix samo ebi 12u."
+        "es": "Mix samo ebi",
+        "en": "Mix samo ebi"
       },
       "description": {
         "es": "4x sushi salmón, 4x sushi gambas, 4x california",
@@ -814,14 +862,18 @@
       ],
       "image": "img/carta/lunch/cm171.webp",
       "sourcePage": 8,
-      "imageAspect": "385 / 226"
+      "imageAspect": "385 / 226",
+      "portion": {
+        "es": "12 uds.",
+        "en": "12 pcs."
+      }
     },
     {
       "reference": "CM172",
       "category": "sushi",
       "name": {
-        "es": "Mix samo hoso 14u.",
-        "en": "Mix samo hoso 14u."
+        "es": "Mix samo hoso",
+        "en": "Mix samo hoso"
       },
       "description": {
         "es": "2x sushi salmón, 2x sushi gambas, 4x california, 6x kapa maki",
@@ -835,14 +887,18 @@
       ],
       "image": "img/carta/lunch/cm172.webp",
       "sourcePage": 8,
-      "imageAspect": "381 / 224"
+      "imageAspect": "381 / 224",
+      "portion": {
+        "es": "14 uds.",
+        "en": "14 pcs."
+      }
     },
     {
       "reference": "CM173",
       "category": "sushi",
       "name": {
-        "es": "Mix hosomaki 18u.",
-        "en": "Mix hosomaki 18u."
+        "es": "Mix hosomaki",
+        "en": "Mix hosomaki"
       },
       "description": {
         "es": "6x atún maki, 6x aguacate maki, 6x salmón maki",
@@ -853,14 +909,18 @@
       ],
       "image": "img/carta/lunch/cm173.webp",
       "sourcePage": 8,
-      "imageAspect": "380 / 224"
+      "imageAspect": "380 / 224",
+      "portion": {
+        "es": "18 uds.",
+        "en": "18 pcs."
+      }
     },
     {
       "reference": "CM174",
       "category": "sushi",
       "name": {
-        "es": "Mix max 14 u.",
-        "en": "Mix max 14 u."
+        "es": "Mix max",
+        "en": "Mix max"
       },
       "description": {
         "es": "2x ebi, 2x saba, 2x shakeburi, 4x shake , 2x manteguia, 2x maguro",
@@ -874,14 +934,18 @@
       ],
       "image": "img/carta/lunch/cm174.webp",
       "sourcePage": 8,
-      "imageAspect": "382 / 227"
+      "imageAspect": "382 / 227",
+      "portion": {
+        "es": "14 uds.",
+        "en": "14 pcs."
+      }
     },
     {
       "reference": "CM175",
       "category": "sushi",
       "name": {
-        "es": "Mix sashimi 18u.",
-        "en": "Mix sashimi 18u."
+        "es": "Mix sashimi",
+        "en": "Mix sashimi"
       },
       "description": {
         "es": "2x sushi salmón, 2 atún sushi, 2x sushi gambas, 6x salmón maki, 3x atún sashimi, 3x salmón sashim",
@@ -893,7 +957,11 @@
       ],
       "image": "img/carta/lunch/cm175.webp",
       "sourcePage": 8,
-      "imageAspect": "381 / 241"
+      "imageAspect": "381 / 241",
+      "portion": {
+        "es": "18 uds.",
+        "en": "18 pcs."
+      }
     },
     {
       "reference": "helado-con-gyoza",
@@ -908,7 +976,8 @@
         "en": "Apple-filled gyoza served with ice cream."
       },
       "allergens": null,
-      "image": "img/carta/lunch/gyoza-manzana.webp"
+      "image": "img/carta/lunch/gyoza-manzana.webp",
+      "imageAspect": "348 / 225"
     }
   ]
 }

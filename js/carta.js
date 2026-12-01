@@ -1,7 +1,7 @@
 import {sharedDishImages} from './dish-images.js';
 import {buildDishShareData,shareDish} from './share.js';
-import {createReader,describeDish} from './audio.js?v=2';
-import {translations,initialLanguage,applyLanguage,trackHeader} from './carta-idioma.js?v=2';
+import {createReader,describeDish} from './audio.js?v=4';
+import {translations,initialLanguage,applyLanguage,trackHeader} from './carta-idioma.js?v=3';
 const menuUrl=new URL(location.href);
 const requestedMode=menuUrl.searchParams.get('mode');
 const mode=['buffet','carta','lunch','drinks'].includes(requestedMode)?requestedMode:'buffet';
@@ -78,8 +78,8 @@ function cardFor(dish,index){
  if(dish.portion?.[language])meta.append(node('span','portion',dish.portion[language]));
  if(mode==='buffet'){
   if(dish.buffetStars){const stars=node('button','buffet-stars',dish.buffetStars===1?'✱':'✱✱');stars.type='button';stars.setAttribute('aria-label',`${dish.buffetStars===1?t().starOne:t().starTwo} ${t().notIncluded}`);stars.title=stars.getAttribute('aria-label');stars.addEventListener('click',openConditions);meta.append(stars);}
-  if(dish.twoPersons){const badge=node('span','two-person-badge');badge.title=t().two;const image=node('img');image.src='assets/categories/people.svg';image.alt=t().two;image.width=26;image.height=26;badge.append(image);meta.append(badge);}
  }
+ if(mode==='buffet'&&dish.twoPersons){const badge=node('span','two-person-badge');badge.title=t().two;const image=node('img');image.src='assets/categories/people.svg';image.alt=t().two;image.width=26;image.height=26;badge.append(image);meta.append(badge);}
  const heading=node('div','dish-heading'),name=node('h3','',dish.name[language]);name.id=`dish-title-${dish.reference}`;heading.append(name);
  const hasServingPrices=isDrinks&&(dish.glassPrice!==undefined||dish.shotPrice!==undefined);
  if(mode==='carta'||(isDrinks&&!hasServingPrices)){
@@ -87,6 +87,28 @@ function cardFor(dish,index){
  }
  body.append(meta,heading);
  if(dish.description?.[language])body.append(node('p','description',dish.description[language]));
+ if(dish.flavours?.length){
+  const image=card.querySelector('.dish-media > img');
+  const selector=node('fieldset','flavour-selector');
+  selector.append(node('legend','',t().chooseFlavour));
+  const choices=node('div','flavour-options');
+  const select=flavour=>{
+   image.src=flavour.image;
+   image.alt=`${dish.name[language]} · ${flavour.name[language]}`;
+   [...choices.children].forEach((button,index)=>{
+    button.setAttribute('aria-pressed',String(dish.flavours[index]===flavour));
+   });
+  };
+  for(const flavour of dish.flavours){
+   const button=node('button','flavour-option',flavour.name[language]);
+   button.type='button';
+   button.addEventListener('click',()=>select(flavour));
+   choices.append(button);
+  }
+  select(dish.flavours[0]);
+  selector.append(choices);
+  body.append(selector);
+ }
  if(hasServingPrices){
   const prices=dish.glassPrice!==undefined
    ? [[t().glass,dish.glassPrice],[t().bottle,dish.price]]

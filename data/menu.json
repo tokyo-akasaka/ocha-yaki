@@ -1,30 +1,32 @@
 [
   {
-    "reference": "E1",
+    "reference": "E6",
     "category": "entrantes",
     "name": {
-      "es": "Takoyaki",
-      "en": "Takoyaki"
+      "es": "Cha giò hai san",
+      "en": "Cha giò hai san"
     },
     "description": {
-      "es": "Fantásticas bolitas de pulpo y salsa takoyaki.",
-      "en": "Fantastic octopus balls takoyaki sauce."
+      "es": "Rollitos de marisco.",
+      "en": "Seafood rolls."
     },
     "allergens": [
       "gluten",
-      "sesame",
+      "sulphites",
       "egg",
-      "molluscs",
-      "soy"
+      "fish"
     ],
-    "image": "img/carta/carta/e1.webp",
+    "image": "img/carta/carta/e6.webp?v=2",
     "sourcePage": 2,
-    "price": 5.0,
-    "imageAspect": "382 / 227",
+    "price": 5.8,
+    "buffetStars": 2,
+    "twoPersons": true,
+    "imageAspect": "802 / 361",
     "portion": {
-      "es": "2 uds.",
-      "en": "2 pcs."
-    }
+      "es": "4 uds.",
+      "en": "4 pcs."
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "E2",
@@ -47,7 +49,7 @@
     "image": "img/carta/carta/e2.webp",
     "sourcePage": 2,
     "price": 4.8,
-    "imageAspect": "382 / 227",
+    "imageAspect": "580 / 580",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
@@ -132,31 +134,30 @@
     }
   },
   {
-    "reference": "E6",
+    "reference": "E1",
     "category": "entrantes",
     "name": {
-      "es": "Cha giò hai san",
-      "en": "Cha giò hai san"
+      "es": "Takoyaki",
+      "en": "Takoyaki"
     },
     "description": {
-      "es": "Rollitos de marisco.",
-      "en": "Seafood rolls."
+      "es": "Fantásticas bolitas de pulpo y salsa takoyaki.",
+      "en": "Fantastic octopus balls takoyaki sauce."
     },
     "allergens": [
       "gluten",
-      "sulphites",
+      "sesame",
       "egg",
-      "fish"
+      "molluscs",
+      "soy"
     ],
-    "image": "img/carta/carta/e6.webp",
+    "image": "img/carta/carta/e1.webp",
     "sourcePage": 2,
-    "price": 5.8,
-    "buffetStars": 2,
-    "twoPersons": true,
+    "price": 5.0,
     "imageAspect": "382 / 227",
     "portion": {
-      "es": "4 uds.",
-      "en": "4 pcs."
+      "es": "2 uds.",
+      "en": "2 pcs."
     }
   },
   {
@@ -189,88 +190,61 @@
     "reference": "E8",
     "category": "entrantes",
     "name": {
-      "es": "Tataki de wagyu",
-      "en": "Wagyu tataki"
+      "es": "Brochetas de okonomiyaki",
+      "en": "Okonomiyaki skewers"
     },
     "description": {
-      "es": "Wagyu nacional flameado con salsa ponzu.",
-      "en": "Flambéed wagyu national steaks with ponzu sauce."
+      "es": "Pulpo, col japonesa, huevo, cebolleta, salsa okonomiyaki, mayonesa japonesa, katsuobushi y aonori.",
+      "en": "Octopus, Japanese cabbage, egg, spring onion, okonomiyaki sauce, Japanese mayonnaise, katsuobushi and aonori."
     },
     "allergens": [
       "gluten",
+      "egg",
+      "sulphites",
       "soy",
-      "sulphites"
+      "molluscs"
     ],
     "image": "img/carta/carta/e8.webp",
     "sourcePage": 3,
-    "price": 10.8,
+    "price": 8.0,
     "buffetStars": 1,
     "twoPersons": true,
-    "imageAspect": "1200 / 706",
+    "imageAspect": "382 / 228",
     "portion": {
-      "es": "4 uds.",
-      "en": "4 pcs."
+      "es": "2 uds.",
+      "en": "2 pcs."
     },
     "isNew": true
   },
   {
-    "reference": "E9",
+    "reference": "ES10",
     "category": "entrantes",
     "name": {
-      "es": "Carpacho de salmón",
-      "en": "Salmon carpaccio"
+      "es": "Imo mochi",
+      "en": "Imo mochi"
     },
     "description": {
-      "es": "Salmón, mango y salsa ponzu.",
-      "en": "Salmon, mango and ponzu sauce."
+      "es": "Bolas de patata al estilo japonés rellenas de queso.",
+      "en": "Japanese-style potato balls filled with cheese."
     },
     "allergens": [
-      "mustard",
-      "gluten",
-      "fish",
-      "soy"
-    ],
-    "image": "img/carta/carta/e9.webp",
-    "sourcePage": 3,
-    "price": 9.0,
-    "buffetStars": 2,
-    "twoPersons": true,
-    "imageAspect": "1200 / 706",
-    "portion": {
-      "es": "4 uds.",
-      "en": "4 pcs."
-    },
-    "isNew": true
-  },
-  {
-    "reference": "E10",
-    "category": "entrantes",
-    "name": {
-      "es": "Carpacho de pez mantequilla",
-      "en": "Butterfish carpaccio"
-    },
-    "description": {
-      "es": "Con salsa ponzu y tobiko.",
-      "en": "With ponzu sauce and tobiko."
-    },
-    "allergens": [
-      "gluten",
-      "fish",
-      "egg",
       "soy",
-      "sulphites"
+      "fish",
+      "sesame",
+      "gluten",
+      "egg"
     ],
-    "image": "img/carta/carta/e10.webp",
+    "image": "img/carta/carta/es10.webp",
     "sourcePage": 3,
-    "price": 9.0,
+    "price": 8.0,
     "buffetStars": 2,
     "twoPersons": true,
-    "imageAspect": "1200 / 706",
     "portion": {
       "es": "4 uds.",
       "en": "4 pcs."
     },
-    "isNew": true
+    "isNew": true,
+    "imageAspect": "447 / 447"
   },
   {
     "reference": "E11",
@@ -337,9 +311,8 @@
     "image": "img/carta/carta/es13.webp",
     "sourcePage": 4,
     "price": 11.8,
-    "imageAspect": "382 / 227",
-    "imageFit": "original-zoom-out",
-    "imageAlignDesktop": "right"
+    "imageAspect": "366 / 227",
+    "imageFit": "reference-framing"
   },
   {
     "reference": "ES14",
@@ -433,7 +406,8 @@
     "image": "img/carta/carta/es18.webp",
     "sourcePage": 4,
     "price": 10.8,
-    "imageAspect": "382 / 227"
+    "imageAspect": "375 / 227",
+    "imageFit": "reference-framing"
   },
   {
     "reference": "ES19",
@@ -454,7 +428,7 @@
     ],
     "image": "img/carta/carta/es19.webp",
     "sourcePage": 4,
-    "price": 15.8,
+    "price": 18.8,
     "buffetExtra": true,
     "imageAspect": "384 / 243"
   },
@@ -479,10 +453,10 @@
     "image": "img/carta/carta/es20.webp",
     "sourcePage": 5,
     "price": 6.5,
-    "imageAspect": "385 / 226",
+    "imageAspect": "580 / 580",
     "portion": {
-      "es": "6 uds.",
-      "en": "6 pcs."
+      "es": "5 uds.",
+      "en": "5 pcs."
     }
   },
   {
@@ -629,14 +603,13 @@
     "image": "img/carta/carta/e27.webp",
     "sourcePage": 6,
     "price": 5.0,
-    "imageAspect": "1000 / 1000",
+    "imageAspect": "1200 / 720",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
     },
     "isNew": true,
-    "imageFit": "original-zoom-out",
-    "imageAlignDesktop": "right"
+    "imageFit": "reference-framing"
   },
   {
     "reference": "E28",
@@ -658,15 +631,14 @@
     "image": "img/carta/carta/e28.webp",
     "sourcePage": 6,
     "price": 6.5,
-    "imageAspect": "1000 / 1000",
+    "imageAspect": "1200 / 720",
     "allergenConflict": true,
     "portion": {
       "es": "4 uds.",
       "en": "4 pcs."
     },
     "isNew": true,
-    "imageFit": "original-zoom-out",
-    "imageAlignDesktop": "right"
+    "imageFit": "reference-framing"
   },
   {
     "reference": "S112",
@@ -769,7 +741,7 @@
     "image": "img/carta/carta/sm108.webp",
     "sourcePage": 7,
     "price": 14.8,
-    "imageAspect": "385 / 227",
+    "imageAspect": "380 / 227",
     "allergenConflict": true
   },
   {
@@ -833,7 +805,7 @@
     "image": "img/carta/carta/ud147.webp",
     "sourcePage": 7,
     "price": 10.8,
-    "imageAspect": "356 / 226"
+    "imageAspect": "385 / 226"
   },
   {
     "reference": "UD143",
@@ -855,7 +827,7 @@
     "image": "img/carta/carta/ud143.webp",
     "sourcePage": 8,
     "price": 10.9,
-    "imageAspect": "385 / 227"
+    "imageAspect": "385 / 226"
   },
   {
     "reference": "UD144",
@@ -876,7 +848,7 @@
     "image": "img/carta/carta/ud144.webp",
     "sourcePage": 8,
     "price": 15.2,
-    "imageAspect": "385 / 226"
+    "imageAspect": "385 / 227"
   },
   {
     "reference": "UD142",
@@ -919,7 +891,7 @@
     "image": "img/carta/carta/ud146.webp",
     "sourcePage": 8,
     "price": 10.0,
-    "imageAspect": "385 / 226",
+    "imageAspect": "385 / 227",
     "allergenConflict": true
   },
   {
@@ -941,7 +913,7 @@
     "image": "img/carta/carta/ud145.webp",
     "sourcePage": 8,
     "price": 10.8,
-    "imageAspect": "384 / 226"
+    "imageAspect": "385 / 226"
   },
   {
     "reference": "UD148",
@@ -962,7 +934,7 @@
     "image": "img/carta/carta/ud148.webp",
     "sourcePage": 8,
     "price": 14.8,
-    "imageAspect": "317 / 166"
+    "imageAspect": "382 / 227"
   },
   {
     "reference": "SH30",
@@ -978,14 +950,15 @@
     "allergens": [
       "fish"
     ],
-    "image": "img/carta/carta/sh30.webp",
+    "image": "img/carta/carta/sh30.webp?v=original",
     "sourcePage": 9,
     "price": 6.0,
-    "imageAspect": "218 / 214",
+    "imageAspect": "806 / 465",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH31",
@@ -1001,14 +974,15 @@
     "allergens": [
       "fish"
     ],
-    "image": "img/carta/carta/sh31.webp",
+    "image": "img/carta/carta/sh31.webp?v=original",
     "sourcePage": 9,
     "price": 5.0,
-    "imageAspect": "218 / 214",
+    "imageAspect": "806 / 465",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH32",
@@ -1024,14 +998,15 @@
     "allergens": [
       "crustaceans"
     ],
-    "image": "img/carta/carta/sh32.webp",
+    "image": "img/carta/carta/sh32.webp?v=original",
     "sourcePage": 9,
     "price": 5.0,
-    "imageAspect": "218 / 214",
+    "imageAspect": "806 / 465",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH33",
@@ -1047,14 +1022,15 @@
     "allergens": [
       "fish"
     ],
-    "image": "img/carta/carta/sh33.webp",
+    "image": "img/carta/carta/sh33.webp?v=original",
     "sourcePage": 9,
     "price": 5.0,
-    "imageAspect": "218 / 214",
+    "imageAspect": "806 / 465",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH35",
@@ -1071,14 +1047,15 @@
       "fish",
       "sulphites"
     ],
-    "image": "img/carta/carta/sh35.webp",
+    "image": "img/carta/carta/sh35.webp?v=original",
     "sourcePage": 9,
     "price": 5.0,
-    "imageAspect": "214 / 212",
+    "imageAspect": "867 / 499",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH34",
@@ -1094,15 +1071,16 @@
     "allergens": [
       "molluscs"
     ],
-    "image": "img/carta/carta/sh34.webp",
+    "image": "img/carta/carta/sh34.webp?v=original",
     "sourcePage": 9,
     "price": 4.8,
     "buffetStars": 1,
-    "imageAspect": "218 / 214",
+    "imageAspect": "867 / 499",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH37",
@@ -1122,12 +1100,12 @@
     "image": "img/carta/carta/sh37.webp",
     "sourcePage": 9,
     "price": 5.0,
-    "imageAspect": "656 / 421",
+    "imageAspect": "446 / 333",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
     },
-    "imageFit": "original-zoom-out"
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH36",
@@ -1148,13 +1126,13 @@
     "price": 8.0,
     "buffetStars": 1,
     "twoPersons": true,
-    "imageAspect": "316 / 250",
+    "imageAspect": "243 / 160",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
     },
     "isNew": true,
-    "imageFit": "original-zoom-out"
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH38",
@@ -1195,17 +1173,18 @@
     "allergens": [
       "fish"
     ],
-    "image": "img/carta/carta/sh39.webp",
+    "image": "img/carta/carta/sh39-plato.webp?v=2",
+    "imageZoom": 1.25,
     "sourcePage": 9,
     "price": 8.0,
     "buffetStars": 1,
     "twoPersons": true,
-    "imageAspect": "560 / 473",
+    "imageAspect": "1200 / 800",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
     },
-    "imageFit": "whole-on-white"
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH40",
@@ -1222,14 +1201,15 @@
       "egg",
       "sulphites"
     ],
-    "image": "img/carta/carta/sh40.webp",
+    "image": "img/carta/carta/sh40.webp?v=original",
     "sourcePage": 9,
     "price": 5.0,
-    "imageAspect": "218 / 218",
+    "imageAspect": "806 / 465",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH41",
@@ -1245,14 +1225,15 @@
     "allergens": [
       "molluscs"
     ],
-    "image": "img/carta/carta/sh41.webp",
+    "image": "img/carta/carta/sh41.webp?v=original",
     "sourcePage": 9,
     "price": 5.0,
-    "imageAspect": "218 / 237",
+    "imageAspect": "867 / 499",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH42",
@@ -1270,14 +1251,15 @@
       "sulphites",
       "gluten"
     ],
-    "image": "img/carta/carta/sh42.webp",
+    "image": "img/carta/carta/sh42.webp?v=original",
     "sourcePage": 10,
     "price": 6.0,
-    "imageAspect": "218 / 214",
+    "imageAspect": "867 / 499",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH43",
@@ -1296,15 +1278,16 @@
       "gluten",
       "soy"
     ],
-    "image": "img/carta/carta/sh43.webp",
+    "image": "img/carta/carta/sh43.webp?v=original",
     "sourcePage": 10,
     "price": 6.0,
     "buffetStars": 1,
-    "imageAspect": "218 / 214",
+    "imageAspect": "867 / 499",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH45",
@@ -1321,14 +1304,15 @@
       "fish",
       "sulphites"
     ],
-    "image": "img/carta/carta/sh45.webp",
+    "image": "img/carta/carta/sh45.webp?v=original",
     "sourcePage": 10,
     "price": 5.0,
-    "imageAspect": "218 / 214",
+    "imageAspect": "640 / 360",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH044",
@@ -1345,14 +1329,15 @@
       "fish",
       "sulphites"
     ],
-    "image": "img/carta/carta/sh044.webp",
+    "image": "img/carta/carta/sh044.webp?v=original",
     "sourcePage": 10,
     "price": 5.5,
-    "imageAspect": "218 / 214",
+    "imageAspect": "867 / 499",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH46",
@@ -1368,14 +1353,15 @@
     "allergens": [
       "molluscs"
     ],
-    "image": "img/carta/carta/sh46.webp",
+    "image": "img/carta/carta/sh46.webp?v=original",
     "sourcePage": 10,
     "price": 6.0,
-    "imageAspect": "218 / 214",
+    "imageAspect": "640 / 360",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH47",
@@ -1392,15 +1378,16 @@
       "fish",
       "sulphites"
     ],
-    "image": "img/carta/carta/sh47.webp",
+    "image": "img/carta/carta/sh47.webp?v=original",
     "sourcePage": 10,
     "price": 8.0,
     "buffetExtra": true,
-    "imageAspect": "218 / 214",
+    "imageAspect": "806 / 465",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH49",
@@ -1417,15 +1404,16 @@
       "fish",
       "gluten"
     ],
-    "image": "img/carta/carta/sh49.webp",
+    "image": "img/carta/carta/sh49.webp?v=original",
     "sourcePage": 10,
     "price": 6.0,
-    "imageAspect": "439 / 500",
+    "imageAspect": "1200 / 706",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
     },
-    "isNew": true
+    "isNew": true,
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH48",
@@ -1442,15 +1430,16 @@
       "crustaceans",
       "sulphites"
     ],
-    "image": "img/carta/carta/sh48.webp",
+    "image": "img/carta/carta/sh48.webp?v=original",
     "sourcePage": 10,
     "price": 8.0,
     "buffetExtra": true,
-    "imageAspect": "218 / 233",
+    "imageAspect": "806 / 465",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH50",
@@ -1471,14 +1460,15 @@
       "gluten",
       "sulphites"
     ],
-    "image": "img/carta/carta/sh50.webp",
+    "image": "img/carta/carta/sh50.webp?v=original",
     "sourcePage": 10,
     "price": 5.0,
-    "imageAspect": "218 / 242",
+    "imageAspect": "972 / 527",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH56",
@@ -1496,15 +1486,16 @@
       "sulphites",
       "gluten"
     ],
-    "image": "img/carta/carta/sh56.webp",
+    "image": "img/carta/carta/sh56.webp?v=original",
     "sourcePage": 10,
     "price": 4.5,
     "buffetExtra": true,
-    "imageAspect": "218 / 246",
+    "imageAspect": "576 / 523",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "SH57",
@@ -1524,16 +1515,17 @@
       "crustaceans",
       "molluscs"
     ],
-    "image": "img/carta/carta/sh57.webp",
+    "image": "img/carta/carta/sh57.webp?v=original",
     "sourcePage": 10,
     "price": 15.0,
     "buffetStars": 1,
-    "imageAspect": "800 / 425",
+    "imageAspect": "800 / 533",
     "portion": {
       "es": "5 uds.",
       "en": "5 pcs."
     },
-    "isNew": true
+    "isNew": true,
+    "imageFit": "reference-framing"
   },
   {
     "reference": "HM79",
@@ -1552,11 +1544,12 @@
     "image": "img/carta/carta/hm79.webp",
     "sourcePage": 11,
     "price": 6.0,
-    "imageAspect": "214 / 223",
+    "imageAspect": "580 / 387",
     "portion": {
       "es": "6 uds.",
       "en": "6 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "HM80",
@@ -1573,11 +1566,12 @@
     "image": "img/carta/carta/hm80.webp",
     "sourcePage": 11,
     "price": 5.0,
-    "imageAspect": "214 / 206",
+    "imageAspect": "580 / 387",
     "portion": {
       "es": "6 uds.",
       "en": "6 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "HM82",
@@ -1596,11 +1590,12 @@
     "image": "img/carta/carta/hm82.webp",
     "sourcePage": 11,
     "price": 8.0,
-    "imageAspect": "214 / 213",
+    "imageAspect": "580 / 387",
     "portion": {
       "es": "6 uds.",
       "en": "6 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "HM81",
@@ -1617,11 +1612,12 @@
     "image": "img/carta/carta/hm81.webp",
     "sourcePage": 11,
     "price": 5.0,
-    "imageAspect": "214 / 198",
+    "imageAspect": "580 / 387",
     "portion": {
       "es": "6 uds.",
       "en": "6 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "HM84",
@@ -1641,12 +1637,13 @@
     "image": "img/carta/carta/hm84.webp",
     "sourcePage": 11,
     "price": 8.0,
-    "imageAspect": "214 / 213",
+    "imageAspect": "580 / 387",
     "allergenConflict": true,
     "portion": {
       "es": "6 uds.",
       "en": "6 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "HM83",
@@ -1667,14 +1664,15 @@
       "milk",
       "soy"
     ],
-    "image": "img/carta/carta/hm83.webp",
+    "image": "img/carta/carta/hm83-plato.webp",
     "sourcePage": 11,
     "price": 10.0,
-    "imageAspect": "212 / 217",
+    "imageAspect": "1200 / 800",
     "portion": {
       "es": "6 uds.",
       "en": "6 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "HM86",
@@ -1695,11 +1693,12 @@
     "image": "img/carta/carta/hm86.webp",
     "sourcePage": 11,
     "price": 8.0,
-    "imageAspect": "218 / 236",
+    "imageAspect": "1024 / 683",
     "portion": {
       "es": "6 uds.",
       "en": "6 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "HM85",
@@ -1718,11 +1717,42 @@
     "image": "img/carta/carta/hm85.webp",
     "sourcePage": 11,
     "price": 10.0,
-    "imageAspect": "218 / 244",
+    "imageAspect": "1024 / 683",
     "portion": {
       "es": "6 uds.",
       "en": "6 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
+  },
+  {
+    "reference": "HM77",
+    "category": "hosomaki",
+    "name": {
+      "es": "Maki volcano",
+      "en": "Maki volcano"
+    },
+    "description": {
+      "es": "Pollo crujiente en tempura, cheddar, mayonesa picante y masago.",
+      "en": "Crispy tempura chicken, cheddar, spicy mayonnaise and masago."
+    },
+    "allergens": [
+      "fish",
+      "milk",
+      "egg",
+      "gluten"
+    ],
+    "image": "img/carta/carta/hm77.webp?v=original",
+    "imageZoom": 1.25,
+    "sourcePage": 11,
+    "price": 12.0,
+    "portion": {
+      "es": "8 uds.",
+      "en": "8 pcs."
+    },
+    "isNew": true,
+    "spicy": true,
+    "imageAspect": "1178 / 786",
+    "imageFit": "reference-framing"
   },
   {
     "reference": "HM87",
@@ -1741,11 +1771,12 @@
     "image": "img/carta/carta/hm87.webp",
     "sourcePage": 11,
     "price": 6.0,
-    "imageAspect": "214 / 219",
+    "imageAspect": "580 / 387",
     "portion": {
       "es": "6 uds.",
       "en": "6 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "TK51",
@@ -1861,14 +1892,15 @@
       "gluten",
       "sulphites"
     ],
-    "image": "img/carta/carta/tk55.webp",
+    "image": "img/carta/carta/tk55.webp?v=original",
     "sourcePage": 12,
     "price": 5.8,
-    "imageAspect": "385 / 226",
+    "imageAspect": "588 / 498",
     "portion": {
       "es": "1 ud.",
       "en": "1 pc."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "RS60",
@@ -2321,32 +2353,6 @@
     }
   },
   {
-    "reference": "RS77",
-    "category": "rollitos",
-    "name": {
-      "es": "Maki volcano",
-      "en": "Maki volcano"
-    },
-    "description": {
-      "es": "Tempurizado con spicy mayo y masago.",
-      "en": "Tempura with spicy mayo and masago."
-    },
-    "allergens": [
-      "fish",
-      "milk",
-      "egg"
-    ],
-    "image": "img/carta/carta/rs77.webp",
-    "sourcePage": 15,
-    "price": 12.0,
-    "imageAspect": "653 / 483",
-    "portion": {
-      "es": "8 uds.",
-      "en": "8 pcs."
-    },
-    "isNew": true
-  },
-  {
     "reference": "CR118",
     "category": "carnes",
     "name": {
@@ -2363,8 +2369,8 @@
     ],
     "image": "img/carta/carta/cr118.webp",
     "sourcePage": 16,
-    "price": 9.8,
-    "imageAspect": "380 / 247"
+    "price": 12.0,
+    "imageAspect": "386 / 249"
   },
   {
     "reference": "CR126",
@@ -2384,8 +2390,8 @@
     ],
     "image": "img/carta/carta/cr126.webp",
     "sourcePage": 16,
-    "price": 5.5,
-    "imageAspect": "384 / 226"
+    "price": 8.0,
+    "imageAspect": "381 / 224"
   },
   {
     "reference": "CR119",
@@ -2430,7 +2436,7 @@
     ],
     "image": "img/carta/carta/cr128.webp",
     "sourcePage": 16,
-    "price": 14.8,
+    "price": 15.8,
     "buffetStars": 2,
     "imageAspect": "380 / 224"
   },
@@ -2497,7 +2503,7 @@
     "image": "img/carta/carta/cr117.webp",
     "sourcePage": 17,
     "price": 14.8,
-    "imageAspect": "385 / 250"
+    "imageAspect": "385 / 249"
   },
   {
     "reference": "CR120",
@@ -2585,28 +2591,6 @@
     "image": "img/carta/carta/cr123.webp",
     "sourcePage": 17,
     "price": 10.8,
-    "imageAspect": "368 / 226"
-  },
-  {
-    "reference": "CR121",
-    "category": "carnes",
-    "name": {
-      "es": "Tonkatsu",
-      "en": "Tonkatsu"
-    },
-    "description": {
-      "es": "Solomillo de cerdo empanado",
-      "en": "Pork tenderloin in breadcrumbs"
-    },
-    "allergens": [
-      "gluten",
-      "sesame",
-      "egg",
-      "soy"
-    ],
-    "image": "img/carta/carta/cr121.webp",
-    "sourcePage": 17,
-    "price": 9.8,
     "imageAspect": "368 / 226"
   },
   {
@@ -2784,10 +2768,11 @@
       "egg",
       "gluten"
     ],
-    "image": "img/carta/carta/mr137.webp",
+    "image": "img/carta/carta/mr137.webp?v=original",
     "sourcePage": 19,
     "price": 10.8,
-    "imageAspect": "385 / 226"
+    "imageAspect": "1111 / 650",
+    "imageFit": "reference-framing"
   },
   {
     "reference": "CR138",
@@ -2830,7 +2815,7 @@
     "image": "img/carta/carta/cr139.webp",
     "sourcePage": 19,
     "price": 14.0,
-    "imageAspect": "769 / 462",
+    "imageAspect": "476 / 286",
     "allergenConflict": true,
     "isNew": true
   },
@@ -2861,26 +2846,6 @@
       "en": "2 pcs."
     },
     "isNew": true
-  },
-  {
-    "reference": "SM91",
-    "category": "sashimi",
-    "name": {
-      "es": "Toro sashimi",
-      "en": "Toro sashimi"
-    },
-    "description": {
-      "es": "Sashimi de ventresca de atún",
-      "en": "Sashimi of tuna belly"
-    },
-    "allergens": [
-      "fish"
-    ],
-    "image": "img/carta/carta/sm91.webp",
-    "sourcePage": 20,
-    "price": 18.8,
-    "buffetExtra": true,
-    "imageAspect": "385 / 250"
   },
   {
     "reference": "SM92",
@@ -2941,6 +2906,91 @@
     "price": 14.8,
     "buffetStars": 2,
     "imageAspect": "385 / 226"
+  },
+  {
+    "reference": "CR91",
+    "category": "carpachos",
+    "name": {
+      "es": "Carpacho de salmón y pez mantequilla",
+      "en": "Salmon and butterfish carpaccio"
+    },
+    "description": {
+      "es": "Finas láminas de salmón y pez mantequilla con ponzu y cebolla frita crujiente.",
+      "en": "Thinly sliced salmon and butterfish with ponzu and crispy fried onion."
+    },
+    "allergens": [
+      "gluten",
+      "fish",
+      "soy",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/cr91.webp",
+    "sourcePage": 20,
+    "price": 12.0,
+    "buffetStars": 2,
+    "twoPersons": true,
+    "portion": {
+      "es": "4 uds.",
+      "en": "4 pcs."
+    },
+    "isNew": true,
+    "imageAspect": "1200 / 900"
+  },
+  {
+    "reference": "CR93",
+    "category": "carpachos",
+    "name": {
+      "es": "Tataki de atún",
+      "en": "Tuna tataki"
+    },
+    "description": {
+      "es": "Tataki de atún con mayonesa Kewpie y salsa de leche de soja.",
+      "en": "Tuna tataki with Kewpie mayonnaise and soy milk sauce."
+    },
+    "allergens": [
+      "soy",
+      "sesame",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/cr93.webp",
+    "sourcePage": 20,
+    "price": 14.0,
+    "buffetStars": 2,
+    "twoPersons": true,
+    "portion": {
+      "es": "4 uds.",
+      "en": "4 pcs."
+    },
+    "isNew": true,
+    "imageAspect": "962 / 637"
+  },
+  {
+    "reference": "CR96",
+    "category": "carpachos",
+    "name": {
+      "es": "Tataki de wagyu",
+      "en": "Wagyu tataki"
+    },
+    "description": {
+      "es": "Wagyu nacional con salsa ponzu.",
+      "en": "Spanish wagyu with ponzu sauce."
+    },
+    "allergens": [
+      "gluten",
+      "soy",
+      "sulphites"
+    ],
+    "image": "img/carta/carta/cr96.webp",
+    "sourcePage": 20,
+    "price": 14.0,
+    "buffetStars": 1,
+    "twoPersons": true,
+    "portion": {
+      "es": "4 uds.",
+      "en": "4 pcs."
+    },
+    "isNew": true,
+    "imageAspect": "1070 / 641"
   },
   {
     "reference": "PS180",
@@ -3007,10 +3057,11 @@
       "milk",
       "soy"
     ],
-    "image": "img/carta/carta/ps182.webp",
+    "image": "img/carta/carta/ps182.webp?v=original",
     "sourcePage": 21,
     "price": 7.8,
-    "imageAspect": "375 / 226"
+    "imageAspect": "800 / 533",
+    "imageFit": "reference-framing"
   },
   {
     "reference": "PS185",
@@ -3026,14 +3077,15 @@
     "allergens": [
       "gluten"
     ],
-    "image": "img/carta/carta/ps185.webp",
+    "image": "img/carta/carta/ps185.webp?v=original",
     "sourcePage": 21,
     "price": 8.0,
-    "imageAspect": "382 / 227",
+    "imageAspect": "1200 / 794",
     "portion": {
       "es": "5 uds.",
       "en": "5 pcs."
-    }
+    },
+    "imageFit": "reference-framing"
   },
   {
     "reference": "PS186",
@@ -3052,10 +3104,11 @@
       "sulphites",
       "egg"
     ],
-    "image": "img/carta/carta/ps186.webp",
+    "image": "img/carta/carta/ps186.webp?v=original",
     "sourcePage": 21,
     "price": 6.8,
-    "imageAspect": "393 / 234"
+    "imageAspect": "653 / 527",
+    "imageFit": "reference-framing"
   },
   {
     "reference": "PS191",
@@ -3201,7 +3254,7 @@
     ],
     "image": "img/carta/carta/ps193.webp",
     "sourcePage": 22,
-    "price": 8.5,
+    "price": 9.5,
     "imageAspect": "384 / 226",
     "portion": {
       "es": "95 g",
@@ -3264,8 +3317,8 @@
       "en": "Mochi ice cream"
     },
     "description": {
-      "es": "Sabores: té verde, vainilla, chocolate, yuzu, mango y frambuesa.",
-      "en": "Flavours: green tea, vanilla, chocolate, yuzu, mango and raspberry."
+      "es": "Dos unidades. Elige el sabor y la variedad de tu mochi.",
+      "en": "Two pieces. Choose the flavour and variety of your mochi."
     },
     "allergens": [
       "sesame",
@@ -3275,13 +3328,58 @@
       "sulphites",
       "soy"
     ],
-    "image": "img/carta/carta/ps184.webp",
+    "image": "img/carta/carta/ps184-te-verde.webp",
     "sourcePage": 23,
     "price": 6.8,
-    "imageAspect": "848 / 594",
+    "imageAspect": "800 / 600",
     "portion": {
       "es": "2 uds.",
       "en": "2 pcs."
-    }
+    },
+    "imageFit": "reference-framing",
+    "flavours": [
+      {
+        "name": {
+          "es": "Té verde",
+          "en": "Green tea"
+        },
+        "image": "img/carta/carta/ps184-te-verde.webp"
+      },
+      {
+        "name": {
+          "es": "Vainilla",
+          "en": "Vanilla"
+        },
+        "image": "img/carta/carta/ps184-vainilla.webp"
+      },
+      {
+        "name": {
+          "es": "Chocolate",
+          "en": "Chocolate"
+        },
+        "image": "img/carta/carta/ps184-chocolate.webp"
+      },
+      {
+        "name": {
+          "es": "Yuzu",
+          "en": "Yuzu"
+        },
+        "image": "img/carta/carta/ps184-yuzu.webp"
+      },
+      {
+        "name": {
+          "es": "Mango",
+          "en": "Mango"
+        },
+        "image": "img/carta/carta/ps184-mango.webp"
+      },
+      {
+        "name": {
+          "es": "Frambuesa",
+          "en": "Raspberry"
+        },
+        "image": "img/carta/carta/ps184-frambuesa.webp"
+      }
+    ]
   }
 ]

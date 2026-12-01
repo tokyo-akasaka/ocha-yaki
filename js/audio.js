@@ -25,8 +25,8 @@ export function describeDish(dish,{language='es',mode='carta',allergens={},text=
   }
   if(mode==='buffet'){
     if(dish.buffetStars)lines.push(dish.buffetStars===1?text.starOne:text.starTwo,text.notIncluded);
-    if(dish.twoPersons)lines.push(text.two);
   }
+  if(mode==='buffet'&&dish.twoPersons)lines.push(text.two);
   if(mode==='lunch')lines.push(en?'Included in the lunch menu.':'Incluido en el menú mediodía.');
   if(dish.reviewPending)lines.push(text.reviewPending);
   if(mode!=='drinks'){
