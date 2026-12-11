@@ -1044,8 +1044,8 @@
       },
       "price": 2.0,
       "description": {
-        "es": "Expreso, descafeinado, solo, cortado o con leche.",
-        "en": "Espresso, decaf, black coffee, cortado or coffee with milk."
+        "es": "Expreso, descafeinado, solo, cortado",
+        "en": "Espresso, decaf, black coffee, cortado"
       }
     },
      {
