@@ -265,19 +265,21 @@
         "es": "Bolas de patata al estilo japonés rellenas de queso.",
         "en": "Japanese-style potato balls filled with cheese."
       },
-      "allergens": [
-        "soy",
-        "fish",
-        "sesame",
-        "gluten",
-        "egg"
-      ],
+       "allergens": [
+      "soy",
+      "milk",
+      "gluten",
+       "egg",
+       "mustard",
+       "lupins",  
+      "sulphites"
+    ],
       "image": "img/carta/lunch/e10.webp",
       "sourcePage": 3,
       "imageAspect": "447 / 447",
       "portion": {
-        "es": "4 uds.",
-        "en": "4 pcs."
+        "es": "2 uds.",
+        "en": "2 pcs."
       }
     },
     {
@@ -521,8 +523,8 @@
         "en": "Dimsum"
       },
       "description": {
-        "es": "2 hakao cantones y 2 shaomai con gamba y verdura",
-        "en": "2 Cantonese hakao and 2 shaomai with shrimpand vegetables"
+        "es": "1 hakao cantones y 1 shaomai con gamba y verdura",
+        "en": "1 Cantonese hakao and 1 shaomai with shrimp and vegetables"
       },
       "allergens": [
         "soy",
@@ -531,7 +533,7 @@
         "gluten",
         "sulphites"
       ],
-      "image": "img/carta/lunch/gy23.webp",
+      "image": "img/carta/lunch/gy23_2.webp",
       "sourcePage": 5,
       "imageAspect": "390 / 229"
     },

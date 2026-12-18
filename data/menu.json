@@ -227,12 +227,14 @@
       "es": "Bolas de patata al estilo japonés rellenas de queso.",
       "en": "Japanese-style potato balls filled with cheese."
     },
-    "allergens": [
+   "allergens": [
       "soy",
-      "fish",
-      "sesame",
+      "milk",
       "gluten",
-      "egg"
+       "egg",
+       "mustard",
+       "lupins",  
+      "sulphites"
     ],
     "image": "img/carta/carta/es10.webp",
     "sourcePage": 3,
@@ -1040,8 +1042,8 @@
       "en": "Shakeaburi"
     },
     "description": {
-      "es": "Salmón flameado.",
-      "en": "Flamed salmon."
+      "es": "Salmón flameado salsa teriaky.",
+      "en": "Flame-seared salmon with teriyaki sauce."
     },
     "allergens": [
       "fish",
