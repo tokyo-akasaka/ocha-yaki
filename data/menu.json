@@ -1962,8 +1962,8 @@
       "en": "New futomaki"
     },
     "description": {
-      "es": "Rollo crujiente en tempura con gamba, aguacate, salmón y queso Philadelphia, con reducción de teriyaki.",
-      "en": "Crispy tempura roll with prawn, avocado, salmon and Philadelphia cream cheese, with teriyaki reduction."
+      "es": "Timpura de rollo crujiente con surimi, aguacate, salmón con salsa teriyaki.",
+      "en": "Crispy tempura roll with surimi, avocado and salmon, served with teriyaki sauce."
     },
     "allergens": [
       "gluten",
@@ -1991,8 +1991,8 @@
       "en": "Tropical roll"
     },
     "description": {
-      "es": "Sashimi con salmón y mango, rellenos con aguacate, surimi picado, masago rojo, negro y salsa de mango.",
-      "en": "Sashimi with salmon and mango, stuffed with avocado, chopped surimi, red, black masago and mango sauce."
+      "es": "Salmón, aguacate, surimi picado, encima; salmón y mango fresco y salsa de mango.",
+      "en": "Salmon, avocado and chopped surimi, topped with salmon, fresh mango and mango sauce."
     },
     "allergens": [
       "gluten",
@@ -2071,14 +2071,17 @@
       "en": "Special banzai"
     },
     "description": {
-      "es": "Tartar de pez matequilla con salsa de truba.",
-      "en": "Butter fish tartare with truffle."
+      "es": "Langostino crujiente con surimi picado, y todo rebozado en panko, acompañado de salsa teriyaki, encima; tartar pez de pez matequilla trufado.",
+      "en": "Crispy panko-coated prawns with chopped surimi, topped with truffled butterfish tartare and served with teriyaki sauce."
     },
     "allergens": [
       "fish",
-      "soy",
       "sulphites",
-      "sesame"
+      "egg", 
+      "soy",
+      "crustaceans",
+      "sesame",
+      "gluten"
     ],
     "image": "img/carta/carta/rs66.webp",
     "sourcePage": 14,
@@ -2257,8 +2260,8 @@
       "en": "Banzai"
     },
     "description": {
-      "es": "Tempura de langostinos y carne de surimi picado envuelto en grano tempura, masago y salsa teriyaki.",
-      "en": "Prawn tempura and minced surimi meat wrapped in tempura grain, masago and teriyaki sauce."
+      "es": "Langostino crujiente con surimi picado, y todo rebozado en panko, acompañado de salsa teriyaki.",
+      "en": "Crispy prawns with chopped surimi, coated in panko breadcrumbs and served with teriyaki sauce."
     },
     "allergens": [
       "egg",
